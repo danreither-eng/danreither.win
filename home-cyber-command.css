@@ -6,7 +6,8 @@
 .home-guide .pathway-card li { margin-bottom: .4rem; }
 .home-guide .pathway-card .card-link { display: block; margin-top: .6rem; color: var(--accent); }
 .home-guide .pathway-card .card-link:first-of-type { margin-top: auto; padding-top: .75rem; }
-.home-guide #financial-protection .pathway-card > p { flex-grow: 0; }
+.home-guide #financial-protection .pathway-card > p,
+.home-guide #smartphone-security .pathway-card > p { flex-grow: 0; }
 .home-guide code { overflow-wrap: anywhere; }
 .home-guide .home-beginner { margin: .25rem 0 1rem; padding: .8rem; border-left: 3px solid var(--accent); background: var(--bg-alt); border-radius: var(--radius-sm); }
 .home-guide .home-beginner p { margin: 0; color: var(--text); font-size: .9rem; }
