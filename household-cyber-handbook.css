@@ -1,0 +1,28 @@
+.handbook-checklist, .handbook-directory, #readiness-form, .handbook-result {
+  padding: 1.25rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  color: var(--text);
+}
+#readiness-form fieldset { border: 0; padding: 0; margin: 0 0 1rem; }
+#readiness-form legend { font-weight: 700; margin-bottom: .75rem; }
+#readiness-form label, .handbook-checklist label { display: flex; align-items: flex-start; gap: .65rem; margin: .65rem 0; }
+#readiness-form input, .handbook-checklist input { flex: none; margin-top: .3rem; }
+#readiness-form button, .handbook-checklist button { cursor: pointer; border: 1px solid var(--accent); border-radius: var(--radius-sm); background: var(--surface); color: var(--text); padding: .65rem 1rem; margin: .5rem .5rem 0 0; font: inherit; }
+#readiness-form button[type="submit"] { background: var(--accent); color: white; }
+.handbook-result { margin-top: 1rem; }
+.handbook-result ol { padding-left: 1.5rem; }
+.handbook-result a, .handbook-directory a, .home-guide .pathway-card a:not(.card-link) { color: var(--accent-bright); }
+.handbook-directory p { margin: .5rem 0; }
+.handbook-photos { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 1rem; margin-bottom: 1.5rem; }
+.handbook-photos figure { margin: 0; color: var(--text-muted); }
+.handbook-photos img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: var(--radius-sm); }
+.handbook-photos figcaption { margin-top: .35rem; font-size: .9rem; }
+@media print {
+  .grid-bg, .site-header, .site-footer, .pathway-index, button { display: none !important; }
+  body, .section, .section-alt, .card, #readiness-form, .handbook-result, .handbook-checklist, .handbook-directory { background: white !important; color: black !important; }
+  main * { color: black !important; box-shadow: none !important; }
+  .pathway-grid { display: block !important; }
+  .card { break-inside: avoid; margin-bottom: 1rem; }
+}

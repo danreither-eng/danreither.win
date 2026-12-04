@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A practical household cybersecurity assessment and beginner's guide to protecting devices, accounts, and finances.">
+  <title>Household Cyber Handbook | CyberPro Hub</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="home-cyber-command.css">
+  <link rel="stylesheet" href="household-cyber-handbook.css">
+</head>
+<body>
+  <div class="grid-bg"></div>
+  <header class="site-header"><div class="container header-inner">
+    <a class="logo" href="index.html"><span class="logo-icon">&#x1F6E1;&#xFE0F;</span><span class="logo-text">CyberPro<span class="accent">Hub</span></span></a>
+    <nav class="main-nav" aria-label="Main navigation"><a href="index.html">Main Hub</a><a href="home-cyber-command.html">Home Cyber Command</a></nav>
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">&#x1F319;</button>
+  </div></header>
+  <main>
+    <section class="hero pathway-hero"><div class="container">
+      <div class="hero-badge">Your household safety playbook</div>
+      <h1>Household <span class="gradient-text">Cyber Handbook.</span></h1>
+      <p class="hero-sub">Practical cybersecurity and computer education for everyday people. No technical background required.</p>
+      <nav class="pathway-index" aria-label="Handbook topics"><a href="#assessment">Readiness assessment</a><a href="#platforms">Choose your device</a><a href="#tutorials">Practical tutorials</a><a href="#fix">Help me fix this</a><a href="#safe">Is this safe?</a><a href="#monthly">Monthly checklist</a><a href="#directory">Trusted resources</a></nav>
+    </div></section>
+    <section class="section section-alt"><div class="container home-guide">
+      <section id="assessment" class="pathway-group">
+        <div class="pathway-group-heading"><h2>Household readiness assessment</h2><p>Choose the protections you have already put in place. Leave a box unchecked if you are unsure. This educational check stays in this browser session; do not enter passwords or personal details. It is not a security guarantee.</p></div>
+        <form id="readiness-form">
+          <fieldset><legend>What is already in place?</legend>
+            <label><input type="checkbox" data-link="accounts"> My primary email has a unique password and MFA.</label>
+            <label><input type="checkbox" data-link="accounts"> My important accounts use different passwords or passkeys.</label>
+            <label><input type="checkbox" data-link="accounts"> I can find my account recovery information and backup codes.</label>
+            <label><input type="checkbox" data-link="platforms"> My computers receive security updates and are still supported.</label>
+            <label><input type="checkbox" data-link="platforms"> My computer firewall and built-in security protection are on.</label>
+            <label><input type="checkbox" data-link="platforms"> My phones have screen locks and receive security updates.</label>
+            <label><input type="checkbox" data-link="platforms"> I know how to locate or lock a lost phone.</label>
+            <label><input type="checkbox" data-link="network"> My Wi-Fi uses WPA2-AES or WPA3 and a strong password.</label>
+            <label><input type="checkbox" data-link="network"> My router has a unique administrator password and receives updates.</label>
+            <label><input type="checkbox" data-link="scam-practice"> My household knows to independently verify unexpected urgent requests.</label>
+            <label><input type="checkbox" data-link="backup"> I keep a separate backup of important files.</label>
+            <label><input type="checkbox" data-link="backup"> I have restored a file from my backup to test it.</label>
+            <label><input type="checkbox" data-link="smart-home"> My cameras and other smart devices use unique passwords and updates.</label>
+            <label><input type="checkbox" data-link="finances"> I have checked my credit freeze and financial alert options.</label>
+            <label><input type="checkbox" data-link="privacy"> I review app permissions and privacy settings.</label>
+            <label><input type="checkbox" data-link="fix"> I know where to start if an account or device is compromised.</label>
+          </fieldset>
+          <button type="submit">Show my priorities</button>
+          <button type="reset">Start over</button>
+        </form>
+        <div id="readiness-result" class="handbook-result" aria-live="polite" hidden></div>
+        <noscript><p>The interactive assessment needs JavaScript. You can still use the checklists and guides below.</p></noscript>
+      </section>
+
+      <section id="platforms" class="pathway-group">
+        <div class="pathway-group-heading"><h2>Choose your device</h2><p>Menu names can change with software versions. Use the official instructions when your screen looks different.</p></div>
+        <div class="pathway-grid">
+          <article class="card pathway-card"><h3>Windows 11</h3><p><strong>Start:</strong> open Start &gt; Settings &gt; Windows Update and check for updates. Open Windows Security to review virus protection and firewall status. Back up files and keep your device encryption recovery key somewhere safe.</p><p><strong>Verify:</strong> check Windows Update for remaining updates, and open Windows Security to review any warnings. Windows 10 standard support ended October 14, 2025; check Microsoft's Extended Security Updates options or move to a supported device.</p><a class="card-link" href="https://support.microsoft.com/windows" target="_blank" rel="noopener noreferrer">Microsoft Windows support &rarr;</a></article>
+          <article class="card pathway-card"><h3>Mac</h3><p><strong>Start:</strong> open Apple menu &gt; System Settings &gt; General &gt; Software Update. Review FileVault under Privacy &amp; Security, and use Time Machine with a separate backup drive. Keep the FileVault recovery method safe.</p><p><strong>Verify:</strong> revisit Software Update and Time Machine settings, then restore a test file. Gatekeeper helps check downloaded apps; avoid bypassing warnings unless you trust the source.</p><a class="card-link" href="https://support.apple.com/mac" target="_blank" rel="noopener noreferrer">Apple Mac support &rarr;</a></article>
+          <article class="card pathway-card"><h3>iPhone, iPad and Android</h3><p><strong>Start:</strong> use a strong screen passcode, update the device, turn on Find My or Android Find Hub, and review app permissions. Use the official app store and protect your carrier account with a PIN.</p><p><strong>Verify:</strong> check the device's update and location settings; confirm it appears in the relevant finding service before it goes missing. Settings vary by device and operating system.</p><a class="card-link" href="home-cyber-command.html#smartphone-security">Open the smartphone guide &rarr;</a></article>
+        </div>
+      </section>
+
+      <section id="tutorials" class="pathway-group">
+        <div class="pathway-group-heading"><h2>Practical tutorials</h2><p>Each task explains what to do, why it matters, and how to check your work. Costs and available options vary by provider.</p></div>
+        <div class="handbook-photos">
+          <figure><img src="img-home-photos/020.jpg" alt="A home Wi-Fi router" loading="lazy"><figcaption>Secure your home network</figcaption></figure>
+          <figure><img src="img-home-photos/023.jpg" alt="An external hard drive" loading="lazy"><figcaption>Make a separate backup</figcaption></figure>
+          <figure><img src="img-home-photos/financial-reports.jpg" alt="Financial documents and a calculator" loading="lazy"><figcaption>Protect your finances</figcaption></figure>
+          <figure><img src="img-home-photos/phone-security-01.jpg" alt="A person holding a smartphone" loading="lazy"><figcaption>Protect mobile devices</figcaption></figure>
+        </div>
+        <div class="pathway-grid">
+          <article id="accounts" class="card pathway-card"><h3>Protect email first</h3><p><strong>Why:</strong> email can reset many other accounts. <strong>Need:</strong> your email password and a trusted device. <strong>Time:</strong> about 10 minutes; beginner.</p><ol><li>Type your provider's official account address into your browser. For Google, visit <a href="https://myaccount.google.com/security">Google Account Security</a>.</li><li>Sign in, choose Security and find 2-Step Verification. Follow the prompts to add a passkey or another available method.</li><li>Review your recovery email and phone. Save backup codes offline in a secure place.</li></ol><p><strong>Check:</strong> confirm 2-Step Verification is on in account settings. A new browser may ask for verification; a trusted device may not. Never share a code with a caller. Menu names can change.</p><a class="card-link" href="home-cyber-command.html#mfa">Compare MFA and passkeys &rarr;</a></article>
+          <article id="network" class="card pathway-card"><h3>Secure home Wi-Fi</h3><p><strong>Why:</strong> your router connects household devices to the internet. <strong>Need:</strong> the router's official app or administration address and access to its settings. <strong>Time:</strong> 15–30 minutes.</p><ol><li>Use the maker's instructions to sign in locally. Change the router administrator password; it is different from the Wi-Fi password.</li><li>Choose WPA3 or WPA2-AES, create a long Wi-Fi password, and update firmware. Avoid obsolete WEP and WPA.</li><li>Disable WPS and remote administration if not needed. Create a guest network; use it for smart devices if your router supports suitable isolation.</li></ol><p><strong>Check:</strong> reconnect a device, review security and firmware settings, and compare the connected-device list with devices you recognize. Some devices may appear under unfamiliar names; identify them before blocking them.</p><a class="card-link" href="https://www.cisa.gov/secure-our-world" target="_blank" rel="noopener noreferrer">CISA: Secure Our World &rarr;</a></article>
+          <article id="backup" class="card pathway-card"><h3>Make and test a backup</h3><p><strong>Why:</strong> a backup is another copy that can help after loss, failure or ransomware. <strong>Need:</strong> a separate drive or backup service with enough space. <strong>Time:</strong> setup varies with file size.</p><ol><li>Choose your important documents, photos and other files. Use Windows backup options or Mac Time Machine and follow the setup instructions.</li><li>Keep at least one separate copy disconnected or otherwise protected from changes and deletion. Cloud sync alone can also sync accidental deletions.</li><li>Find the backup's restore option and restore a small file to a different location.</li></ol><p><strong>Check:</strong> open that restored file and review the last successful backup date. Repeat regularly and protect any encryption recovery key.</p><a class="card-link" href="https://support.apple.com/guide/mac-help/back-up-your-files-with-time-machine-mh35860/mac" target="_blank" rel="noopener noreferrer">Apple: Time Machine &rarr;</a><a class="card-link" href="https://support.microsoft.com/windows/windows-backup-and-restore-with-file-history-7bf065bf-f1ea-0a78-c1cf-7dcf51cc8bfc" target="_blank" rel="noopener noreferrer">Microsoft: File History &rarr;</a></article>
+          <article id="smart-home" class="card pathway-card"><h3>Secure cameras and smart devices</h3><p><strong>Why:</strong> a camera, television, lock or speaker is a small internet-connected computer. <strong>Need:</strong> the manufacturer's app and account.</p><ol><li>List devices and check for software updates and the manufacturer's support period.</li><li>Replace default passwords, use unique passwords and enable MFA on the account when offered.</li><li>Review who can view recordings or control devices. Disable features you do not use and place compatible devices on an isolated guest network.</li></ol><p><strong>Check:</strong> review the app's account, sharing and update screens. Replace unsupported devices when practical; disconnect devices you no longer trust.</p></article>
+          <article id="finances" class="card pathway-card"><h3>Financial and identity defenses</h3><p><strong>Why:</strong> early alerts can reveal suspicious activity. A credit freeze makes it harder to open new credit in your name, but does not stop misuse of existing accounts.</p><ol><li>For U.S. credit files, request a free freeze separately at Equifax, Experian and TransUnion; save the access details securely. Temporarily lift it when applying for credit.</li><li>In bank and card apps, enable transaction alerts at $1 or the lowest offered threshold. Verify delivery using a legitimate transaction if available.</li><li>Review statements and credit reports. Protect your IRS and Social Security accounts using their official sites and MFA.</li></ol><p><strong>Check:</strong> confirm each bureau shows your freeze and each institution shows your alert preferences. Alert timing and options vary.</p><a class="card-link" href="home-cyber-command.html#financial-protection">Detailed financial protection &rarr;</a></article>
+          <article id="privacy" class="card pathway-card"><h3>Privacy for the whole family</h3><p><strong>Why:</strong> app permissions and public posts can reveal more than intended.</p><ol><li>Review each phone's privacy settings and remove unnecessary camera, microphone and location access. Limit social posts and location sharing to people you choose.</li><li>Use age-appropriate parental controls and talk with children about strangers, purchases and asking for help without fear of punishment.</li><li>Help relatives establish a family verification phrase for urgent calls. Never hand over passwords or codes; agree how account recovery will work.</li></ol><p><strong>Check:</strong> revisit permissions and audience settings. Data-broker opt-outs can reduce exposure but do not erase every copy of your information.</p><a class="card-link" href="digital-privacy.html">Explore digital privacy &rarr;</a></article>
+        </div>
+      </section>
+
+      <section id="fix" class="pathway-group"><div class="pathway-group-heading"><h2>Help me fix this</h2><p>Pause and use a trusted device or independently found phone number when you suspect compromise.</p></div>
+        <div class="pathway-grid">
+          <article class="card pathway-card"><h3>Slow PC or unreliable Wi-Fi</h3><p>Save your work, restart the computer and check for updates and available storage. If Wi-Fi fails on several devices, restart the router using the maker's instructions; check for an internet-provider outage. Avoid paid “speed-up” pop-ups.</p><a class="card-link" href="home-cyber-command.html#troubleshooting">Step-by-step troubleshooting &rarr;</a></article>
+          <article class="card pathway-card"><h3>Clicked, called or allowed remote access</h3><p>Disconnect a device from the network if someone has remote control or you suspect active malware. From a separate trusted device change affected passwords, revoke unknown sessions, contact financial institutions promptly if needed, and seek trusted help. Do not delete evidence.</p><a class="card-link" href="home-cyber-command.html#recovery">Incident recovery steps &rarr;</a></article>
+          <article class="card pathway-card"><h3>Lost phone or hacked email</h3><p>Use Apple Find My or Android Find Hub to locate or lock a missing phone; contact your carrier. If email is compromised, use the provider's recovery process, change its password, check forwarding rules and recovery details, and warn contacts. Remote erase can affect later locating; follow provider guidance.</p><a class="card-link" href="home-cyber-command.html#smartphone-security">Phone recovery &rarr;</a></article>
+        </div>
+      </section>
+      <section id="safe" class="pathway-group"><div class="pathway-group-heading"><h2>Is this safe?</h2></div><div class="pathway-grid">
+        <article class="card pathway-card"><h3>Public Wi-Fi and VPNs</h3><p><strong>Usually, with care:</strong> use HTTPS sites and a trusted network; avoid sensitive work on shared devices. A reputable VPN can protect traffic from the local network, but it does not make scams safe or make you anonymous; free VPNs vary in privacy and quality.</p></article>
+        <article class="card pathway-card"><h3>Passwords and antivirus</h3><p><strong>A built-in password manager can be a reasonable choice</strong> if the account and device are protected and recovery is planned. Windows Security provides built-in antivirus for most home users; paid software is not automatically necessary. Avoid unsolicited security-software pop-ups.</p></article>
+        <article class="card pathway-card"><h3>QR codes, apps and remote access</h3><p><strong>Check before allowing:</strong> a QR code is just a link, so inspect its destination and independently verify payments. Give apps only necessary permissions. Never grant remote access to someone who contacted you unexpectedly.</p></article>
+        <article id="scam-practice" class="card pathway-card"><h3>Practice: urgent bank text</h3><p>A text says “Your account is locked! Call this number and read us your code.” Is it safe? <strong>No.</strong> Do not use the link or number or share the code. Contact the bank using the number on your card or its official app. AI voices and videos can be faked too.</p><a class="card-link" href="home-cyber-command.html#scams">More scam examples &rarr;</a></article>
+        <article class="card pathway-card"><h3>Unexpected offers or requests</h3><p><strong>Pause and verify:</strong> fake package notices, jobs that ask you to pay, online romances requesting money, and investments promising guaranteed returns can all be scams. A message appearing to come from a boss or family member may be impersonation. Call using a number you already trust before sending money or information.</p><a class="card-link" href="https://consumer.ftc.gov/scams" target="_blank" rel="noopener noreferrer">FTC: common scams &rarr;</a></article>
+        <article class="card pathway-card"><h3>Computers, cloud and AI in plain English</h3><p><strong>RAM</strong> is temporary working space; <strong>storage</strong> holds files; the <strong>processor</strong> carries out instructions; the <strong>operating system</strong> runs the device. Wi-Fi connects you to a local network; your internet provider connects that network to the wider internet.</p><p><strong>Cloud storage</strong> keeps copies with a provider. Check sharing settings and keep a separate backup. AI tools can make mistakes: check important answers and do not enter sensitive personal or financial information into a public tool.</p></article>
+      </div></section>
+      <section id="monthly" class="pathway-group"><div class="pathway-group-heading"><h2>Monthly household check</h2><p>Print this page or work through the list together. These checkboxes are not saved after leaving the page.</p></div><div class="handbook-checklist"><label><input type="checkbox"> Install updates and restart devices.</label><label><input type="checkbox"> Review account and bank alerts and statements.</label><label><input type="checkbox"> Check router and smart-device updates and connected devices.</label><label><input type="checkbox"> Restore a test file from a backup.</label><label><input type="checkbox"> Review app permissions, sharing and recovery information.</label><label><input type="checkbox"> Discuss a recent scam with family.</label><button type="button" id="print-checklist">Print this page</button></div></section>
+      <section id="directory" class="pathway-group"><div class="pathway-group-heading"><h2>Trusted places to get help</h2></div><div class="handbook-directory"><p><a href="https://www.cisa.gov/secure-our-world">CISA</a>: practical security guidance. <a href="https://consumer.ftc.gov/">FTC Consumer Advice</a>: scams and fraud. <a href="https://www.identitytheft.gov/">IdentityTheft.gov</a>: a U.S. identity-theft recovery plan. <a href="https://www.ic3.gov/">FBI IC3</a>: report internet crime.</p><p><a href="https://support.microsoft.com/">Microsoft Support</a>, <a href="https://support.apple.com/">Apple Support</a> and <a href="https://safety.google/">Google Safety Center</a>: product and account help. For immediate danger, contact local emergency services. For unauthorized transactions, contact the financial institution promptly using a known number.</p></div></section>
+    </div></section>
+  </main>
+  <footer class="site-footer"><div class="container footer-inner"><span>CyberPro Hub</span><a href="home-cyber-command.html">Home Cyber Command</a><a href="index.html">Home</a></div></footer>
+  <script src="script.js"></script>
+  <script src="household-cyber-handbook.js"></script>
+</body>
+</html>
