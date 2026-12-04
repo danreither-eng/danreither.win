@@ -6,3 +6,8 @@
 .cyber-guide-card .card-link { display: inline-block; margin-top: auto; padding-top: .5rem; color: var(--accent); }
 .cyber-guide-note { max-width: 900px; color: var(--text-muted); margin: 1.5rem 0 0; }
 .cyber-guide-note a { color: var(--accent); }
+.cyber-guide-card details { margin: .25rem 0 1rem; color: var(--text-muted); font-size: .9rem; }
+.cyber-guide-card summary { color: var(--text); font-weight: 600; cursor: pointer; }
+.cyber-guide-card details ul { padding-left: 1.15rem; margin-top: .55rem; }
+.cyber-guide-card details li { margin-bottom: .45rem; }
+.cyber-guide-card summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }

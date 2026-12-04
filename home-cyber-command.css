@@ -1,7 +1,28 @@
 .home-guide .pathway-card p { margin-bottom: .75rem; }
+.home-guide .pathway-card img.home-card-image { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: contain; border-radius: var(--radius-sm); margin-bottom: 1rem; background: var(--bg-alt); }
+.home-guide .pathway-card h3 { margin-bottom: .55rem; }
+.home-guide .pathway-card .home-card-takeaway { color: var(--text); margin-bottom: .65rem; }
 .home-guide .pathway-card ol { padding-left: 1.25rem; color: var(--text-muted); margin-bottom: .75rem; }
 .home-guide .pathway-card li { margin-bottom: .4rem; }
 .home-guide .pathway-card .card-link { display: block; margin-top: .6rem; color: var(--accent); }
 .home-guide .pathway-card .card-link:first-of-type { margin-top: auto; padding-top: .75rem; }
 .home-guide code { overflow-wrap: anywhere; }
+.home-guide .home-beginner { margin: .25rem 0 1rem; padding: .8rem; border-left: 3px solid var(--accent); background: var(--bg-alt); border-radius: var(--radius-sm); }
+.home-guide .home-beginner p { margin: 0; color: var(--text); font-size: .9rem; }
+.home-guide .home-beginner strong { display: block; margin-bottom: .3rem; }
+.home-guide .home-glossary { margin: 0 0 2rem; padding: 1.25rem; border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); }
+.home-guide .home-glossary h2 { font-size: 1.15rem; margin-bottom: .6rem; }
+.home-guide .home-glossary p { color: var(--text-muted); margin: .4rem 0; }
+.home-flashback-intro { max-width: 900px; margin-bottom: 1.5rem; padding: 1rem 1.2rem; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-sm); color: var(--text-muted); }
+.home-flashback-intro strong { color: var(--text); }
+.home-timeline { max-width: 900px; list-style: none; margin: 0 0 1.5rem .5rem; padding: 0 0 0 1.6rem; border-left: 3px solid var(--accent); }
+.home-timeline li { position: relative; margin: 0 0 1rem; padding: 1rem 1.2rem; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-sm); }
+.home-timeline li::before { content: ''; position: absolute; top: 1.4rem; left: -2.05rem; width: .72rem; height: .72rem; border-radius: 50%; background: var(--accent); }
+.home-timeline-date { display: inline-block; color: var(--accent); font-weight: 700; font-size: .85rem; }
+.home-timeline h3 { margin: .25rem 0 .45rem; color: var(--text); }
+.home-timeline-photo { display: block; width: min(100%, 360px); height: auto; max-height: 220px; object-fit: contain; object-position: left center; margin: .75rem 0; border-radius: var(--radius-sm); }
+.home-timeline p { margin: .4rem 0; color: var(--text-muted); }
+.home-timeline strong { color: var(--text); }
+.home-flashback-sources { color: var(--text-muted); }
+.home-flashback-sources a { color: var(--accent); }
 .home-guide-disclaimer { margin-top: 1.5rem; color: var(--text-muted); }

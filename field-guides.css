@@ -9,3 +9,19 @@
 .field-guide a, .guide-collection a { color: var(--accent); }
 .guide-collection { margin: 1rem 0 1.5rem; color: var(--text-muted); }
 .guide-collection a { display: inline-block; margin: .25rem 1rem .25rem 0; }
+.home-command-header { flex: 0 0 auto; color: var(--accent); font-size: .8rem; font-weight: 700; text-decoration: none; white-space: nowrap; }
+.home-command-header:hover { text-decoration: underline; }
+@media (max-width: 480px) {
+  .home-command-header { font-size: .72rem; }
+  .header-inner:has(.home-command-header) { gap: .45rem; }
+  .header-inner:has(.home-command-header) .logo { font-size: .95rem; gap: .35rem; }
+  .header-inner:has(.home-command-header) .logo-icon { font-size: 1.2rem; }
+  .header-inner:has(.home-command-header) .garden-link img { height: 30px; }
+  .header-inner:has(.home-command-header) .theme-toggle { width: 32px; height: 32px; flex: 0 0 auto; }
+}
+@media (max-width: 360px) {
+  .header-inner:has(.home-command-header) { gap: .3rem; }
+  .header-inner:has(.home-command-header) .logo { font-size: .88rem; gap: .3rem; }
+  .header-inner:has(.home-command-header) .logo-icon { font-size: 1.1rem; }
+  .header-inner:has(.home-command-header) .garden-link img { height: 28px; }
+}
