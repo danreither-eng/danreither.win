@@ -22,7 +22,10 @@
 .home-timeline li::before { content: ''; position: absolute; top: 1.4rem; left: -2.05rem; width: .72rem; height: .72rem; border-radius: 50%; background: var(--accent); }
 .home-timeline-date { display: inline-block; color: var(--accent); font-weight: 700; font-size: .85rem; }
 .home-timeline h3 { margin: .25rem 0 .45rem; color: var(--text); }
-.home-timeline-photo { display: block; width: min(100%, 360px); height: auto; max-height: 220px; object-fit: contain; object-position: left center; margin: .75rem 0; border-radius: var(--radius-sm); }
+.home-flashback-gallery { display: flex; flex-wrap: wrap; gap: 1rem; margin: .75rem 0; }
+.home-flashback-gallery figure { flex: 1 1 240px; max-width: 360px; min-width: 0; margin: 0; }
+.home-timeline-photo { display: block; width: 100%; height: auto; max-height: 220px; object-fit: contain; object-position: left center; border-radius: var(--radius-sm); }
+.home-flashback-gallery figcaption { margin-top: .35rem; color: var(--text-muted); font-size: .82rem; }
 .home-timeline p { margin: .4rem 0; color: var(--text-muted); }
 .home-timeline strong { color: var(--text); }
 .home-flashback-sources { color: var(--text-muted); }
