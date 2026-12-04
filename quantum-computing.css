@@ -14,6 +14,42 @@
 .quantum-risk-flow span { padding: .65rem .85rem; border: 1px solid var(--border); border-radius: var(--radius-sm); color: var(--text); background: var(--surface); font-weight: 600; }
 .quantum-risk-flow span:not(:last-child)::after { content: ' \2192'; color: var(--accent); }
 .pathway-card .card-link { color: var(--accent); }
+.quantum-field-note { max-width: 1050px; margin: 1.25rem 0; padding: 1.1rem 1.25rem; border: 1px solid var(--border); border-left: 4px solid var(--accent); border-radius: var(--radius-sm); background: var(--surface); }
+.quantum-field-note h3 { margin: 0 0 .45rem; color: var(--text); font-size: 1rem; }
+.quantum-field-note p { margin: .45rem 0; color: var(--text-muted); line-height: 1.65; }
+.quantum-field-note strong { color: var(--text); }
+.pathway-card::before { display: grid; width: 3rem; height: 3rem; place-items: center; margin-bottom: .85rem; border: 1px solid var(--border); border-radius: .85rem; background: color-mix(in srgb, var(--accent) 12%, var(--surface)); font-size: 1.55rem; line-height: 1; }
+#basics .pathway-card:nth-child(1)::before { content: '🌀'; }
+#basics .pathway-card:nth-child(2)::before { content: '🔗'; }
+#basics .pathway-card:nth-child(3)::before { content: '〰️'; }
+#basics .pathway-card:nth-child(4)::before { content: '🔢'; }
+#hardware .pathway-card:nth-child(1)::before { content: '❄️'; }
+#hardware .pathway-card:nth-child(2)::before { content: '⚛️'; }
+#hardware .pathway-card:nth-child(3)::before { content: '💡'; }
+#hardware .pathway-card:nth-child(4)::before { content: '🧩'; }
+#hardware .pathway-card:nth-child(5)::before { content: '🔬'; }
+#applications .pathway-card:nth-child(1)::before { content: '🧪'; }
+#applications .pathway-card:nth-child(2)::before { content: '🧮'; }
+#applications .pathway-card:nth-child(3)::before { content: '🚫'; }
+#applications .pathway-card:nth-child(4)::before { content: '⚡'; }
+#security .pathway-card:nth-child(1)::before { content: '🔐'; }
+#security .pathway-card:nth-child(2)::before { content: '🗃️'; }
+#security .pathway-card:nth-child(3)::before { content: '🔑'; }
+#security .pathway-card:nth-child(4)::before { content: '🖋️'; }
+#security .pathway-card:nth-child(5)::before { content: '🛡️'; }
+#security .pathway-card:nth-child(6)::before { content: '📡'; }
+#security .pathway-card:nth-child(7)::before { content: '🕵️'; }
+#careers .pathway-card:nth-child(1)::before { content: '🧑‍💻'; }
+#careers .pathway-card:nth-child(2)::before { content: '🏗️'; }
+#careers .pathway-card:nth-child(3)::before { content: '🖥️'; }
+#careers .pathway-card:nth-child(4)::before { content: '⚖️'; }
+#careers .pathway-card:nth-child(5)::before { content: '🧬'; }
+#careers .pathway-card:nth-child(6)::before { content: '📁'; }
+#learning .pathway-card:nth-child(1)::before { content: '🎓'; }
+#learning .pathway-card:nth-child(2)::before { content: '🧰'; }
+#learning .pathway-card:nth-child(3)::before { content: '🏛️'; }
+#learning .pathway-card:nth-child(4)::before { content: '🧭'; }
+#learning .pathway-card:nth-child(5)::before { content: '🗺️'; }
 @media (max-width: 650px) {
   .quantum-visual { grid-template-columns: 1fr; }
   .quantum-arrow { justify-self: center; transform: rotate(90deg); }
