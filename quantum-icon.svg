@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="35" height="42" viewBox="0 0 35 42">
+  <defs>
+    <linearGradient id="quantum" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#57d8ff"/>
+      <stop offset="1" stop-color="#845cff"/>
+    </linearGradient>
+    <linearGradient id="surface" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#152a4a"/>
+      <stop offset="1" stop-color="#251b50"/>
+    </linearGradient>
+  </defs>
+  <rect x="5" y="7" width="25" height="28" rx="6" fill="url(#surface)" stroke="url(#quantum)" stroke-width="1.5"/>
+  <g fill="none" stroke="url(#quantum)" stroke-width="1.3">
+    <ellipse cx="17.5" cy="21" rx="10" ry="4.5" transform="rotate(45 17.5 21)"/>
+    <ellipse cx="17.5" cy="21" rx="10" ry="4.5" transform="rotate(-45 17.5 21)"/>
+  </g>
+  <circle cx="17.5" cy="21" r="2.2" fill="#b9f4ff"/>
+  <circle cx="24" cy="15" r="1.2" fill="#b9f4ff"/>
+</svg>
