@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="An approachable guide to quantum computing, its history, future, security implications and careers.">
+  <title>Quantum Computing &amp; Cybersecurity | CyberPro Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="quantum-computing.css">
+</head>
+<body>
+  <div class="grid-bg"></div>
+  <header class="site-header"><div class="container header-inner">
+    <a href="index.html" class="logo"><span class="logo-icon">&#x1F6E1;&#xFE0F;</span><span class="logo-text">CyberPro<span class="accent">Hub</span></span></a>
+    <nav class="main-nav" aria-label="Main navigation"><a href="index.html">Main Hub</a><a href="index.html#new-guides">All Guides</a><a href="ai-resources.html">AI Resources</a><a href="home-cyber-command.html">Home Cyber</a></nav>
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">&#x1F319;</button>
+  </div></header>
+  <main>
+    <section class="hero pathway-hero"><div class="container">
+      <div class="hero-badge">A practical field guide</div>
+      <h1>Quantum computing <span class="gradient-text">without the hype.</span></h1>
+      <p class="hero-sub">Explore the science, the story, the possible future and what security teams can do today. No physics degree required.</p>
+      <nav class="pathway-index" aria-label="Quantum guide sections"><a href="#basics">Start here</a><a href="#timeline">History</a><a href="#hardware">How it works</a><a href="#applications">Possibilities &amp; limits</a><a href="#security">Cybersecurity</a><a href="#roadmap">Migration roadmap</a><a href="#careers">Careers</a><a href="#learning">Learn more</a></nav>
+    </div></section>
+    <section class="section section-alt"><div class="container"><div class="pathway-groups">
+      <section class="pathway-group" id="basics">
+        <div class="pathway-group-heading"><h2>Start with the big picture</h2><p>A quantum computer is a different kind of machine, not a faster replacement for every laptop or server.</p></div>
+        <div class="quantum-visual" role="img" aria-label="A classical bit has an outcome of zero or one; a qubit can be prepared in a combination of states before measurement, which produces one outcome.">
+          <div><span>CLASSICAL BIT</span><strong>0 <small>or</small> 1</strong><p>A definite value in a simple digital model.</p></div><div class="quantum-arrow" aria-hidden="true">&rarr;</div><div><span>EXAMPLE QUBIT BEFORE MEASUREMENT</span><strong>0 <small>and</small> 1</strong><p>A combination of possible states, with amplitudes.</p></div><div class="quantum-arrow" aria-hidden="true">&rarr;</div><div><span>MEASUREMENT</span><strong>0 <small>or</small> 1</strong><p>One result, governed by probabilities.</p></div>
+        </div>
+        <p class="quantum-note"><strong>Analogy, not a literal picture:</strong> a qubit is not an ordinary coin secretly showing both sides, and you cannot read all possible answers at once. Algorithms use carefully designed operations to influence the probability of useful results.</p>
+        <div class="pathway-grid">
+          <article class="card pathway-card"><h3>Superposition</h3><p>A qubit can be prepared in a combination of its 0 and 1 states. The coefficients are called <strong>amplitudes</strong>; measurement produces a single result with probabilities determined by those amplitudes.</p><a class="card-link" href="https://quantum.cloud.ibm.com/learning/en/courses/quantum-business-foundations/quantum-computing-fundamentals" target="_blank" rel="noopener noreferrer">IBM: quantum fundamentals &rarr;</a></article>
+          <article class="card pathway-card"><h3>Entanglement</h3><p>Qubits can share a joint state whose correlations cannot always be explained by treating each qubit independently. Entanglement does not let people send useful messages faster than light.</p><a class="card-link" href="https://quantum.cloud.ibm.com/learning/courses" target="_blank" rel="noopener noreferrer">Explore quantum learning &rarr;</a></article>
+          <article class="card pathway-card"><h3>Interference and gates</h3><p>Quantum gates change amplitudes. An algorithm arranges gates so possibilities can reinforce or cancel one another, increasing the chance of a useful measurement for certain problems.</p><a class="card-link" href="https://quantum.cloud.ibm.com/learning/courses" target="_blank" rel="noopener noreferrer">Learn about quantum circuits &rarr;</a></article>
+          <article class="card pathway-card"><h3>Qubits versus bits</h3><p>Adding qubits expands the mathematical state space, but does not make every calculation exponentially faster. Useful advantage depends on the problem, algorithm, hardware errors and the best classical alternative.</p></article>
+        </div>
+      </section>
+      <section class="pathway-group" id="timeline">
+        <div class="pathway-group-heading"><h2>A brief quantum timeline</h2><p>From a scientific question to an active engineering field.</p></div>
+        <ol class="quantum-timeline">
+          <li><strong>Early 1900s:</strong> quantum physics develops as scientists investigate atoms, light and energy.</li>
+          <li><strong>1980s:</strong> researchers including Richard Feynman and David Deutsch explore computation using quantum systems and the idea of simulating quantum physics.</li>
+          <li><strong>1994–1996:</strong> Peter Shor describes a quantum factoring algorithm; Lov Grover describes a quantum search algorithm. Both are theoretical results, not proof that existing machines can break modern cryptography.</li>
+          <li><strong>1995 onward:</strong> quantum error-correction research shows that fragile quantum information can, in principle, be protected using encoded qubits.</li>
+          <li><strong>2000s–2010s:</strong> researchers develop different hardware approaches, small demonstrations and cloud-accessible quantum processors.</li>
+          <li><strong>2020s:</strong> teams study larger processors, error correction and logical qubits. In 2024 NIST publishes its first three post-quantum cryptography standards.</li>
+          <li><strong>Future:</strong> fault-tolerant systems and useful applications remain research and engineering goals, not guaranteed milestones on a fixed date.</li>
+        </ol>
+        <p class="quantum-note"><a href="https://research.ibm.com/blog/qc40-physics-computation" target="_blank" rel="noopener noreferrer">IBM Research: early quantum history</a> &middot; <a href="https://csrc.nist.gov/projects/post-quantum-cryptography" target="_blank" rel="noopener noreferrer">NIST: post-quantum cryptography</a></p>
+      </section>
+      <section class="pathway-group" id="hardware">
+        <div class="pathway-group-heading"><h2>Inside a quantum computer</h2><p>Different approaches are being explored; no single qubit count tells the whole story.</p></div>
+        <div class="pathway-grid">
+          <article class="card pathway-card"><h3>Superconducting circuits</h3><p>Some devices use tiny electrical circuits cooled to extremely low temperatures. Microwave pulses control qubits. Refrigeration, wiring and error control make scaling a major engineering challenge.</p></article>
+          <article class="card pathway-card"><h3>Trapped ions and neutral atoms</h3><p>Other systems hold charged ions or neutral atoms in carefully controlled environments and manipulate them with lasers or other fields. Connectivity, control speed and engineering overhead differ by approach.</p></article>
+          <article class="card pathway-card"><h3>Photons and other approaches</h3><p>Researchers also study light-based, spin-based and other systems. Each has different tradeoffs in qubit quality, operation speed, connectivity, manufacturing and error correction.</p></article>
+          <article class="card pathway-card"><h3>Noise, decoherence and error correction</h3><p>Qubits are sensitive to their surroundings and operations can fail. Error correction encodes information across multiple <strong>physical qubits</strong> to protect a <strong>logical qubit</strong>. A reliable logical computation may require substantial overhead.</p></article>
+          <article class="card pathway-card"><h3>Reading the headlines</h3><p>Ask what task was run, how errors were handled, what the best classical benchmark was and whether another team can reproduce the result. Physical qubit count alone is not a measure of useful computing power.</p></article>
+        </div>
+      </section>
+      <section class="pathway-group" id="applications">
+        <div class="pathway-group-heading"><h2>Potential benefits, realistic limits</h2><p>Research is promising, but useful advantage varies by task and remains uncertain.</p></div>
+        <div class="pathway-grid">
+          <article class="card pathway-card"><h3>Materials and chemistry</h3><p>Simulating molecules and materials is a natural research target because they obey quantum physics. Better modeling could eventually support discovery, but practical advantage for particular real-world problems is not guaranteed.</p></article>
+          <article class="card pathway-card"><h3>Optimization and machine learning</h3><p>Researchers are investigating scheduling, logistics and machine learning. A quantum approach is not automatically better: compare solution quality, total cost and runtime with strong classical methods.</p></article>
+          <article class="card pathway-card"><h3>What it will not do</h3><p>Quantum machines will not instantly solve every problem, replace ordinary computers, or automatically read every encrypted message. They are expected to work alongside classical systems for suitable tasks.</p></article>
+          <article class="card pathway-card"><h3>Costs and considerations</h3><p>Consider hardware access, cooling or laser infrastructure, energy use, specialized talent, cloud dependence, reproducibility and data-handling obligations. Beware of claims that skip evidence or promise a certain breakthrough date.</p></article>
+        </div>
+      </section>
+      <section class="pathway-group" id="security">
+        <div class="pathway-group-heading"><h2>Why cybersecurity teams care</h2><p>The risk is specific to the cryptographic job and algorithm—not a magic “break all encryption” button.</p></div>
+        <div class="quantum-risk-flow" aria-label="Illustrative risk flow: sensitive data, encrypted traffic captured today, potential future decryption, and quantum-resistant migration">
+          <span>Long-lived secrets</span><span>Captured traffic today</span><span>Possible future decryption</span><span>Plan PQC migration now</span>
+        </div>
+        <div class="pathway-grid">
+          <article class="card pathway-card"><h3>Public-key cryptography</h3><p>A sufficiently powerful, fault-tolerant quantum computer running Shor’s algorithm would threaten widely deployed RSA and elliptic-curve schemes used for key establishment and digital signatures. When such a machine may exist is unknown.</p></article>
+          <article class="card pathway-card"><h3>Harvest now, decrypt later</h3><p>An attacker may capture encrypted traffic today and retain it until future capabilities make decryption possible. Prioritize information that must remain confidential for years and currently relies on vulnerable public-key establishment.</p></article>
+          <article class="card pathway-card"><h3>Symmetric encryption and hashes</h3><p>Quantum search changes security estimates for some symmetric keys and hashes, but does not affect them in the same way as Shor affects RSA or elliptic curves. Follow current standards and parameter guidance rather than declaring AES “broken.”</p></article>
+          <article class="card pathway-card"><h3>Signatures and trust</h3><p>Certificates, software updates, firmware, signed documents and identity systems rely on signatures. Migration must cover both confidentiality and authenticity, including legacy devices and long-lived trust chains.</p></article>
+          <article class="card pathway-card"><h3>Post-quantum cryptography (PQC)</h3><p>PQC is cryptography designed to resist known classical and quantum attacks and runs on ordinary computers. NIST’s initial standards include <strong>ML-KEM</strong> for key establishment and <strong>ML-DSA</strong> and <strong>SLH-DSA</strong> for signatures. No algorithm is a lifetime guarantee.</p><a class="card-link" href="https://csrc.nist.gov/projects/post-quantum-cryptography" target="_blank" rel="noopener noreferrer">Explore the NIST standards &rarr;</a></article>
+          <article class="card pathway-card"><h3>PQC is not quantum key distribution</h3><p>PQC uses mathematical algorithms in conventional systems. Quantum key distribution uses quantum communication hardware and has different deployment and security requirements. One is not a drop-in synonym for the other.</p></article>
+        </div>
+      </section>
+      <section class="pathway-group" id="roadmap">
+        <div class="pathway-group-heading"><h2>What to do now: a practical roadmap</h2><p>Begin with discovery and risk, then test supported changes. Do not invent your own cryptography.</p></div>
+        <ol class="quantum-steps">
+          <li><strong>Assign ownership.</strong> Bring security, architecture, infrastructure, application owners, procurement, legal and risk teams together. Agree on a decision-maker and review cadence.</li>
+          <li><strong>Inventory cryptography.</strong> Find protocols, certificates, algorithms, libraries, dependencies, devices and third-party services across applications, networks, firmware, backups and build pipelines. Record owners, versions and update constraints.</li>
+          <li><strong>Prioritize by impact and lifetime.</strong> Identify sensitive data with long confidentiality needs, critical signing systems, long-lived devices and systems that are hard to update. Include suppliers and regulated obligations.</li>
+          <li><strong>Ask vendors for evidence.</strong> Request a product-specific migration roadmap, supported standards and versions, interoperability details, testing results, dependencies and upgrade plans. Track unresolved gaps.</li>
+          <li><strong>Test and migrate.</strong> Use vetted implementations and supported protocols; test certificate chains, latency, message sizes, device capacity, monitoring and rollback. Hybrid approaches may combine classical and PQC mechanisms when supported and appropriately designed.</li>
+          <li><strong>Build crypto agility.</strong> Make algorithms and parameters discoverable and replaceable, monitor new guidance, rehearse upgrades and revisit the inventory. Use applicable agency or industry timelines rather than assuming every deadline applies to every organization.</li>
+        </ol>
+        <p class="quantum-note"><a href="https://www.cisa.gov/topics/risk-management/quantum" target="_blank" rel="noopener noreferrer">CISA post-quantum initiative</a> &middot; <a href="https://www.nccoe.nist.gov/applied-cryptography/migration-to-pqc" target="_blank" rel="noopener noreferrer">NIST NCCoE migration project</a></p>
+      </section>
+      <section class="pathway-group" id="careers">
+        <div class="pathway-group-heading"><h2>Cybersecurity careers in a quantum world</h2><p>You do not need to become a physicist to contribute. Existing security experience is valuable.</p></div>
+        <div class="pathway-grid">
+          <article class="card pathway-card"><h3>Cryptographic engineer</h3><p>Work with approved libraries, protocols, key management and test suites. Learn public-key fundamentals, secure implementation, interoperability and side-channel considerations; do not design production algorithms casually.</p></article>
+          <article class="card pathway-card"><h3>Security architect or PKI specialist</h3><p>Map certificates, TLS, code signing, identity, hardware security modules and trust relationships. Design migration patterns, lifecycle management and fallback strategies with system owners.</p></article>
+          <article class="card pathway-card"><h3>Application and platform engineer</h3><p>Inventory dependencies, update supported libraries, test APIs and certificate chains, measure performance, and make safe rollout and rollback plans. Build repeatable evidence in a non-production lab.</p></article>
+          <article class="card pathway-card"><h3>Risk, governance and supplier assurance</h3><p>Connect data lifetime, business criticality, regulatory obligations and vendor roadmaps. Maintain a risk register and communicate uncertainty without promising an exact “Q-day.”</p></article>
+          <article class="card pathway-card"><h3>Research and quantum engineering</h3><p>Roles in algorithms, control, physics, hardware and error correction may require deeper mathematics or advanced study. Software, project management, technical writing and education also support the ecosystem.</p></article>
+          <article class="card pathway-card"><h3>Build a portfolio</h3><p>Create a fictional cryptographic inventory, risk-ranked migration plan and lab interoperability report using public documentation. Explain your assumptions and test results; never expose employer secrets or scan systems without permission.</p></article>
+        </div>
+      </section>
+      <section class="pathway-group" id="learning">
+        <div class="pathway-group-heading"><h2>Learning path and trusted resources</h2><p>Start with concepts, then choose a hands-on or governance track.</p></div>
+        <ol class="quantum-steps"><li><strong>Week 1:</strong> Learn bits, qubits, measurement and why quantum computers are specialized.</li><li><strong>Weeks 2–3:</strong> Review public-key cryptography, certificates, key exchange and signatures; map where your own lab uses them.</li><li><strong>Weeks 4–6:</strong> Read NIST and CISA migration guidance. Build a sample inventory and risk ranking for a fictional organization.</li><li><strong>Continue:</strong> Try a simulator or supported learning environment, review current standards and track implementation guidance. Some cloud services require an account or payment.</li></ol>
+        <div class="pathway-grid">
+          <a class="card pathway-card" href="https://quantum.cloud.ibm.com/learning/courses" target="_blank" rel="noopener noreferrer"><h3>IBM Quantum Learning</h3><p>Introductory lessons, circuits, algorithms and error correction.</p><span class="card-link">Explore courses &rarr;</span></a>
+          <a class="card pathway-card" href="https://qiskit.org/" target="_blank" rel="noopener noreferrer"><h3>Qiskit</h3><p>Open-source tools and documentation for experimenting with quantum circuits.</p><span class="card-link">Explore Qiskit &rarr;</span></a>
+          <a class="card pathway-card" href="https://csrc.nist.gov/projects/post-quantum-cryptography" target="_blank" rel="noopener noreferrer"><h3>NIST post-quantum project</h3><p>Standards, algorithm status and current guidance.</p><span class="card-link">Read NIST &rarr;</span></a>
+          <a class="card pathway-card" href="https://www.cisa.gov/topics/risk-management/quantum" target="_blank" rel="noopener noreferrer"><h3>CISA quantum readiness</h3><p>Risk-based preparation, inventories and migration resources.</p><span class="card-link">Read CISA &rarr;</span></a>
+          <a class="card pathway-card" href="https://www.nccoe.nist.gov/applied-cryptography/migration-to-pqc" target="_blank" rel="noopener noreferrer"><h3>NIST NCCoE migration</h3><p>Practical cryptographic discovery and transition projects.</p><span class="card-link">Explore migration &rarr;</span></a>
+        </div>
+        <p class="quantum-note">This educational guide is not a substitute for your organization’s security, legal or compliance advice. Technology and standards evolve; check the linked primary sources before making decisions.</p>
+      </section>
+    </div></div></section>
+  </main>
+  <footer class="site-footer"><div class="container footer-inner"><div class="footer-brand"><span class="logo-icon">&#x1F6E1;&#xFE0F;</span><span>CyberPro Hub</span></div><a href="index.html#new-guides">Explore all guides</a><a href="index.html">Home</a></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>

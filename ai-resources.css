@@ -1,0 +1,2 @@
+.ai-resources-page .ai-card-image { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: var(--radius-sm); margin-bottom: 1rem; background: var(--bg-alt); }
+.ai-resources-page .ai-info-image { display: block; width: min(100%, 360px); height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: var(--radius-sm); margin-bottom: 1rem; background: var(--bg-alt); }
