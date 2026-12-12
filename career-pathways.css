@@ -1,6 +1,7 @@
 .cyber-guide-card .personal-card-photo { height: auto; aspect-ratio: 16 / 9; }
 .red-guide-icon { display: grid; place-items: center; min-height: 100px; margin-bottom: 1rem; border: 1px solid var(--border); border-radius: var(--radius-sm); background: var(--surface); font-size: 2.8rem; }
 #living-off-the-land > h3 { margin: 1.5rem 0 1rem; color: var(--text); }
+#skill-map { min-width: 0; }
 .cyberpath-map-scroll { overflow-x: auto; margin: 1.25rem 0; }
 .cyberpath-map { display: block; width: 100%; min-width: 720px; max-width: 1000px; margin: auto; }
 .cyberpath-lines { fill: none; stroke: #29c5c7; stroke-width: 3; }
@@ -10,6 +11,10 @@
 .cyberpath-node rect { fill: #183143; stroke: #73cbd3; stroke-width: 2; }
 .cyberpath-node a:hover rect, .cyberpath-node a:focus rect { fill: #22576a; stroke: #fff; }
 .career-image-note { color: var(--text-muted); font-size: .875rem; margin-bottom: 1rem; }
+.pathway-expansion { margin-top: 1.5rem; }
+.pathway-expansion > summary { cursor: pointer; padding: 1rem; border: 1px solid var(--border); border-radius: var(--radius-sm); background: var(--surface); color: var(--text); font-weight: 700; }
+.pathway-expansion > .pathway-grid { margin-top: 1rem; }
+.pathway-expansion > p { margin: 1rem 0 0; color: var(--text-muted); }
 .career-map { max-width: 1050px; margin: 1.25rem 0; }
 .career-map-center { max-width: 420px; margin: 0 auto 1.3rem; padding: 1rem 1.25rem; text-align: center; border: 2px solid var(--accent); border-radius: var(--radius); background: var(--surface); }
 .career-map-center strong, .career-map-center span { display: block; }
