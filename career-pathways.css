@@ -1,0 +1,11 @@
+.cyber-guide-card .personal-card-photo { height: auto; aspect-ratio: 16 / 9; }
+.career-map { max-width: 1050px; margin: 1.25rem 0; }
+.career-map-center { max-width: 420px; margin: 0 auto 1.3rem; padding: 1rem 1.25rem; text-align: center; border: 2px solid var(--accent); border-radius: var(--radius); background: var(--surface); }
+.career-map-center strong, .career-map-center span { display: block; }
+.career-map-center span { margin-top: .25rem; color: var(--text-muted); }
+.career-map-branches { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: .8rem; }
+.career-map-branches > div { padding: 1rem; border: 1px solid var(--border); border-top: 3px solid var(--accent); border-radius: var(--radius-sm); background: var(--surface); }
+.career-map-branches h3 { margin: 0 0 .4rem; font-size: 1rem; color: var(--text); }
+.career-map-branches p { margin: 0 0 .55rem; color: var(--text-muted); font-size: .9rem; }
+.career-map-branches strong { color: var(--text); }
+.career-map-branches a { display: inline-block; margin: .2rem .65rem .2rem 0; color: var(--accent); font-size: .9rem; }
