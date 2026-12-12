@@ -1,0 +1,15 @@
+.career-resource-photo {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: var(--radius-sm);
+  margin-bottom: 1rem;
+  background: var(--bg-alt);
+}
+.career-resource-note {
+  color: var(--text-muted);
+  font-size: .875rem;
+  margin-bottom: 1rem;
+}
