@@ -10,6 +10,7 @@
 .prep-checklist { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 23rem), 1fr)); gap: .7rem 1.4rem; margin: 1rem 0 0; padding: 0; list-style: none; }
 .prep-checklist label { display: flex; align-items: flex-start; gap: .6rem; line-height: 1.45; color: var(--text); cursor: pointer; }
 .prep-checklist input { flex: 0 0 auto; width: 1.05rem; height: 1.05rem; margin-top: .2rem; accent-color: var(--accent); }
+.prep-item-photo { flex: 0 0 auto; width: 3.5rem; height: 3.5rem; border-radius: .45rem; object-fit: cover; }
 .prep-item-copy { min-width: 0; }
 .prep-priority { display: inline-block; margin-right: .4rem; padding: .05rem .35rem; border: 1px solid currentColor; border-radius: .3rem; font-size: .72rem; font-weight: 700; line-height: 1.4; }
 .prep-priority-1 { color: #e26464; }
@@ -33,7 +34,7 @@
 @media print {
   @page { margin: 12mm; }
   html, body { background: white !important; color: black !important; font: 10pt/1.35 Arial, sans-serif; }
-  .grid-bg, .site-header, .site-footer, .hero, .prep-print, .prep-intro, .prep-illustration, .prep-photo-credits { display: none !important; }
+  .grid-bg, .site-header, .site-footer, .hero, .prep-print, .prep-intro, .prep-illustration, .prep-item-photo, .prep-photo-credits { display: none !important; }
   .section, .section-alt, .prep-content, .container { display: block; width: auto; max-width: none; padding: 0; margin: 0; background: white !important; }
   .prep-unit { display: block; border: 0; border-radius: 0; background: white; padding: 0; margin: 0 0 1.5rem; }
   body.prep-print-selected .prep-unit:not(.prep-print-active) { display: none; }

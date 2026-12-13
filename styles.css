@@ -1977,12 +1977,22 @@ section[id] {
 [data-theme="light"] .update-radar-more:hover, [data-theme="light"] .update-radar-more:focus-visible { background: #703b1d; color: white; }
 @media (max-width: 850px) { #recent-updates-list { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 520px) { .update-radar { scroll-margin-top: 5rem; } #recent-updates-list { grid-template-columns: 1fr; } .radar-card-link > img, .radar-image-fallback { height: 10rem; } }
-@media (min-width: 901px) {
-  .home-page.site-nav-ready .header-inner { height: auto; min-height: 64px; flex-wrap: wrap; padding-top: .5rem; padding-bottom: .5rem; }
-  .home-page.site-nav-ready .header-inner .main-nav { order: 10; flex: 1 0 100%; flex-wrap: nowrap; justify-content: flex-start; overflow-x: auto; padding-bottom: .25rem; scrollbar-width: thin; scrollbar-color: var(--border-light) transparent; }
-  .home-page.site-nav-ready .header-inner .main-nav::-webkit-scrollbar { height: 4px; }
-  .home-page.site-nav-ready .header-inner .main-nav::-webkit-scrollbar-thumb { border-radius: 4px; background: var(--border-light); }
-  .home-page.site-nav-ready .header-inner .main-nav a { flex: 0 0 auto; }
-  .home-page.site-nav-ready .home-header-links, .home-page.site-nav-ready .header-resource-icons { display: none; }
-  .home-page.site-nav-ready .site-nav-local { display: block; }
+.site-nav-ready .header-inner { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); align-items: center; height: auto; min-height: 64px; gap: .5rem; padding-top: .5rem; padding-bottom: .5rem; }
+.site-nav-ready .header-inner > .site-nav-menu { grid-column: 1; grid-row: 1; justify-self: start; }
+.site-nav-ready .header-inner > .logo { grid-column: 2; grid-row: 1; justify-self: center; white-space: nowrap; }
+.site-nav-ready .header-inner > .site-search { grid-column: 3; grid-row: 1; justify-self: end; }
+.site-nav-ready .header-inner > .main-nav,
+.site-nav-ready .header-inner > .home-header-links,
+.site-nav-ready .header-inner > .header-resource-icons,
+.site-nav-ready .header-inner > .garden-link { display: none; }
+.site-nav-ready .logo-text { position: static; width: auto; height: auto; overflow: visible; clip-path: none; white-space: nowrap; }
+.site-nav-ready .site-nav-menu > summary, .site-nav-ready .site-search > summary { font-size: .875rem; gap: .4rem; padding: .45rem .7rem; }
+.site-nav-local { display: block; margin-bottom: .6rem; }
+.site-nav-panel { left: 1rem; right: auto; }
+.site-search-panel { right: 1rem; }
+.site-nav-theme { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: .75rem .15rem 0; border-top: 1px solid var(--border); font-size: .9rem; font-weight: 700; }
+@media (max-width: 400px) {
+  .site-nav-ready .header-inner > .logo { font-size: .95rem; gap: .25rem; }
+  .site-nav-ready .header-inner > .logo .logo-icon { font-size: 1.1rem; }
+  .site-nav-ready .site-nav-menu > summary, .site-nav-ready .site-search > summary { gap: .25rem; padding: .45rem; font-size: .8rem; }
 }

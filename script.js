@@ -39,7 +39,7 @@
   const menu = document.createElement('details');
   menu.className = 'site-nav-menu';
   const summary = document.createElement('summary');
-  summary.textContent = 'Menu';
+  summary.textContent = 'Guide';
   const panel = document.createElement('nav');
   panel.className = 'site-nav-panel';
   panel.setAttribute('aria-label', 'Site navigation');
@@ -91,23 +91,18 @@
     panel.appendChild(group);
   });
   menu.append(summary, panel);
-  const certifications = document.createElement('a');
-  certifications.className = 'site-cert-link';
-  certifications.href = 'certification-pathways.html';
-  certifications.textContent = 'Certifications';
-  if (currentPage === 'certification-pathways' || currentPage === 'certification-pathways.html') {
-    certifications.setAttribute('aria-current', 'page');
+  const themeToggle = header.querySelector('.theme-toggle');
+  if (themeToggle) {
+    const themeControls = document.createElement('div');
+    themeControls.className = 'site-nav-theme';
+    const themeLabel = document.createElement('span');
+    themeLabel.textContent = 'Change theme';
+    themeControls.append(themeLabel, themeToggle);
+    panel.appendChild(themeControls);
   }
-  header.insertBefore(certifications, header.querySelector('.theme-toggle'));
-  const eventsLink = document.createElement('a');
-  eventsLink.className = 'site-events-link';
-  eventsLink.href = 'cyber-events.html';
-  eventsLink.textContent = 'Events';
-  if (currentPage === 'cyber-events' || currentPage === 'cyber-events.html') {
-    eventsLink.setAttribute('aria-current', 'page');
-  }
-  header.insertBefore(eventsLink, header.querySelector('.theme-toggle'));
-  header.insertBefore(menu, header.querySelector('.theme-toggle'));
+  const logo = header.querySelector('.logo');
+  if (logo) logo.href = 'index.html';
+  header.insertBefore(menu, header.firstChild);
   const search = document.createElement('details');
   search.className = 'site-search';
   const searchSummary = document.createElement('summary');
@@ -131,7 +126,7 @@
   results.className = 'site-search-results';
   searchPanel.append(label, input, status, results);
   search.append(searchSummary, searchPanel);
-  header.insertBefore(search, menu.nextSibling);
+  header.appendChild(search);
 
   let searchIndex;
   let searchIndexRequest;
