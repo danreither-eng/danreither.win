@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-13T16:52:33.498Z",
+  "generatedAt": "2026-12-13T17:06:51.352Z",
   "updates": [
+    {
+      "title": "CyberPro Hub | Seasoned Practitioner Resources",
+      "url": "index.html",
+      "date": "2026-12-13T17:06:51.352Z",
+      "description": "Latest site updates",
+      "image": "img-home-refresh/around-the-hub.jpg"
+    },
     {
       "title": "CyberPathways | Turn Your Experience Into a Cyber Career",
       "url": "cyberpathways.html",
       "date": "2026-12-13T11:52:21-05:00",
       "description": "Refresh homepage resources and career starting points",
       "image": "img-cyberpathways-expansion/001.jpg"
-    },
-    {
-      "title": "CyberPro Hub | Seasoned Practitioner Resources",
-      "url": "index.html",
-      "date": "2026-12-13T11:52:21-05:00",
-      "description": "Refresh homepage resources and career starting points",
-      "image": "dan-reither-headshot.jpg"
     },
     {
       "title": "Site navigation and search",

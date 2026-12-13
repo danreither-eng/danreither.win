@@ -33,7 +33,7 @@ const imageOverrides = {
   'emergency-preparedness.html': 'img-emergency-preparedness/household-plan.jpg',
   'cyber-events.html': 'img-career-resources/005.jpg',
   'students-start-here.html': 'img-cyberpathways-careers/030.jpg',
-  'index.html': 'dan-reither-headshot.jpg',
+  'index.html': 'img-home-refresh/around-the-hub.jpg',
   'index.html#update-radar': 'img-cyberpathways-expansion/011.jpg'
 };
 const fallbackImages = [

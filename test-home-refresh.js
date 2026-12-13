@@ -24,3 +24,15 @@ test('fresh resources have distinct, credited local images', () => {
     assert.ok(credits.some(credit => image.endsWith(`/${credit.file}`)), image);
   }
 });
+
+test('Around the Hub does not reuse the personal homepage portrait', () => {
+  const builder = fs.readFileSync('build-recent-updates.js', 'utf8');
+  const homepage = fs.readFileSync('index.html', 'utf8');
+  const sources = JSON.parse(fs.readFileSync('img-home-refresh/sources.json', 'utf8'));
+  assert.match(builder, /'index\.html': 'img-home-refresh\/around-the-hub\.jpg'/);
+  assert.doesNotMatch(builder, /'index\.html': 'dan-reither-headshot\.jpg'/);
+  assert.match(homepage, /class="contact-portrait" src="dan-reither-headshot\.jpg"/);
+  assert.ok(fs.existsSync('img-home-refresh/around-the-hub.jpg'));
+  assert.ok(sources.some(source => source.file === 'around-the-hub.jpg' &&
+    source.source === 'https://www.pexels.com/photo/a-team-having-discussion-4623169/'));
+});
