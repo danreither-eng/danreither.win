@@ -1,6 +1,20 @@
 {
-  "generatedAt": "2026-12-13T18:42:14.590Z",
+  "generatedAt": "2026-12-13T18:50:41.258Z",
   "updates": [
+    {
+      "title": "Certification Career Pathways",
+      "url": "certification-pathways.html",
+      "date": "2026-12-13T13:50:27-05:00",
+      "description": "Use distinct certification and canning photos",
+      "image": "img-cyberpathways-careers/033.jpg"
+    },
+    {
+      "title": "Home Canning | My Garden",
+      "url": "garden-canning.html",
+      "date": "2026-12-13T13:50:27-05:00",
+      "description": "Use distinct certification and canning photos",
+      "image": "img-garden/canning/canning-safety-jars.png"
+    },
     {
       "title": "Beyond the Screen",
       "url": "beyond-the-screen.html",
@@ -84,13 +98,6 @@
       "date": "2026-12-13T11:52:21-05:00",
       "description": "Refresh homepage resources and career starting points",
       "image": "img-cyberpathways-expansion/001.jpg"
-    },
-    {
-      "title": "Certification Career Pathways",
-      "url": "certification-pathways.html",
-      "date": "2026-12-13T11:12:50-05:00",
-      "description": "Improve certification pathways and preparedness resources",
-      "image": "img-cyberpathways-careers/033.jpg"
     },
     {
       "title": "AWS Certified AI Practitioner Credential Guide",
