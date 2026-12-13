@@ -7,7 +7,7 @@ const hash = file => crypto.createHash('sha256').update(fs.readFileSync(file)).d
 const imageSources = html => [...html.matchAll(/<img\b[^>]*\bsrc=["']([^"']+)["']/gi)].map(match => match[1]);
 
 test('updated pages do not repeat photo content', () => {
-  for (const page of ['beyond-the-screen.html', 'household-cyber-handbook.html', 'garden-canning.html']) {
+  for (const page of ['beyond-the-screen.html', 'household-cyber-handbook.html', 'garden-canning.html', 'single-malt-scotch.html']) {
     const sources = imageSources(fs.readFileSync(page, 'utf8'));
     const hashes = sources.map(source => {
       assert.ok(fs.existsSync(source), `${page}: ${source}`);
@@ -26,7 +26,10 @@ test('new photographs are credited and not reused on another page', () => {
     ['garden-canning.html', 'img-garden/canning/unique-37338213.jpg', 'https://www.pexels.com/photo/assorted-jars-of-preserved-food-in-market-display-37338213/'],
     ['garden-canning.html', 'img-garden/canning/unique-9893190.jpg', 'https://www.pexels.com/photo/green-tomatoes-and-red-tomato-9893190/'],
     ['garden-canning.html', 'img-garden/canning/unique-6588431.jpg', 'https://www.pexels.com/photo/woman-packing-jar-with-orange-jam-6588431/'],
-    ['garden-canning.html', 'img-garden/canning/unique-17986741.jpg', 'https://www.pexels.com/photo/jars-of-jams-and-preserves-17986741/']
+    ['garden-canning.html', 'img-garden/canning/unique-17986741.jpg', 'https://www.pexels.com/photo/jars-of-jams-and-preserves-17986741/'],
+    ['reserve-shelf-image-credits.html', 'img-whisky/oban-flight.jpg', 'https://commons.wikimedia.org/wiki/File:Oban_whiskies.jpg'],
+    ['reserve-shelf-image-credits.html', 'img-whisky/balvenie-flight.jpg', 'https://www.pexels.com/photo/single-malt-scotch-whisky-with-crystal-glass-38845569/'],
+    ['reserve-shelf-image-credits.html', 'img-whisky/lagavulin-flight.jpg', 'https://commons.wikimedia.org/wiki/File:Lagavulin_Single_Malt_Scotch_Whisky_Aged_16_Years.jpg']
   ];
   const certHtml = fs.readFileSync('certification-pathways.html', 'utf8');
   for (const [card, id] of certHtml.matchAll(/<article class="card pathway-card cyber-guide-card"><img[^>]*src="img-cert-mindmap\/unique-cards\/(\d+)\.jpg"[\s\S]*?<\/article>/g)) {
@@ -34,7 +37,7 @@ test('new photographs are credited and not reused on another page', () => {
     assert.ok(source, `missing source for ${id}`);
     photos.push(['certification-pathways.html', `img-cert-mindmap/unique-cards/${id}.jpg`, source[0]]);
   }
-  assert.equal(photos.length, 19);
+  assert.equal(photos.length, 22);
   const pages = fs.readdirSync('.').filter(file => file.endsWith('.html'));
   const usesByHash = new Map();
   for (const candidate of pages) {
