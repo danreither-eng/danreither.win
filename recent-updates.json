@@ -1,6 +1,13 @@
 {
-  "generatedAt": "2026-12-13T17:47:30.328Z",
+  "generatedAt": "2026-12-13T17:59:30.087Z",
   "updates": [
+    {
+      "title": "Emergency Preparedness & Printable Checklists",
+      "url": "emergency-preparedness.html",
+      "date": "2026-12-13T12:59:17-05:00",
+      "description": "Use unique preparedness checklist photographs",
+      "image": "img-emergency-preparedness/household-plan.jpg"
+    },
     {
       "title": "CyberPro Hub | Seasoned Practitioner Resources",
       "url": "index.html",
@@ -28,13 +35,6 @@
       "date": "2026-12-13T11:52:21-05:00",
       "description": "Refresh homepage resources and career starting points",
       "image": "img-cyberpathways-expansion/001.jpg"
-    },
-    {
-      "title": "Emergency Preparedness & Printable Checklists",
-      "url": "emergency-preparedness.html",
-      "date": "2026-12-13T11:30:30-05:00",
-      "description": "Simplify site header and illustrate preparedness checklists",
-      "image": "img-emergency-preparedness/household-plan.jpg"
     },
     {
       "title": "Certification Career Pathways",
