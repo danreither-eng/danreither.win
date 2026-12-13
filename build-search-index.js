@@ -10,6 +10,7 @@ const entities = {
 function text(html) {
   return html
     .replace(/<(script|style|template)\b[^>]*>[\s\S]*?<\/\1\s*>/gi, ' ')
+    .replace(/<details id="prep-item-photo-credits">[\s\S]*?<\/details>/gi, ' ')
     .replace(/<!--[\s\S]*?-->/g, ' ')
     .replace(/<[^>]*>/g, ' ')
     .replace(/&(#x[0-9a-f]+|#\d+|[a-z]+);/gi, (match, entity) => {
