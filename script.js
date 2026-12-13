@@ -127,6 +127,26 @@
   searchPanel.append(label, input, status, results);
   search.append(searchSummary, searchPanel);
   header.appendChild(search);
+  const quickLinks = document.createElement('nav');
+  quickLinks.className = 'site-quick-links';
+  quickLinks.setAttribute('aria-label', 'Popular pages');
+  [
+    ['CyberPathways', 'cyberpathways.html'],
+    ['Career Launchpad', 'career-resources.html'],
+    ['CISO Mind Map', 'ciso-mind-map.html'],
+    ['Emergency Prep', 'emergency-preparedness.html'],
+    ['Events', 'cyber-events.html'],
+    ['Red Team Guide', 'red-team-field-guide.html']
+  ].forEach(([label, href]) => {
+    const link = document.createElement('a');
+    link.href = href;
+    link.textContent = label;
+    if (href.replace(/\.html$/, '') === currentPage || href === `${currentPage}.html`) {
+      link.setAttribute('aria-current', 'page');
+    }
+    quickLinks.appendChild(link);
+  });
+  header.appendChild(quickLinks);
 
   let searchIndex;
   let searchIndexRequest;

@@ -1,6 +1,13 @@
 {
-  "generatedAt": "2026-12-13T17:07:55.466Z",
+  "generatedAt": "2026-12-13T17:15:02.770Z",
   "updates": [
+    {
+      "title": "Site navigation and search",
+      "url": "index.html#update-radar",
+      "date": "2026-12-13T17:15:02.770Z",
+      "description": "Latest site updates",
+      "image": "img-cyberpathways-expansion/011.jpg"
+    },
     {
       "title": "CyberPro Hub | Seasoned Practitioner Resources",
       "url": "index.html",
@@ -14,13 +21,6 @@
       "date": "2026-12-13T11:52:21-05:00",
       "description": "Refresh homepage resources and career starting points",
       "image": "img-cyberpathways-expansion/001.jpg"
-    },
-    {
-      "title": "Site navigation and search",
-      "url": "index.html#update-radar",
-      "date": "2026-12-13T11:52:21-05:00",
-      "description": "Refresh homepage resources and career starting points",
-      "image": "img-cyberpathways-expansion/011.jpg"
     },
     {
       "title": "Emergency Preparedness & Printable Checklists",
