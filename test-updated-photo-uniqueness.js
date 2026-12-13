@@ -21,6 +21,13 @@ test('new photographs are credited and not reused on another page', () => {
   const photos = [
     ['beyond-the-screen.html', 'img-beyond/emergency-first-aid.jpg', 'https://www.pexels.com/photo/first-aid-kit-on-gray-background-5673523/'],
     ['beyond-the-screen.html', 'img-beyond/garden-to-table-photo.jpg', 'https://www.pexels.com/photo/a-person-mixing-a-salad-on-a-glass-bowl-7601411/'],
+    ['beyond-the-screen.html', 'img-beyond/canning-jars.jpg', 'https://www.pexels.com/photo/rustic-canned-goods-on-pantry-shelf-33369154/'],
+    ['beyond-the-screen.html', 'img-beyond/habanero-peppers.jpg', 'https://www.pexels.com/photo/habanero-peppers-stack-19787806/'],
+    ['beyond-the-screen.html', 'img-beyond/motorcycle-riding.jpg', 'https://www.pexels.com/photo/motorcyclist-in-full-gear-riding-on-a-scenic-road-32048391/'],
+    ['beyond-the-screen.html', 'img-beyond/bed-breakfast-breakfast.jpg', 'https://www.pexels.com/photo/tray-with-breakfast-on-bed-near-book-5591661/'],
+    ['beyond-the-screen.html', 'img-beyond/bourbon-glass.jpg', 'https://www.pexels.com/photo/whiskey-in-a-glass-and-bottle-on-brown-surface-11861633/'],
+    ['beyond-the-screen.html', 'img-beyond/wine-glass.jpg', 'https://www.pexels.com/photo/a-glass-and-bottle-of-red-wine-15063476/'],
+    ['beyond-the-screen.html', 'img-beyond/beer-glass.jpg', 'https://www.pexels.com/photo/a-clear-drinking-glass-with-beer-5538223/'],
     ['household-cyber-handbook.html', 'img-home-photos/financial-account-review.jpg', 'https://www.pexels.com/photo/finger-on-calculator-11350076/'],
     ['garden-canning.html', 'img-garden/canning/unique-35567499.jpg', 'https://www.pexels.com/photo/homemade-preserves-in-mason-jars-on-wooden-shelf-35567499/'],
     ['garden-canning.html', 'img-garden/canning/unique-37338213.jpg', 'https://www.pexels.com/photo/assorted-jars-of-preserved-food-in-market-display-37338213/'],
@@ -37,7 +44,7 @@ test('new photographs are credited and not reused on another page', () => {
     assert.ok(source, `missing source for ${id}`);
     photos.push(['certification-pathways.html', `img-cert-mindmap/unique-cards/${id}.jpg`, source[0]]);
   }
-  assert.equal(photos.length, 22);
+  assert.equal(photos.length, 29);
   const pages = fs.readdirSync('.').filter(file => file.endsWith('.html'));
   const usesByHash = new Map();
   for (const candidate of pages) {
