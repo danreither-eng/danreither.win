@@ -1,0 +1,48 @@
+[
+  {
+    "file": "img-guide-cards/home-computer.webp",
+    "title": "Home Computer Workstation",
+    "creator": "Mrs. Gemstone",
+    "source": "https://www.flickr.com/photos/21893264@N00/2215657406",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  {
+    "file": "img-guide-cards/quantum-seminar.jpg",
+    "title": "Quantum Annealing Seminar at Stanford",
+    "creator": "jurvetson",
+    "source": "https://www.flickr.com/photos/44124348109@N01/40086966251",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+    "file": "img-career-resources/010.jpg",
+    "title": "Futuristic AI robot",
+    "source": "https://www.pexels.com/photo/futuristic-ai-robot-with-metal-arm-in-black-and-white-29054365/"
+  },
+  {
+    "file": "img-career-resources/021.jpg",
+    "title": "Computer code on screen",
+    "source": "https://www.pexels.com/photo/close-up-of-computer-code-on-screen-41390004/"
+  },
+  {
+    "file": "img-cyberpathways-expansion/002.jpg",
+    "title": "Colleagues reviewing documents",
+    "source": "https://www.pexels.com/photo/elderly-man-and-woman-looking-at-documents-7433825/"
+  },
+  {
+    "file": "img-career-resources/003.jpg",
+    "title": "Eyeglasses and book on business paper",
+    "source": "https://www.pexels.com/photo/eyeglasses-and-book-on-business-paper-7948011/"
+  },
+  {
+    "file": "img-career-resources/023.jpg",
+    "title": "Network cables on a switch",
+    "source": "https://www.pexels.com/photo/close-up-photo-of-ethernet-cables-on-network-switch-6466143/"
+  },
+  {
+    "file": "img-career-resources/013.jpg",
+    "title": "Data server rack",
+    "source": "https://www.pexels.com/photo/close-up-of-a-data-server-rack-for-it-infrastructure-37605913/"
+  }
+]

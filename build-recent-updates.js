@@ -15,6 +15,7 @@ const assets = {
   'img-ciso-mind-map/': 'ciso-mind-map.html',
   'img-cert-mindmap/': 'certification-pathways.html',
   'img-career-resources/': 'career-resources.html',
+  'img-guide-cards/': 'index.html',
   'img-ai-resources/': 'ai-resources.html'
 };
 const relatedFiles = {

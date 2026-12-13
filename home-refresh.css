@@ -10,3 +10,9 @@
 .fresh-photo-credits { margin-top: 1.25rem; color: var(--text-muted); font-size: .85rem; }
 .fresh-photo-credits summary { cursor: pointer; color: var(--text); }
 .fresh-photo-credits a { color: var(--accent-bright); }
+#new-guides .pathway-card { overflow: hidden; padding: 1.25rem; }
+#new-guides .guide-card-photo { display: block; width: calc(100% + 2.5rem); max-width: none; height: 10.5rem; margin: -1.25rem -1.25rem 1rem; border-radius: .75rem .75rem 0 0; object-fit: cover; }
+.guide-photo-credits { margin-top: 1.25rem; color: var(--text-muted); font-size: .85rem; }
+.guide-photo-credits summary { cursor: pointer; color: var(--text); }
+.guide-photo-credits ul { padding-left: 1.5rem; }
+.guide-photo-credits a { color: var(--accent-bright); }

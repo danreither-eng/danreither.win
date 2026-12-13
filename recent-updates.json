@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-13T17:16:33.570Z",
+  "generatedAt": "2026-12-13T17:29:09.730Z",
   "updates": [
+    {
+      "title": "CyberPro Hub | Seasoned Practitioner Resources",
+      "url": "index.html",
+      "date": "2026-12-13T17:29:09.730Z",
+      "description": "Latest site updates",
+      "image": "img-home-refresh/around-the-hub.jpg"
+    },
     {
       "title": "Site navigation and search",
       "url": "index.html#update-radar",
       "date": "2026-12-13T12:16:21-05:00",
       "description": "Add popular page links to site header",
       "image": "img-cyberpathways-expansion/011.jpg"
-    },
-    {
-      "title": "CyberPro Hub | Seasoned Practitioner Resources",
-      "url": "index.html",
-      "date": "2026-12-13T12:07:43-05:00",
-      "description": "Replace Around the Hub portrait with stock photo",
-      "image": "img-home-refresh/around-the-hub.jpg"
     },
     {
       "title": "CyberPathways | Turn Your Experience Into a Cyber Career",
