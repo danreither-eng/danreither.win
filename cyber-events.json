@@ -1,0 +1,100 @@
+{
+  "updatedAt": "2026-12-13T15:47:36.573Z",
+  "manualReviewedAt": "2026-12-13",
+  "sources": [
+    {
+      "id": "philadelphia",
+      "url": "https://www.securitycalendar.com/philadelphia-pa.html",
+      "lastSuccess": "2026-12-13T15:47:36.573Z",
+      "error": null
+    },
+    {
+      "id": "newark",
+      "url": "https://www.securitycalendar.com/newark-de.html",
+      "lastSuccess": "2026-12-13T15:47:36.573Z",
+      "error": null
+    }
+  ],
+  "events": [
+    {
+      "id": "philadelphia-87794ede84c9b4eb",
+      "title": "DC215 Malware Village: Hi, this is Gabe from help desk, can you download this malware?",
+      "start": "2027-01-06",
+      "end": "2027-01-06",
+      "location": "Reclaimers Hall, 319 N 11th St, Room 5L, Philadelphia, PA",
+      "url": "https://www.meetup.com/dc_215/events/317262568/",
+      "note": "Listed by SecurityCalendar; check the organizer for current details.",
+      "source": "philadelphia"
+    },
+    {
+      "id": "gartner-philadelphia-inner-circle-2027",
+      "title": "Gartner Philadelphia CISO Community Inner Circle",
+      "start": "2027-03-09",
+      "end": "2027-03-09",
+      "location": "Estia Restaurant, Philadelphia, PA",
+      "url": "https://www.evanta.com/ciso/philadelphia/philadelphia-ciso-inner-circle-9494",
+      "note": "CISO peer dinner; attendance eligibility and application requirements apply.",
+      "source": "manual"
+    },
+    {
+      "id": "futurecon-philadelphia-2027",
+      "title": "FutureCon Philadelphia Cybersecurity Conference",
+      "start": "2027-03-18",
+      "end": "2027-03-18",
+      "location": "Sheraton Valley Forge Hotel, King of Prussia, PA",
+      "url": "https://futureconevents.com/events/philadelphia-pa-2027/",
+      "note": "Hybrid conference. Verify current attendance requirements with the organizer.",
+      "source": "manual"
+    },
+    {
+      "id": "official-summit-philadelphia-2027",
+      "title": "The Official Cybersecurity Summit: Philadelphia",
+      "start": "2027-04-22",
+      "end": "2027-04-22",
+      "location": "Philadelphia, PA; confirm venue with organizer",
+      "url": "https://cyberriskalliance.swoogo.com/philadelphia-spring-2027/13369999",
+      "note": "The organizer's pages differ on the venue; confirm before making plans.",
+      "source": "manual"
+    },
+    {
+      "id": "secureworld-philadelphia-2027",
+      "title": "SecureWorld Philadelphia",
+      "start": "2027-05-05",
+      "end": "2027-05-06",
+      "location": "Valley Forge Casino Resort Event Center, King of Prussia, PA",
+      "url": "https://events.secureworld.io/agenda/philadelphia-pa-2027/",
+      "note": "The organizer page also displays a conflicting past-event banner; verify status before booking.",
+      "source": "manual"
+    },
+    {
+      "id": "netdiligence-philadelphia-2027",
+      "title": "NetDiligence Cyber Risk Summit Philadelphia",
+      "start": "2027-09-27",
+      "end": "2027-09-29",
+      "location": "Loews Philadelphia Hotel, Philadelphia, PA",
+      "url": "https://www.cyberinsuranceacademy.com/event-new/netdiligence-cyber-risk-summit-philadelphia-2027/",
+      "note": "Third-party listing; organizer confirmation of 2027 dates and venue was not found. Verify before booking.",
+      "source": "manual"
+    },
+    {
+      "id": "cisox-philadelphia-2027",
+      "title": "CISOXPhiladelphia",
+      "start": "2027-10-19",
+      "end": "2027-10-19",
+      "location": "Philadelphia, PA; venue to be confirmed",
+      "url": "https://edsxevents.com/xseries-event/191027cisoxsphiladelphia/",
+      "note": "Attendance is aimed at senior cybersecurity executives; confirm eligibility with the organizer.",
+      "source": "manual"
+    },
+    {
+      "id": "gartner-philadelphia-ciso-summit-2027",
+      "title": "Gartner Philadelphia CISO Community Executive Summit",
+      "start": "2027-11-09",
+      "end": "2027-11-09",
+      "location": "W Philadelphia, Philadelphia, PA",
+      "url": "https://www.evanta.com/ciso/philadelphia/philadelphia-ciso-executive-summit-8453",
+      "note": "CISO executive summit; confirm participation eligibility with the organizer.",
+      "source": "manual"
+    }
+  ]
+}

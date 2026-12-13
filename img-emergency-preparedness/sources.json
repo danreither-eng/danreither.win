@@ -1,0 +1,22 @@
+[
+  {"section":"start","file":"household-plan.jpg","id":8188711,"source":"https://www.pexels.com/photo/a-family-sitting-at-the-table-8188711/","description":"Family together at a table"},
+  {"section":"go-bag","file":"go-bag.jpg","id":6694800,"source":"https://www.pexels.com/photo/khaki-backpack-with-survival-kit-on-the-ground-6694800/","description":"Backpack and first-aid supplies"},
+  {"section":"home-supplies","file":"home-supplies.jpg","id":6590918,"source":"https://www.pexels.com/photo/canned-goods-and-bottle-of-water-in-a-carton-box-6590918/","description":"Canned food and bottled water"},
+  {"section":"vehicles","file":"vehicle.jpg","id":16108083,"source":"https://www.pexels.com/photo/car-on-road-in-snow-16108083/","description":"A vehicle on a snowy road"},
+  {"section":"shelter","file":"shelter.jpg","id":8213218,"source":"https://www.pexels.com/photo/a-family-spending-time-together-at-home-8213218/","description":"Family spending time together at home"},
+  {"section":"household","file":"children.jpg","id":20194638,"source":"https://www.pexels.com/photo/happy-family-with-two-children-20194638/","description":"Parents and children together"},
+  {"section":"accessibility","file":"care.jpg","id":29372722,"source":"https://www.pexels.com/photo/caring-senior-assistance-in-cozy-home-setting-29372722/","description":"Caregiver assisting an older adult"},
+  {"section":"pets","file":"pets.jpg","id":1909802,"source":"https://www.pexels.com/photo/photo-of-people-holding-siamese-cat-and-chihuahua-1909802/","description":"People holding a dog and cat"},
+  {"section":"communications","file":"radio.jpg","id":38753075,"source":"https://www.pexels.com/photo/emergency-radios-and-weather-alert-devices-38753075/","description":"Emergency radios and weather-alert devices"},
+  {"section":"power","file":"supplies.jpg","id":5125690,"source":"https://www.pexels.com/photo/first-aid-and-surival-kits-5125690/","description":"Emergency supplies including a first-aid kit"},
+  {"section":"flood","file":"flood.jpg","id":13782356,"source":"https://www.pexels.com/photo/street-flooded-after-rain-13782356/","description":"Flooded street after heavy rain"},
+  {"section":"tornado","file":"storm.jpg","id":13840223,"source":"https://www.pexels.com/photo/dramatic-sky-with-clouds-and-a-thunderstorm-at-night-13840223/","description":"Lightning illuminating a stormy sky"},
+  {"section":"wildfire","file":"wildfire.jpg","id":28811873,"source":"https://www.pexels.com/photo/scorched-forest-landscape-after-wildfire-28811873/","description":"Forest landscape after wildfire"},
+  {"section":"hurricane","file":"hurricane.jpg","id":16313103,"source":"https://www.pexels.com/photo/palm-trees-during-a-hurricane-16313103/","description":"Trees bending in a tropical storm"},
+  {"section":"winter","file":"winter.jpg","id":15299236,"source":"https://www.pexels.com/photo/car-on-road-during-snowstorm-15299236/","description":"Vehicle during a snowstorm"},
+  {"section":"earthquake","file":"earthquake.jpg","id":15823390,"source":"https://www.pexels.com/photo/demolished-building-after-earthquake-15823390/","description":"Building damage following an earthquake"},
+  {"section":"fire","file":"fire.jpg","id":19832611,"source":"https://www.pexels.com/photo/firefighters-putting-out-a-house-19832611/","description":"Firefighters responding to a house fire"},
+  {"section":"heat","file":"heat.jpg","id":2994353,"source":"https://www.pexels.com/photo/stop-extreme-heat-danger-signage-2994353/","description":"Extreme heat warning sign"},
+  {"section":"recovery","file":"recovery.jpg","id":31922550,"source":"https://www.pexels.com/photo/outdoor-volunteer-team-meeting-in-rural-setting-31922550/","description":"Volunteers meeting together outdoors"},
+  {"section":"sources","file":"planning.jpg","id":8828439,"source":"https://www.pexels.com/photo/still-life-with-notebook-and-pined-map-8828439/","description":"Map, compass and notebook"}
+]

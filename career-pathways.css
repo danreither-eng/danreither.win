@@ -40,3 +40,25 @@
   .certification-map-row ol { grid-template-columns: 1fr; gap: .55rem; }
   .certification-map-row li + li::before { content: "\2193"; left: 50%; top: -.35rem; transform: translate(-50%, -50%); }
 }
+.route-tracks { margin: 2rem 0; }
+.route-tracks > p { color: var(--text-muted); margin: .4rem 0 1rem; }
+.route-track-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 1rem; }
+.route-track { overflow: hidden; border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); }
+.route-track > img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+.route-track-body { padding: 1rem; }
+.route-track h3 { margin: 0 0 .65rem; color: var(--text); }
+.route-track p { margin: .55rem 0; color: var(--text-muted); font-size: .9rem; }
+.route-track strong { color: var(--text); }
+.route-track a { color: var(--accent-bright); font-weight: 600; }
+.route-track .route-photo-credit { margin-left: .65rem; font-size: .8rem; font-weight: 400; }
+.route-track-map { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .6rem; padding: 0; margin: .9rem 0; list-style: none; }
+.route-track-map li { position: relative; padding: .6rem; border: 1px solid var(--border-light); border-radius: var(--radius-sm); color: var(--text); font-size: .78rem; line-height: 1.35; }
+.route-track-map li span { display: block; margin-bottom: .3rem; color: var(--accent-bright); font-weight: 700; }
+.route-track-map li + li::before { content: "\2192"; position: absolute; left: -.57rem; top: 50%; transform: translate(-50%, -50%); color: var(--accent-bright); font-weight: 700; }
+.cert-detail { padding-top: 2rem; padding-bottom: 3rem; max-width: 1000px; }
+.cert-detail > p, .cert-detail section p { margin: 1rem 0; }
+.cert-detail > .pathway-card { max-width: 680px; margin: 1.5rem 0; }
+@media (max-width: 450px) {
+  .route-track-map { grid-template-columns: 1fr; gap: .55rem; }
+  .route-track-map li + li::before { content: "\2193"; left: 50%; top: -.35rem; transform: translate(-50%, -50%); }
+}

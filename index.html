@@ -19,7 +19,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=header-20261213b">
+  <link rel="stylesheet" href="styles.css?v=events-20261213c">
   <link rel="stylesheet" href="field-guides.css?v=quantum-1">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛡️</text></svg>">
 </head>
@@ -69,6 +69,13 @@
         <div class="hero-badge">Me / Dan Reither</div>
         <h1>Dan Reither.<br><span class="gradient-text">Cybersecurity practitioner.</span></h1>
         <p class="hero-sub">I built CyberPro Hub to help cybersecurity practitioners cut through the noise with curated news, expert voices, podcasts, tools, and Philadelphia-area community resources.</p>
+        <section class="update-radar" id="update-radar" aria-labelledby="update-radar-heading">
+          <h2 id="update-radar-heading">Cyber Update Radar</h2>
+          <p id="recent-updates-status" aria-live="polite">Loading recent updates...</p>
+          <ul id="recent-updates-list"></ul>
+          <button type="button" class="update-radar-more" id="recent-updates-more" hidden>Show all updates</button>
+          <noscript>Enable JavaScript to see the latest updates.</noscript>
+        </section>
         <p class="credential-row"><strong>Credentials</strong> CCISO · CISM · CISSP · CEH · GCIH</p>
         <div class="profile-focus" aria-label="CyberPro Hub highlights">
           <span>Practical security resources</span>
@@ -1880,6 +1887,7 @@
   </footer>
 
   <a href="#me" class="back-to-top" id="backToTop" aria-label="Back to top" hidden>↑</a>
-  <script src="script.js?v=header-20261213b"></script>
+  <script src="script.js?v=events-20261213c"></script>
+  <script src="recent-updates.js?v=1" defer></script>
 </body>
 </html>

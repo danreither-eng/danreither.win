@@ -12,7 +12,7 @@
       ['Quantum Computing & Cybersecurity', 'quantum-computing.html'], ['Signal Boost', 'signal-boost.html']
     ]],
     ['Careers & learning', [
-      ['Career Launchpad', 'career-resources.html'], ['CyberPathways', 'cyberpathways.html'],
+      ['Career Launchpad', 'career-resources.html'], ['CyberPathways', 'cyberpathways.html'], ['Cyber Events Calendar', 'cyber-events.html'],
       ['Certification Career Pathways', 'certification-pathways.html'], ['Students Start Here', 'students-start-here.html']
     ]],
     ['Home technology', [
@@ -99,6 +99,14 @@
     certifications.setAttribute('aria-current', 'page');
   }
   header.insertBefore(certifications, header.querySelector('.theme-toggle'));
+  const eventsLink = document.createElement('a');
+  eventsLink.className = 'site-events-link';
+  eventsLink.href = 'cyber-events.html';
+  eventsLink.textContent = 'Events';
+  if (currentPage === 'cyber-events' || currentPage === 'cyber-events.html') {
+    eventsLink.setAttribute('aria-current', 'page');
+  }
+  header.insertBefore(eventsLink, header.querySelector('.theme-toggle'));
   header.insertBefore(menu, header.querySelector('.theme-toggle'));
   const search = document.createElement('details');
   search.className = 'site-search';

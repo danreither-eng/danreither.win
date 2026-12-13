@@ -1,0 +1,119 @@
+// Build the homepage's rolling seven-day, page-level change feed from Git history.
+const fs = require('fs');
+const path = require('path');
+const { execFileSync } = require('child_process');
+
+const root = __dirname;
+const output = path.join(root, 'recent-updates.json');
+const maxAge = 7 * 24 * 60 * 60 * 1000;
+const assets = {
+  'img-emergency-preparedness/': 'emergency-preparedness.html',
+  'img-cyberpathways-expansion/': 'cyberpathways.html',
+  'img-cyberpathways-careers/': 'cyberpathways.html',
+  'img-ciso-mind-map/': 'ciso-mind-map.html',
+  'img-career-resources/': 'career-resources.html',
+  'img-ai-resources/': 'ai-resources.html'
+};
+const relatedFiles = {
+  'emergency-preparedness.css': ['emergency-preparedness.html'],
+  'emergency-preparedness.js': ['emergency-preparedness.html'],
+  'cyber-events.css': ['cyber-events.html'],
+  'cyber-events.js': ['cyber-events.html'],
+  'cyber-events-seed.json': ['cyber-events.html'],
+  'cyber-events.json': ['cyber-events.html'],
+  'career-pathways.css': ['certification-pathways.html']
+};
+const git = (...args) => execFileSync('git', args, { cwd: root, encoding: 'utf8', maxBuffer: 64 * 1024 * 1024 }).trimEnd();
+const validPath = value => /^[a-zA-Z0-9][a-zA-Z0-9._/-]*$/.test(value) && !value.split('/').includes('..');
+const normalizeHtml = html => html.replace(/\r\n/g, '\n')
+  .replace(/(styles\.css|script\.js|career-pathways\.css)\?v=[^"'\s>]+/g, '$1');
+
+function isMeaningful(file, before, after) {
+  if (file.endsWith('.html')) return normalizeHtml(before || '') !== normalizeHtml(after || '');
+  if (file === 'cyber-events.json' && before && after) {
+    try { return JSON.stringify(JSON.parse(before).events) !== JSON.stringify(JSON.parse(after).events); } catch { return true; }
+  }
+  return true;
+}
+
+function titleFor(file) {
+  const full = path.join(root, file);
+  if (!fs.existsSync(full)) return null;
+  const html = fs.readFileSync(full, 'utf8');
+  const match = html.match(/<title\b[^>]*>([\s\S]*?)<\/title>/i);
+  if (!match) return null;
+  return match[1].replace(/<[^>]*>/g, '').replace(/\s*\|\s*CyberPro Hub.*/i, '')
+    .replace(/&amp;/g, '&').replace(/&#39;/g, "'").replace(/&quot;/g, '"').trim();
+}
+
+function routesFor(file) {
+  if (!validPath(file)) return [];
+  if (file.endsWith('.html')) return [file];
+  if (relatedFiles[file]) return relatedFiles[file];
+  const prefix = Object.keys(assets).find(item => file.startsWith(item));
+  return prefix ? [assets[prefix]] : [];
+}
+
+function show(revision, file) {
+  if (!revision) return '';
+  if (!git('ls-tree', '-r', '--name-only', revision, '--', file)) return '';
+  return execFileSync('git', ['show', `${revision}:${file}`], {
+    cwd: root, encoding: 'utf8', maxBuffer: 64 * 1024 * 1024
+  });
+}
+
+function build() {
+  const now = Date.now();
+  const cutoff = now - maxAge;
+  const log = git('log', '--first-parent', `--since=${new Date(cutoff).toISOString()}`,
+    '--format=%H%x09%cI%x09%s');
+  const commits = log ? log.split('\n').map(line => {
+    const [sha, date, ...subject] = line.split('\t');
+    return { sha, date, subject: subject.join('\t') };
+  }) : [];
+  const changes = [];
+  const dirty = git('status', '--porcelain', '--untracked-files=all').split('\n').filter(Boolean)
+    .map(line => line.slice(3).replace(/\\/g, '/')).filter(validPath);
+  if (dirty.length) changes.push({
+    date: new Date(now).toISOString(), subject: 'Latest site updates',
+    files: dirty, before: 'HEAD', working: true
+  });
+  for (const commit of commits) {
+    const parent = git('rev-list', '--parents', '-n', '1', commit.sha).split(' ')[1] || null;
+    const files = git('diff-tree', '--root', '--no-commit-id', '--name-only', '--no-renames', '-r', '-m',
+      '--first-parent', commit.sha).split('\n').filter(Boolean);
+    changes.push({ ...commit, files, before: parent });
+  }
+  const found = new Map();
+  for (const change of changes) {
+    const timestamp = Date.parse(change.date);
+    if (!Number.isFinite(timestamp) || timestamp < cutoff || timestamp > now + 60000) continue;
+    for (const file of change.files) {
+      if (!validPath(file)) continue;
+      const routes = routesFor(file);
+      if (routes.length && (file.endsWith('.html') || file === 'cyber-events.json')) {
+        const before = show(change.before, file);
+        const after = change.working
+          ? (fs.existsSync(path.join(root, file)) ? fs.readFileSync(path.join(root, file), 'utf8') : '')
+          : show(change.sha, file);
+        if (!isMeaningful(file, before, after)) continue;
+      }
+      for (const route of routes) {
+        const title = titleFor(route);
+        if (title && !found.has(route)) found.set(route, { title, url: route, date: change.date, description: change.subject });
+      }
+      if ((file === 'script.js' || file === 'styles.css') && !found.has('navigation')) {
+        found.set('navigation', { title: 'Site navigation and search', url: 'index.html#update-radar', date: change.date, description: change.subject });
+      }
+    }
+  }
+  const updates = [...found.values()].sort((a, b) => Date.parse(b.date) - Date.parse(a.date) ||
+    Number(a.url.startsWith('cert-')) - Number(b.url.startsWith('cert-')) || a.title.localeCompare(b.title));
+  fs.writeFileSync(output, JSON.stringify({ generatedAt: new Date(now).toISOString(), updates }, null, 2) + '\n');
+  console.log(`Recorded ${updates.length} recently updated pages.`);
+}
+
+if (require.main === module) {
+  try { build(); } catch (error) { console.error(`Could not build recent updates: ${error.message}`); process.exitCode = 1; }
+}
+module.exports = { normalizeHtml, isMeaningful, routesFor };

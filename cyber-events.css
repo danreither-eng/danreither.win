@@ -1,0 +1,25 @@
+.events-content { display: grid; gap: 1.5rem; }
+.events-panel { padding: clamp(1rem, 3vw, 1.6rem); border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); }
+.events-panel h2 { color: var(--text); margin-bottom: .6rem; }
+.events-panel > p { color: var(--text-muted); margin: .6rem 0 1rem; }
+.events-panel a { color: var(--accent-bright); }
+.events-panel ul { padding-left: 1.4rem; }
+.events-panel li { margin: .6rem 0; }
+.calendar-controls { display: flex; align-items: center; justify-content: space-between; gap: .5rem; margin: 1.5rem 0 .75rem; }
+.calendar-controls h3 { margin: 0; text-align: center; font-size: 1.1rem; }
+.calendar-controls button, .event-download { padding: .5rem .7rem; border: 1px solid var(--border-light); border-radius: var(--radius-sm); background: var(--bg-alt); color: var(--text); font: inherit; font-size: .85rem; cursor: pointer; }
+.calendar-controls button:disabled { opacity: .4; cursor: default; }
+.calendar-controls button:focus-visible, .event-download:focus-visible, .events-panel a:focus-visible { outline: 2px solid var(--accent-bright); outline-offset: 3px; }
+.calendar-scroll { overflow-x: auto; margin-bottom: 1.5rem; }
+.events-calendar { width: 100%; min-width: 400px; table-layout: fixed; border-collapse: collapse; }
+.events-calendar th, .events-calendar td { padding: .45rem; border: 1px solid var(--border); text-align: left; vertical-align: top; }
+.events-calendar th { font-size: .8rem; color: var(--text-muted); }
+.events-calendar td { height: 4.5rem; font-size: .9rem; }
+.events-calendar td.has-events { background: var(--bg-alt); }
+.events-calendar td a { display: block; font-size: .75rem; }
+.event-card { margin: 1rem 0; padding: 1rem; border: 1px solid var(--border); border-radius: var(--radius-sm); background: var(--bg-alt); }
+.event-card h4 { margin: 0 0 .35rem; font-size: 1.05rem; }
+.event-card p { margin: .3rem 0; color: var(--text-muted); }
+.event-card .event-download { margin-top: .5rem; }
+.events-warning { color: var(--text) !important; font-weight: 700; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
