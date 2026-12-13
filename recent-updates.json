@@ -1,467 +1,544 @@
 {
-  "generatedAt": "2026-12-13T15:53:11.430Z",
+  "generatedAt": "2026-12-13T16:12:04.864Z",
   "updates": [
     {
       "title": "Certification Career Pathways",
       "url": "certification-pathways.html",
-      "date": "2026-12-13T10:52:27-05:00",
-      "description": "Expand certification pathways and site guides"
+      "date": "2026-12-13T16:12:04.864Z",
+      "description": "Latest site updates",
+      "image": "img-cyberpathways-careers/033.jpg"
     },
     {
       "title": "CyberPro Hub | Seasoned Practitioner Resources",
       "url": "index.html",
-      "date": "2026-12-13T10:52:27-05:00",
-      "description": "Expand certification pathways and site guides"
+      "date": "2026-12-13T16:12:04.864Z",
+      "description": "Latest site updates",
+      "image": "dan-reither-headshot.jpg"
     },
     {
       "title": "Emergency Preparedness & Printable Checklists",
       "url": "emergency-preparedness.html",
-      "date": "2026-12-13T10:52:27-05:00",
-      "description": "Expand certification pathways and site guides"
+      "date": "2026-12-13T16:12:04.864Z",
+      "description": "Latest site updates",
+      "image": "img-emergency-preparedness/household-plan.jpg"
+    },
+    {
+      "title": "Site navigation and search",
+      "url": "index.html#update-radar",
+      "date": "2026-12-13T16:12:04.864Z",
+      "description": "Latest site updates",
+      "image": "img-cyberpathways-expansion/011.jpg"
     },
     {
       "title": "Philadelphia Cybersecurity Events 2027",
       "url": "cyber-events.html",
       "date": "2026-12-13T10:52:27-05:00",
-      "description": "Expand certification pathways and site guides"
-    },
-    {
-      "title": "Site navigation and search",
-      "url": "index.html#update-radar",
-      "date": "2026-12-13T10:52:27-05:00",
-      "description": "Expand certification pathways and site guides"
+      "description": "Expand certification pathways and site guides",
+      "image": "img-career-resources/005.jpg"
     },
     {
       "title": "AWS Certified AI Practitioner Credential Guide",
       "url": "cert-aws-certified-ai-practitioner.html",
       "date": "2026-12-13T10:52:27-05:00",
-      "description": "Expand certification pathways and site guides"
+      "description": "Expand certification pathways and site guides",
+      "image": "img-cyberpathways-expansion/090.jpg"
     },
     {
       "title": "AWS Certified Cloud Practitioner Credential Guide",
       "url": "cert-aws-certified-cloud-practitioner.html",
       "date": "2026-12-13T10:52:27-05:00",
-      "description": "Expand certification pathways and site guides"
+      "description": "Expand certification pathways and site guides",
+      "image": "img-cyberpathways-expansion/016.jpg"
     },
     {
       "title": "AWS Certified Data Engineer – Associate Credential Guide",
       "url": "cert-aws-certified-data-engineer-associate.html",
       "date": "2026-12-13T10:52:27-05:00",
-      "description": "Expand certification pathways and site guides"
+      "description": "Expand certification pathways and site guides",
+      "image": "img-cyberpathways-expansion/066.jpg"
     },
     {
       "title": "AWS Certified Machine Learning Engineer – Associate Credential Guide",
       "url": "cert-aws-certified-machine-learning-engineer-associate.html",
       "date": "2026-12-13T10:52:27-05:00",
-      "description": "Expand certification pathways and site guides"
+      "description": "Expand certification pathways and site guides",
+      "image": "img-cyberpathways-expansion/049.jpg"
     },
     {
       "title": "AWS Certified Security – Specialty Credential Guide",
       "url": "cert-aws-certified-security-specialty.html",
       "date": "2026-12-13T10:52:27-05:00",
-      "description": "Expand certification pathways and site guides"
+      "description": "Expand certification pathways and site guides",
+      "image": "img-cyberpathways-expansion/095.jpg"
     },
     {
       "title": "AWS Certified Solutions Architect – Associate Credential Guide",
       "url": "cert-aws-certified-solutions-architect-associate.html",
       "date": "2026-12-13T10:52:27-05:00",
-      "description": "Expand certification pathways and site guides"
+      "description": "Expand certification pathways and site guides",
+      "image": "img-cyberpathways-expansion/108.jpg"
     },
     {
       "title": "Certified Kubernetes Administrator (CKA) Credential Guide",
       "url": "cert-certified-kubernetes-administrator-cka.html",
       "date": "2026-12-13T10:52:27-05:00",
-      "description": "Expand certification pathways and site guides"
+      "description": "Expand certification pathways and site guides",
+      "image": "img-cyberpathways-expansion/111.jpg"
     },
     {
       "title": "Certified Kubernetes Security Specialist (CKS) Credential Guide",
       "url": "cert-certified-kubernetes-security-specialist-cks.html",
       "date": "2026-12-13T10:52:27-05:00",
-      "description": "Expand certification pathways and site guides"
+      "description": "Expand certification pathways and site guides",
+      "image": "img-cyberpathways-expansion/096.jpg"
     },
     {
       "title": "Cisco Certified Network Associate (CCNA) Credential Guide",
       "url": "cert-cisco-certified-network-associate-ccna.html",
       "date": "2026-12-13T10:52:27-05:00",
-      "description": "Expand certification pathways and site guides"
+      "description": "Expand certification pathways and site guides",
+      "image": "img-cyberpathways-expansion/103.jpg"
     },
     {
       "title": "Cisco Certified Network Professional Enterprise Credential Guide",
       "url": "cert-cisco-certified-network-professional-enterprise.html",
       "date": "2026-12-13T10:52:27-05:00",
-      "description": "Expand certification pathways and site guides"
+      "description": "Expand certification pathways and site guides",
+      "image": "img-cyberpathways-expansion/296.jpg"
     },
     {
       "title": "Cisco Certified Support Technician Networking Credential Guide",
       "url": "cert-cisco-certified-support-technician-networking.html",
       "date": "2026-12-13T10:52:27-05:00",
-      "description": "Expand certification pathways and site guides"
+      "description": "Expand certification pathways and site guides",
+      "image": "img-cyberpathways-expansion/129.jpg"
     },
     {
       "title": "CompTIA A+ Credential Guide",
       "url": "cert-comptia-a.html",
       "date": "2026-12-13T10:52:27-05:00",
-      "description": "Expand certification pathways and site guides"
+      "description": "Expand certification pathways and site guides",
+      "image": "img-cyberpathways-expansion/105.jpg"
     },
     {
       "title": "CompTIA CySA+ Credential Guide",
       "url": "cert-comptia-cysa.html",
       "date": "2026-12-13T10:52:27-05:00",
-      "description": "Expand certification pathways and site guides"
+      "description": "Expand certification pathways and site guides",
+      "image": "img-cyberpathways-expansion/224.jpg"
     },
     {
       "title": "CompTIA Data+ Credential Guide",
       "url": "cert-comptia-data.html",
       "date": "2026-12-13T10:52:27-05:00",
-      "description": "Expand certification pathways and site guides"
+      "description": "Expand certification pathways and site guides",
+      "image": "img-cyberpathways-expansion/227.jpg"
     },
     {
       "title": "CompTIA Network+ Credential Guide",
       "url": "cert-comptia-network.html",
       "date": "2026-12-13T10:52:27-05:00",
-      "description": "Expand certification pathways and site guides"
+      "description": "Expand certification pathways and site guides",
+      "image": "img-cyberpathways-expansion/091.jpg"
     },
     {
       "title": "CompTIA PenTest+ Credential Guide",
       "url": "cert-comptia-pentest.html",
       "date": "2026-12-13T10:52:27-05:00",
-      "description": "Expand certification pathways and site guides"
+      "description": "Expand certification pathways and site guides",
+      "image": "img-cyberpathways-expansion/293.jpg"
     },
     {
       "title": "CompTIA SecAI+ Credential Guide",
       "url": "cert-comptia-secai.html",
       "date": "2026-12-13T10:52:27-05:00",
-      "description": "Expand certification pathways and site guides"
+      "description": "Expand certification pathways and site guides",
+      "image": "img-cyberpathways-expansion/253.jpg"
     },
     {
       "title": "CompTIA Security+ Credential Guide",
       "url": "cert-comptia-security.html",
       "date": "2026-12-13T10:52:27-05:00",
-      "description": "Expand certification pathways and site guides"
+      "description": "Expand certification pathways and site guides",
+      "image": "img-cyberpathways-expansion/028.jpg"
     },
     {
       "title": "CompTIA Tech+ Credential Guide",
       "url": "cert-comptia-tech.html",
       "date": "2026-12-13T10:52:27-05:00",
-      "description": "Expand certification pathways and site guides"
+      "description": "Expand certification pathways and site guides",
+      "image": "img-cyberpathways-expansion/017.jpg"
     },
     {
       "title": "GIAC Certified Forensic Analyst (GCFA) Credential Guide",
       "url": "cert-giac-certified-forensic-analyst-gcfa.html",
       "date": "2026-12-13T10:52:27-05:00",
-      "description": "Expand certification pathways and site guides"
+      "description": "Expand certification pathways and site guides",
+      "image": "img-cyberpathways-expansion/245.jpg"
     },
     {
       "title": "GIAC Certified Forensic Examiner (GCFE) Credential Guide",
       "url": "cert-giac-certified-forensic-examiner-gcfe.html",
       "date": "2026-12-13T10:52:27-05:00",
-      "description": "Expand certification pathways and site guides"
+      "description": "Expand certification pathways and site guides",
+      "image": "img-cyberpathways-expansion/202.jpg"
     },
     {
       "title": "GIAC Certified Incident Handler (GCIH) Credential Guide",
       "url": "cert-giac-certified-incident-handler-gcih.html",
       "date": "2026-12-13T10:52:27-05:00",
-      "description": "Expand certification pathways and site guides"
+      "description": "Expand certification pathways and site guides",
+      "image": "img-cyberpathways-expansion/242.jpg"
     },
     {
       "title": "GIAC Certified Web Application Defender (GWEB) Credential Guide",
       "url": "cert-giac-certified-web-application-defender-gweb.html",
       "date": "2026-12-13T10:52:27-05:00",
-      "description": "Expand certification pathways and site guides"
+      "description": "Expand certification pathways and site guides",
+      "image": "img-cyberpathways-expansion/116.jpg"
     },
     {
       "title": "GIAC Global Industrial Cyber Security Professional (GICSP) Credential Guide",
       "url": "cert-giac-global-industrial-cyber-security-professional-gicsp.html",
       "date": "2026-12-13T10:52:27-05:00",
-      "description": "Expand certification pathways and site guides"
+      "description": "Expand certification pathways and site guides",
+      "image": "img-cyberpathways-expansion/274.jpg"
     },
     {
       "title": "GIAC Response and Industrial Defense (GRID) Credential Guide",
       "url": "cert-giac-response-and-industrial-defense-grid.html",
       "date": "2026-12-13T10:52:27-05:00",
-      "description": "Expand certification pathways and site guides"
+      "description": "Expand certification pathways and site guides",
+      "image": "img-cyberpathways-expansion/294.jpg"
     },
     {
       "title": "GIAC Security Essentials (GSEC) Credential Guide",
       "url": "cert-giac-security-essentials-gsec.html",
       "date": "2026-12-13T10:52:27-05:00",
-      "description": "Expand certification pathways and site guides"
+      "description": "Expand certification pathways and site guides",
+      "image": "img-cyberpathways-expansion/021.jpg"
     },
     {
       "title": "GIAC Web Application Penetration Tester (GWAPT) Credential Guide",
       "url": "cert-giac-web-application-penetration-tester-gwapt.html",
       "date": "2026-12-13T10:52:27-05:00",
-      "description": "Expand certification pathways and site guides"
+      "description": "Expand certification pathways and site guides",
+      "image": "img-cyberpathways-expansion/231.jpg"
     },
     {
       "title": "Google Cloud Digital Leader Credential Guide",
       "url": "cert-google-cloud-digital-leader.html",
       "date": "2026-12-13T10:52:27-05:00",
-      "description": "Expand certification pathways and site guides"
+      "description": "Expand certification pathways and site guides",
+      "image": "img-cyberpathways-expansion/125.jpg"
     },
     {
       "title": "Google Cloud Professional Cloud Architect Credential Guide",
       "url": "cert-google-cloud-professional-cloud-architect.html",
       "date": "2026-12-13T10:52:27-05:00",
-      "description": "Expand certification pathways and site guides"
+      "description": "Expand certification pathways and site guides",
+      "image": "img-cyberpathways-expansion/153.jpg"
     },
     {
       "title": "Google Cloud Professional Machine Learning Engineer Credential Guide",
       "url": "cert-google-cloud-professional-machine-learning-engineer.html",
       "date": "2026-12-13T10:52:27-05:00",
-      "description": "Expand certification pathways and site guides"
+      "description": "Expand certification pathways and site guides",
+      "image": "img-cyberpathways-expansion/151.jpg"
     },
     {
       "title": "Google IT Support Professional Certificate Credential Guide",
       "url": "cert-google-it-support-professional-certificate.html",
       "date": "2026-12-13T10:52:27-05:00",
-      "description": "Expand certification pathways and site guides"
+      "description": "Expand certification pathways and site guides",
+      "image": "img-cyberpathways-expansion/154.jpg"
     },
     {
       "title": "HashiCorp Certified: Terraform Associate Credential Guide",
       "url": "cert-hashicorp-certified-terraform-associate.html",
       "date": "2026-12-13T10:52:27-05:00",
-      "description": "Expand certification pathways and site guides"
+      "description": "Expand certification pathways and site guides",
+      "image": "img-cyberpathways-expansion/175.jpg"
     },
     {
       "title": "HIMSS Certified Professional in Healthcare Information and Management Systems (CPHIMS) Credential Guide",
       "url": "cert-himss-certified-professional-in-healthcare-information-and-management-systems-cphims.html",
       "date": "2026-12-13T10:52:27-05:00",
-      "description": "Expand certification pathways and site guides"
+      "description": "Expand certification pathways and site guides",
+      "image": "img-cyberpathways-expansion/022.jpg"
     },
     {
       "title": "IAPP Artificial Intelligence Governance Professional (AIGP) Credential Guide",
       "url": "cert-iapp-artificial-intelligence-governance-professional-aigp.html",
       "date": "2026-12-13T10:52:27-05:00",
-      "description": "Expand certification pathways and site guides"
+      "description": "Expand certification pathways and site guides",
+      "image": "img-cyberpathways-expansion/050.jpg"
     },
     {
       "title": "IAPP Certified Information Privacy Manager (CIPM) Credential Guide",
       "url": "cert-iapp-certified-information-privacy-manager-cipm.html",
       "date": "2026-12-13T10:52:27-05:00",
-      "description": "Expand certification pathways and site guides"
+      "description": "Expand certification pathways and site guides",
+      "image": "img-cyberpathways-expansion/018.jpg"
     },
     {
       "title": "IAPP Certified Information Privacy Professional/US (CIPP/US) Credential Guide",
       "url": "cert-iapp-certified-information-privacy-professional-us-cipp-us.html",
       "date": "2026-12-13T10:52:27-05:00",
-      "description": "Expand certification pathways and site guides"
+      "description": "Expand certification pathways and site guides",
+      "image": "img-cyberpathways-expansion/262.jpg"
     },
     {
       "title": "INE eLearnSecurity Junior Penetration Tester (eJPT) Credential Guide",
       "url": "cert-ine-elearnsecurity-junior-penetration-tester-ejpt.html",
       "date": "2026-12-13T10:52:27-05:00",
-      "description": "Expand certification pathways and site guides"
+      "description": "Expand certification pathways and site guides",
+      "image": "img-cyberpathways-expansion/200.jpg"
     },
     {
       "title": "ISACA Advanced in AI Audit (AAIA) Credential Guide",
       "url": "cert-isaca-advanced-in-ai-audit-aaia.html",
       "date": "2026-12-13T10:52:27-05:00",
-      "description": "Expand certification pathways and site guides"
+      "description": "Expand certification pathways and site guides",
+      "image": "img-cyberpathways-expansion/078.jpg"
     },
     {
       "title": "ISACA Certified in Risk and Information Systems Control (CRISC) Credential Guide",
       "url": "cert-isaca-certified-in-risk-and-information-systems-control-crisc.html",
       "date": "2026-12-13T10:52:27-05:00",
-      "description": "Expand certification pathways and site guides"
+      "description": "Expand certification pathways and site guides",
+      "image": "img-cyberpathways-expansion/143.jpg"
     },
     {
       "title": "ISACA Certified Information Security Manager (CISM) Credential Guide",
       "url": "cert-isaca-certified-information-security-manager-cism.html",
       "date": "2026-12-13T10:52:27-05:00",
-      "description": "Expand certification pathways and site guides"
+      "description": "Expand certification pathways and site guides",
+      "image": "img-cyberpathways-expansion/068.jpg"
     },
     {
       "title": "ISACA Certified Information Systems Auditor (CISA) Credential Guide",
       "url": "cert-isaca-certified-information-systems-auditor-cisa.html",
       "date": "2026-12-13T10:52:27-05:00",
-      "description": "Expand certification pathways and site guides"
+      "description": "Expand certification pathways and site guides",
+      "image": "img-cyberpathways-expansion/020.jpg"
     },
     {
       "title": "ISC2 Certified Cloud Security Professional (CCSP) Credential Guide",
       "url": "cert-isc2-certified-cloud-security-professional-ccsp.html",
       "date": "2026-12-13T10:52:27-05:00",
-      "description": "Expand certification pathways and site guides"
+      "description": "Expand certification pathways and site guides",
+      "image": "img-cyberpathways-expansion/128.jpg"
     },
     {
       "title": "ISC2 Certified in Cybersecurity (CC) Credential Guide",
       "url": "cert-isc2-certified-in-cybersecurity-cc.html",
       "date": "2026-12-13T10:52:27-05:00",
-      "description": "Expand certification pathways and site guides"
+      "description": "Expand certification pathways and site guides",
+      "image": "img-cyberpathways-expansion/101.jpg"
     },
     {
       "title": "ISC2 Certified Information Systems Security Professional (CISSP) Credential Guide",
       "url": "cert-isc2-certified-information-systems-security-professional-cissp.html",
       "date": "2026-12-13T10:52:27-05:00",
-      "description": "Expand certification pathways and site guides"
+      "description": "Expand certification pathways and site guides",
+      "image": "img-cyberpathways-expansion/139.jpg"
     },
     {
       "title": "ISC2 Certified Secure Software Lifecycle Professional (CSSLP) Credential Guide",
       "url": "cert-isc2-certified-secure-software-lifecycle-professional-csslp.html",
       "date": "2026-12-13T10:52:27-05:00",
-      "description": "Expand certification pathways and site guides"
+      "description": "Expand certification pathways and site guides",
+      "image": "img-cyberpathways-expansion/060.jpg"
     },
     {
       "title": "ITIL 4 Foundation Credential Guide",
       "url": "cert-itil-4-foundation.html",
       "date": "2026-12-13T10:52:27-05:00",
-      "description": "Expand certification pathways and site guides"
+      "description": "Expand certification pathways and site guides",
+      "image": "img-cyberpathways-expansion/052.jpg"
     },
     {
       "title": "Kubernetes and Cloud Native Associate (KCNA) Credential Guide",
       "url": "cert-kubernetes-and-cloud-native-associate-kcna.html",
       "date": "2026-12-13T10:52:27-05:00",
-      "description": "Expand certification pathways and site guides"
+      "description": "Expand certification pathways and site guides",
+      "image": "img-cyberpathways-expansion/086.jpg"
     },
     {
       "title": "Linux Foundation Certified System Administrator (LFCS) Credential Guide",
       "url": "cert-linux-foundation-certified-system-administrator-lfcs.html",
       "date": "2026-12-13T10:52:27-05:00",
-      "description": "Expand certification pathways and site guides"
+      "description": "Expand certification pathways and site guides",
+      "image": "img-cyberpathways-expansion/112.jpg"
     },
     {
       "title": "Linux Professional Institute Linux Essentials Credential Guide",
       "url": "cert-linux-professional-institute-linux-essentials.html",
       "date": "2026-12-13T10:52:27-05:00",
-      "description": "Expand certification pathways and site guides"
+      "description": "Expand certification pathways and site guides",
+      "image": "img-cyberpathways-expansion/055.jpg"
     },
     {
       "title": "Microsoft Azure Administrator Associate Credential Guide",
       "url": "cert-microsoft-azure-administrator-associate.html",
       "date": "2026-12-13T10:52:27-05:00",
-      "description": "Expand certification pathways and site guides"
+      "description": "Expand certification pathways and site guides",
+      "image": "img-cyberpathways-expansion/102.jpg"
     },
     {
       "title": "Microsoft Azure AI Fundamentals Credential Guide",
       "url": "cert-microsoft-azure-ai-fundamentals.html",
       "date": "2026-12-13T10:52:27-05:00",
-      "description": "Expand certification pathways and site guides"
+      "description": "Expand certification pathways and site guides",
+      "image": "img-cyberpathways-expansion/217.jpg"
     },
     {
       "title": "Microsoft Azure Fundamentals Credential Guide",
       "url": "cert-microsoft-azure-fundamentals.html",
       "date": "2026-12-13T10:52:27-05:00",
-      "description": "Expand certification pathways and site guides"
+      "description": "Expand certification pathways and site guides",
+      "image": "img-cyberpathways-expansion/044.jpg"
     },
     {
       "title": "Microsoft Cloud and AI Security Engineer Associate Credential Guide",
       "url": "cert-microsoft-cloud-and-ai-security-engineer-associate.html",
       "date": "2026-12-13T10:52:27-05:00",
-      "description": "Expand certification pathways and site guides"
+      "description": "Expand certification pathways and site guides",
+      "image": "img-cyberpathways-expansion/007.jpg"
     },
     {
       "title": "Microsoft Cybersecurity Architect Expert Credential Guide",
       "url": "cert-microsoft-cybersecurity-architect-expert.html",
       "date": "2026-12-13T10:52:27-05:00",
-      "description": "Expand certification pathways and site guides"
+      "description": "Expand certification pathways and site guides",
+      "image": "img-cyberpathways-expansion/137.jpg"
     },
     {
       "title": "Microsoft Fabric Data Engineer Associate Credential Guide",
       "url": "cert-microsoft-fabric-data-engineer-associate.html",
       "date": "2026-12-13T10:52:27-05:00",
-      "description": "Expand certification pathways and site guides"
+      "description": "Expand certification pathways and site guides",
+      "image": "img-cyberpathways-expansion/249.jpg"
     },
     {
       "title": "Microsoft Identity and Access Administrator Associate Credential Guide",
       "url": "cert-microsoft-identity-and-access-administrator-associate.html",
       "date": "2026-12-13T10:52:27-05:00",
-      "description": "Expand certification pathways and site guides"
+      "description": "Expand certification pathways and site guides",
+      "image": "img-cyberpathways-expansion/289.jpg"
     },
     {
       "title": "Microsoft Security Operations Analyst Associate Credential Guide",
       "url": "cert-microsoft-security-operations-analyst-associate.html",
       "date": "2026-12-13T10:52:27-05:00",
-      "description": "Expand certification pathways and site guides"
+      "description": "Expand certification pathways and site guides",
+      "image": "img-cyberpathways-expansion/098.jpg"
     },
     {
       "title": "Microsoft Security, Compliance, and Identity Fundamentals Credential Guide",
       "url": "cert-microsoft-security-compliance-and-identity-fundamentals.html",
       "date": "2026-12-13T10:52:27-05:00",
-      "description": "Expand certification pathways and site guides"
+      "description": "Expand certification pathways and site guides",
+      "image": "img-cyberpathways-expansion/026.jpg"
     },
     {
       "title": "OffSec Certified Professional (OSCP) Credential Guide",
       "url": "cert-offsec-certified-professional-oscp.html",
       "date": "2026-12-13T10:52:27-05:00",
-      "description": "Expand certification pathways and site guides"
+      "description": "Expand certification pathways and site guides",
+      "image": "img-cyberpathways-expansion/146.jpg"
     },
     {
       "title": "PMI Certified Associate in Project Management (CAPM) Credential Guide",
       "url": "cert-pmi-certified-associate-in-project-management-capm.html",
       "date": "2026-12-13T10:52:27-05:00",
-      "description": "Expand certification pathways and site guides"
+      "description": "Expand certification pathways and site guides",
+      "image": "img-cyberpathways-expansion/047.jpg"
     },
     {
       "title": "Python Institute PCAP Credential Guide",
       "url": "cert-python-institute-pcap.html",
       "date": "2026-12-13T10:52:27-05:00",
-      "description": "Expand certification pathways and site guides"
+      "description": "Expand certification pathways and site guides",
+      "image": "img-cyberpathways-expansion/113.jpg"
     },
     {
       "title": "Python Institute PCEP Credential Guide",
       "url": "cert-python-institute-pcep.html",
       "date": "2026-12-13T10:52:27-05:00",
-      "description": "Expand certification pathways and site guides"
+      "description": "Expand certification pathways and site guides",
+      "image": "img-cyberpathways-expansion/012.jpg"
     },
     {
       "title": "Red Hat Certified Engineer (RHCE) Credential Guide",
       "url": "cert-red-hat-certified-engineer-rhce.html",
       "date": "2026-12-13T10:52:27-05:00",
-      "description": "Expand certification pathways and site guides"
+      "description": "Expand certification pathways and site guides",
+      "image": "img-cyberpathways-expansion/135.jpg"
     },
     {
       "title": "Red Hat Certified System Administrator (RHCSA) Credential Guide",
       "url": "cert-red-hat-certified-system-administrator-rhcsa.html",
       "date": "2026-12-13T10:52:27-05:00",
-      "description": "Expand certification pathways and site guides"
+      "description": "Expand certification pathways and site guides",
+      "image": "img-cyberpathways-expansion/291.jpg"
     },
     {
       "title": "Beyond the Screen",
       "url": "beyond-the-screen.html",
       "date": "2026-12-13T10:34:38-05:00",
-      "description": "Add emergency readiness guide and certification header link"
+      "description": "Add emergency readiness guide and certification header link",
+      "image": "img-beyond/garden.jpg"
     },
     {
       "title": "AI Resources",
       "url": "ai-resources.html",
       "date": "2026-12-13T10:27:47-05:00",
-      "description": "Add site search and certification pathway map"
+      "description": "Add site search and certification pathway map",
+      "image": "img-ai-resources/intro.jpg"
     },
     {
       "title": "CISO Mind Map 2025 & 2026",
       "url": "ciso-mind-map.html",
       "date": "2026-12-13T10:27:47-05:00",
-      "description": "Add site search and certification pathway map"
+      "description": "Add site search and certification pathway map",
+      "image": "img-ciso-mind-map/001.jpg"
     },
     {
       "title": "Red Team & Penetration Testing",
       "url": "red-team-field-guide.html",
       "date": "2026-12-13T10:27:47-05:00",
-      "description": "Add site search and certification pathway map"
+      "description": "Add site search and certification pathway map",
+      "image": "img-career-pathways/red-purpose.jpg"
     },
     {
       "title": "Students Start Here",
       "url": "students-start-here.html",
       "date": "2026-12-13T10:27:47-05:00",
-      "description": "Add site search and certification pathway map"
+      "description": "Add site search and certification pathway map",
+      "image": "img-cyberpathways-careers/030.jpg"
     },
     {
       "title": "Career Launchpad",
       "url": "career-resources.html",
       "date": "2026-12-13T10:04:33-05:00",
-      "description": "Add certification career pathways guide"
+      "description": "Add certification career pathways guide",
+      "image": "img-career-resources/001.jpg"
     },
     {
       "title": "CyberPathways | Turn Your Experience Into a Cyber Career",
       "url": "cyberpathways.html",
       "date": "2026-12-13T10:04:33-05:00",
-      "description": "Add certification career pathways guide"
+      "description": "Add certification career pathways guide",
+      "image": "img-cyberpathways-expansion/001.jpg"
     },
     {
       "title": "Cybersecurity Leadership & Mentoring",
       "url": "cyber-leadership.html",
       "date": "2026-12-12T16:00:43-05:00",
-      "description": "Add CISO resources and expand CyberPathways"
+      "description": "Add CISO resources and expand CyberPathways",
+      "image": "img-guide-photos/101.jpg"
     }
   ]
 }

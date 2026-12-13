@@ -2,6 +2,16 @@
   const list = document.getElementById('recent-updates-list');
   const status = document.getElementById('recent-updates-status');
   const more = document.getElementById('recent-updates-more');
+  const visibleCount = 6;
+  const safeImage = value => typeof value === 'string' &&
+    /^[a-z0-9][a-z0-9._/-]*\.(?:jpg|jpeg|png|webp)$/i.test(value) && !value.split('/').includes('..');
+  const summaries = {
+    'certification-pathways.html': ['Career pathways', 'Find your direction and explore credentials for the work you want to do.'],
+    'emergency-preparedness.html': ['Everyday readiness', 'Practical ideas to help your household feel prepared and connected.'],
+    'cyber-events.html': ['Community connections', 'Discover cybersecurity events and people in the Philadelphia region.'],
+    'index.html': ['Around the hub', 'Explore the latest additions and ideas across CyberPro Hub.'],
+    'index.html#update-radar': ['A better visit', 'Find your way around the hub and discover resources more easily.']
+  };
   fetch('recent-updates.json', { cache: 'no-cache' })
     .then(response => {
       if (!response.ok) throw new Error(`HTTP ${response.status}`);
@@ -18,31 +28,91 @@
           time <= now + 60000 && time >= now - 7 * 24 * 60 * 60 * 1000;
       }).sort((a, b) => Date.parse(b.date) - Date.parse(a.date) ||
         Number(a.url.startsWith('cert-')) - Number(b.url.startsWith('cert-')) || a.title.localeCompare(b.title));
+      const guides = recent.filter(item => item.url.startsWith('cert-'));
+      const cards = recent.filter(item => !item.url.startsWith('cert-')).map(item => ({ ...item }));
+      if (guides.length) {
+        let group = cards.find(item => item.url === 'certification-pathways.html');
+        if (!group) {
+          group = { ...guides[0], title: 'Certification Career Pathways', url: 'certification-pathways.html' };
+          cards.push(group);
+        }
+        group.guides = guides;
+        if (Date.parse(guides[0].date) > Date.parse(group.date)) group.date = guides[0].date;
+      }
+      cards.sort((a, b) => Date.parse(b.date) - Date.parse(a.date) || a.title.localeCompare(b.title));
       list.replaceChildren();
-      recent.forEach((item, index) => {
+      cards.forEach((item, index) => {
         const li = document.createElement('li');
-        if (index >= 8) li.hidden = true;
+        li.className = 'radar-card';
+        if (index >= visibleCount) li.hidden = true;
         const a = document.createElement('a');
+        a.className = 'radar-card-link';
         a.href = item.url;
-        a.textContent = item.title;
-        const time = document.createElement('time');
-        time.dateTime = item.date;
-        time.textContent = new Date(item.date).toLocaleDateString('en-US', { timeZone: 'America/New_York', month: 'short', day: 'numeric' });
-        const detail = document.createElement('span');
-        detail.textContent = item.description;
-        li.append(a, time, detail);
+        if (safeImage(item.image)) {
+          const image = document.createElement('img');
+          image.src = item.image;
+          image.alt = '';
+          image.loading = 'lazy';
+          image.decoding = 'async';
+          image.width = 480;
+          image.height = 270;
+          a.appendChild(image);
+        } else {
+          const placeholder = document.createElement('span');
+          placeholder.className = 'radar-image-fallback';
+          placeholder.setAttribute('aria-hidden', 'true');
+          placeholder.textContent = 'CyberPro Hub';
+          a.appendChild(placeholder);
+        }
+        const content = document.createElement('span');
+        content.className = 'radar-card-content';
+        const [category, description] = summaries[item.url] || ['Recently refreshed', 'Explore what is new in this part of the hub.'];
+        const eyebrow = document.createElement('span');
+        eyebrow.className = 'radar-card-eyebrow';
+        eyebrow.textContent = category;
+        const title = document.createElement('strong');
+        title.textContent = item.title.replace(' | Seasoned Practitioner Resources', '');
+        const descriptionNode = document.createElement('span');
+        descriptionNode.className = 'radar-card-description';
+        descriptionNode.textContent = description;
+        const meta = document.createElement('span');
+        meta.className = 'radar-card-meta';
+        const action = document.createElement('span');
+        action.textContent = 'Explore →';
+        meta.appendChild(action);
+        content.append(eyebrow, title, descriptionNode, meta);
+        a.appendChild(content);
+        li.appendChild(a);
+        if (item.guides) {
+          const details = document.createElement('details');
+          details.className = 'radar-guide-list';
+          const summary = document.createElement('summary');
+          summary.textContent = `Browse ${item.guides.length} updated credential guides`;
+          const guidesList = document.createElement('ul');
+          for (const guide of item.guides) {
+            const guideItem = document.createElement('li');
+            const guideLink = document.createElement('a');
+            guideLink.href = guide.url;
+            guideLink.textContent = guide.title.replace(/ Credential Guide$/i, '');
+            guideItem.appendChild(guideLink);
+            guidesList.appendChild(guideItem);
+          }
+          details.append(summary, guidesList);
+          li.appendChild(details);
+        }
         list.appendChild(li);
       });
-      more.hidden = recent.length <= 8;
+      more.hidden = cards.length <= visibleCount;
       more.setAttribute('aria-expanded', 'false');
       more.onclick = () => {
         const expanded = more.getAttribute('aria-expanded') === 'true';
-        [...list.children].forEach((item, index) => { item.hidden = expanded && index >= 8; });
+        [...list.children].forEach((item, index) => { item.hidden = expanded && index >= visibleCount; });
         more.setAttribute('aria-expanded', String(!expanded));
-        more.textContent = expanded ? 'Show all updates' : 'Show fewer updates';
+        more.textContent = expanded ? 'Show more updates' : 'Show fewer updates';
       };
+      more.textContent = 'Show more updates';
       const stale = now - Date.parse(data.generatedAt) > 48 * 60 * 60 * 1000;
-      status.textContent = (recent.length ? 'Pages added or updated in the last seven days.' : 'No updates in the last seven days.') +
+      status.textContent = (recent.length ? `${recent.length} pages updated in the last seven days.` : 'No updates in the last seven days. Please check back soon.') +
         (stale ? ' Update information may be stale; the automatic refresh needs attention.' : '');
     })
     .catch(error => {

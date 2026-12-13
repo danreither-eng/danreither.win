@@ -1943,14 +1943,46 @@ section[id] {
     grid-row: 1;
   }
 }
-/* Homepage updates */
-.update-radar { max-width: 760px; margin: 1.5rem 0; padding: 1.15rem 1.3rem; border: 1px solid var(--border-light); border-left: 4px solid var(--accent); border-radius: var(--radius); background: var(--surface); }
-.update-radar h2 { margin: 0 0 .25rem; font-size: 1.25rem; color: var(--text); }
-.update-radar p { margin: 0 0 .65rem; color: var(--text-muted); font-size: .9rem; }
-.update-radar ul { display: grid; gap: .55rem; margin: 0; padding: 0; list-style: none; }
-.update-radar li { display: flex; flex-wrap: wrap; align-items: baseline; gap: .25rem .7rem; font-size: .9rem; }
-.update-radar li[hidden] { display: none; }
-.update-radar a { color: var(--accent-bright); font-weight: 700; }
-.update-radar time { color: var(--text-muted); font-size: .8rem; }
-.update-radar li span { flex-basis: 100%; color: var(--text-muted); }
-.update-radar-more { margin-top: .8rem; padding: .4rem .65rem; border: 1px solid var(--border-light); border-radius: var(--radius-sm); background: var(--bg-alt); color: var(--text); font: inherit; cursor: pointer; }
+.update-radar { margin: 2rem 0; padding: clamp(1.1rem, 3vw, 2rem); scroll-margin-top: 8rem; border: 1px solid #625047; border-radius: 1.25rem; background: radial-gradient(circle at 95% 0%, #5c3c2b 0, transparent 37%), linear-gradient(130deg, #162435, #211d25 75%); color: #f9f2e9; text-align: left; box-shadow: 0 20px 55px rgba(0,0,0,.2); }
+.radar-eyebrow { display: inline-block; margin-bottom: .45rem; color: #f6bd86; font-size: .72rem; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; }
+.update-radar h2 { margin: 0; color: #fff8f1; font-size: clamp(1.5rem, 3vw, 2.2rem); line-height: 1.15; }
+.update-radar .radar-welcome { max-width: 50rem; margin: .55rem 0 .35rem; color: #e5d6ca; font-size: 1rem; line-height: 1.5; }
+#recent-updates-status { margin: 0 0 1.15rem; color: #cbbdb3; font-size: .8rem; }
+#recent-updates-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .9rem; margin: 0; padding: 0; list-style: none; }
+#recent-updates-list > .radar-card { display: flex; flex-direction: column; min-width: 0; overflow: hidden; border: 1px solid #584842; border-radius: .85rem; background: #1b2532; }
+#recent-updates-list > .radar-card[hidden] { display: none; }
+.radar-card-link { display: flex; flex: 1; flex-direction: column; color: #fff8f1; text-decoration: none; }
+.radar-card-link:hover, .radar-card-link:focus-visible { color: #fff; outline: 2px solid #f6bd86; outline-offset: -2px; }
+.radar-card-link > img, .radar-image-fallback { display: block; width: 100%; height: 8.5rem; object-fit: cover; background: #344356; }
+.radar-image-fallback { display: grid; place-items: center; color: #f5d0aa; font-size: .85rem; font-weight: 700; letter-spacing: .08em; }
+.radar-card-content { display: grid; gap: .45rem; flex: 1; padding: .95rem 1rem 1rem; }
+.radar-card-eyebrow { color: #f6bd86; font-size: .68rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+.radar-card-content > strong { color: #fff8f1; font-size: 1rem; line-height: 1.3; }
+.radar-card-description { color: #d3c9c1; font-size: .82rem; line-height: 1.45; }
+.radar-card-meta { display: flex; align-items: end; padding-top: .25rem; color: #f6bd86; font-size: .78rem; font-weight: 700; }
+.radar-guide-list { padding: .75rem 1rem; border-top: 1px solid #584842; color: #f6bd86; font-size: .8rem; }
+.radar-guide-list summary { cursor: pointer; font-weight: 700; }
+.radar-guide-list ul { display: grid; max-height: 15rem; overflow: auto; gap: .4rem; margin: .65rem 0 0; padding: 0; list-style: none; }
+.radar-guide-list a { color: #f7e5d1; text-decoration: underline; }
+.update-radar-more { margin-top: 1rem; padding: .65rem 1rem; border: 1px solid #f6bd86; border-radius: 999px; background: transparent; color: #fff2e4; font: inherit; font-size: .85rem; font-weight: 700; cursor: pointer; }
+.update-radar-more:hover, .update-radar-more:focus-visible { background: #f6bd86; color: #20232c; outline: 2px solid #fff; outline-offset: 2px; }
+[data-theme="light"] .update-radar { border-color: #e5cab4; background: radial-gradient(circle at 95% 0%, #ffe0bb, transparent 38%), linear-gradient(135deg, #fff8ee, #f8f2f0); color: #342921; box-shadow: 0 18px 45px rgba(113,72,41,.1); }
+[data-theme="light"] .radar-eyebrow, [data-theme="light"] .radar-card-eyebrow, [data-theme="light"] .radar-card-meta, [data-theme="light"] .radar-guide-list { color: #9a4c18; }
+[data-theme="light"] .update-radar h2, [data-theme="light"] .radar-card-content > strong { color: #302821; }
+[data-theme="light"] .update-radar .radar-welcome, [data-theme="light"] #recent-updates-status, [data-theme="light"] .radar-card-description { color: #665449; }
+[data-theme="light"] #recent-updates-list > .radar-card { border-color: #ead9ca; background: #fff; }
+[data-theme="light"] .radar-guide-list { border-color: #ead9ca; }
+[data-theme="light"] .radar-guide-list a { color: #704020; }
+[data-theme="light"] .update-radar-more { border-color: #9a4c18; color: #703b1d; }
+[data-theme="light"] .update-radar-more:hover, [data-theme="light"] .update-radar-more:focus-visible { background: #703b1d; color: white; }
+@media (max-width: 850px) { #recent-updates-list { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 520px) { .update-radar { scroll-margin-top: 5rem; } #recent-updates-list { grid-template-columns: 1fr; } .radar-card-link > img, .radar-image-fallback { height: 10rem; } }
+@media (min-width: 901px) {
+  .home-page.site-nav-ready .header-inner { height: auto; min-height: 64px; flex-wrap: wrap; padding-top: .5rem; padding-bottom: .5rem; }
+  .home-page.site-nav-ready .header-inner .main-nav { order: 10; flex: 1 0 100%; flex-wrap: nowrap; justify-content: flex-start; overflow-x: auto; padding-bottom: .25rem; scrollbar-width: thin; scrollbar-color: var(--border-light) transparent; }
+  .home-page.site-nav-ready .header-inner .main-nav::-webkit-scrollbar { height: 4px; }
+  .home-page.site-nav-ready .header-inner .main-nav::-webkit-scrollbar-thumb { border-radius: 4px; background: var(--border-light); }
+  .home-page.site-nav-ready .header-inner .main-nav a { flex: 0 0 auto; }
+  .home-page.site-nav-ready .home-header-links, .home-page.site-nav-ready .header-resource-icons { display: none; }
+  .home-page.site-nav-ready .site-nav-local { display: block; }
+}

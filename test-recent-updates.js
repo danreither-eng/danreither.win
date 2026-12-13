@@ -1,6 +1,6 @@
 const { test } = require('node:test');
 const assert = require('node:assert/strict');
-const { isMeaningful, routesFor } = require('./build-recent-updates');
+const { isMeaningful, routesFor, imageCandidates } = require('./build-recent-updates');
 
 test('ignores cache-version-only HTML changes but keeps content changes', () => {
   const old = '<link href="styles.css?v=old"><script src="script.js?v=old"></script><h1>Old</h1>';
@@ -18,6 +18,13 @@ test('ignores event refresh timestamps when event content is unchanged', () => {
 
 test('maps guide images and relevant assets to their pages and rejects traversal', () => {
   assert.deepEqual(routesFor('img-emergency-preparedness/go-bag.jpg'), ['emergency-preparedness.html']);
+  assert.deepEqual(routesFor('img-cert-mindmap/identity.jpg'), ['certification-pathways.html']);
   assert.deepEqual(routesFor('cyber-events.js'), ['cyber-events.html']);
   assert.deepEqual(routesFor('../outside.html'), []);
+});
+
+test('selects local, topic-specific update images and rejects traversal', () => {
+  assert.equal(imageCandidates('cyber-events.html')[0], 'img-career-resources/005.jpg');
+  assert.equal(imageCandidates('emergency-preparedness.html')[0], 'img-emergency-preparedness/household-plan.jpg');
+  assert.deepEqual(imageCandidates('../outside.html'), []);
 });

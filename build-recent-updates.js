@@ -1,6 +1,7 @@
 // Build the homepage's rolling seven-day, page-level change feed from Git history.
 const fs = require('fs');
 const path = require('path');
+const crypto = require('crypto');
 const { execFileSync } = require('child_process');
 
 const root = __dirname;
@@ -11,6 +12,7 @@ const assets = {
   'img-cyberpathways-expansion/': 'cyberpathways.html',
   'img-cyberpathways-careers/': 'cyberpathways.html',
   'img-ciso-mind-map/': 'ciso-mind-map.html',
+  'img-cert-mindmap/': 'certification-pathways.html',
   'img-career-resources/': 'career-resources.html',
   'img-ai-resources/': 'ai-resources.html'
 };
@@ -21,8 +23,24 @@ const relatedFiles = {
   'cyber-events.js': ['cyber-events.html'],
   'cyber-events-seed.json': ['cyber-events.html'],
   'cyber-events.json': ['cyber-events.html'],
+  'certification-map.js': ['certification-pathways.html'],
   'career-pathways.css': ['certification-pathways.html']
 };
+const imageOverrides = {
+  'certification-pathways.html': 'img-cyberpathways-careers/033.jpg',
+  'emergency-preparedness.html': 'img-emergency-preparedness/household-plan.jpg',
+  'cyber-events.html': 'img-career-resources/005.jpg',
+  'students-start-here.html': 'img-cyberpathways-careers/030.jpg',
+  'index.html': 'dan-reither-headshot.jpg',
+  'index.html#update-radar': 'img-cyberpathways-expansion/011.jpg'
+};
+const fallbackImages = [
+  'img-cyberpathways-careers/022.jpg',
+  'img-cyberpathways-careers/038.jpg',
+  'img-cyberpathways-expansion/040.jpg',
+  'img-cyberpathways-expansion/119.jpg',
+  'img-cyberpathways-expansion/188.jpg'
+];
 const git = (...args) => execFileSync('git', args, { cwd: root, encoding: 'utf8', maxBuffer: 64 * 1024 * 1024 }).trimEnd();
 const validPath = value => /^[a-zA-Z0-9][a-zA-Z0-9._/-]*$/.test(value) && !value.split('/').includes('..');
 const normalizeHtml = html => html.replace(/\r\n/g, '\n')
@@ -52,6 +70,30 @@ function routesFor(file) {
   if (relatedFiles[file]) return relatedFiles[file];
   const prefix = Object.keys(assets).find(item => file.startsWith(item));
   return prefix ? [assets[prefix]] : [];
+}
+
+function imageCandidates(url) {
+  const file = url.split('#')[0];
+  const htmlPath = path.join(root, file);
+  if (!validPath(file) || !fs.existsSync(htmlPath)) return [];
+  const html = fs.readFileSync(htmlPath, 'utf8');
+  const main = (html.match(/<main\b[^>]*>([\s\S]*?)<\/main>/i) || [null, ''])[1];
+  const images = [...main.matchAll(/<img\b[^>]*\bsrc=["']([^"']+)["']/gi)].map(match => match[1]);
+  return [imageOverrides[url], ...images, ...fallbackImages].filter(value => value && validPath(value) &&
+    /\.(?:jpg|jpeg|png|webp)$/i.test(value) && fs.existsSync(path.join(root, value)));
+}
+
+function addImages(updates) {
+  const used = new Set();
+  for (const update of updates) {
+    for (const image of imageCandidates(update.url)) {
+      const hash = crypto.createHash('sha256').update(fs.readFileSync(path.join(root, image))).digest('hex');
+      if (used.has(hash)) continue;
+      used.add(hash);
+      update.image = image;
+      break;
+    }
+  }
 }
 
 function show(revision, file) {
@@ -109,6 +151,7 @@ function build() {
   }
   const updates = [...found.values()].sort((a, b) => Date.parse(b.date) - Date.parse(a.date) ||
     Number(a.url.startsWith('cert-')) - Number(b.url.startsWith('cert-')) || a.title.localeCompare(b.title));
+  addImages(updates);
   fs.writeFileSync(output, JSON.stringify({ generatedAt: new Date(now).toISOString(), updates }, null, 2) + '\n');
   console.log(`Recorded ${updates.length} recently updated pages.`);
 }
@@ -116,4 +159,4 @@ function build() {
 if (require.main === module) {
   try { build(); } catch (error) { console.error(`Could not build recent updates: ${error.message}`); process.exitCode = 1; }
 }
-module.exports = { normalizeHtml, isMeaningful, routesFor };
+module.exports = { normalizeHtml, isMeaningful, routesFor, imageCandidates };

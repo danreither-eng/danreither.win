@@ -20,6 +20,13 @@
 .prep-photo-credits { color: var(--text-muted); font-size: .9rem; }
 .prep-photo-credits summary { cursor: pointer; color: var(--text); font-weight: 700; }
 .prep-photo-credits ul { padding-left: 1.5rem; }
+.prep-unit .prep-review { padding: .65rem .8rem; border-left: 3px solid var(--accent); border-radius: .2rem; background: var(--bg-alt); color: var(--text); font-size: .9rem; }
+.prep-review a, .prep-reference a { color: var(--accent-bright); }
+.prep-reference h3 { margin: 1.2rem 0 .45rem; color: var(--text); font-size: 1rem; }
+.prep-radio-options { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr)); gap: .75rem; margin: .75rem 0; }
+.prep-radio-options > div { padding: .8rem; border: 1px solid var(--border-light); border-radius: var(--radius-sm); background: var(--bg-alt); }
+.prep-radio-options dt { margin-bottom: .35rem; color: var(--text); font-weight: 700; }
+.prep-radio-options dd { margin: 0; color: var(--text-muted); font-size: .9rem; line-height: 1.5; }
 @media (max-width: 600px) {
   .prep-illustration { float: none; display: block; width: 100%; max-height: 160px; margin: .5rem 0 1rem; }
 }
@@ -38,4 +45,10 @@
   .prep-checklist input:checked::after { content: "\2713"; display: block; font-size: 10pt; line-height: 8pt; color: black; }
   .prep-checklist a { text-decoration: underline; }
   .prep-checklist a::after { content: " (" attr(href) ")"; font-size: 8pt; overflow-wrap: anywhere; }
+  .prep-review, .prep-reference p, .prep-radio-options dd, .prep-radio-options dt, .prep-reference h3 { color: black !important; background: white !important; }
+  .prep-radio-options { display: block; }
+  .prep-radio-options > div { border: 0; padding: 0; margin: .5rem 0; break-inside: avoid; background: white; }
+  .prep-reference a { color: black !important; }
+  .prep-reference a::after { content: " (" attr(href) ")"; font-size: 8pt; overflow-wrap: anywhere; }
+  .prep-reference .prep-checklist a::after { content: " (" attr(href) ")"; }
 }
