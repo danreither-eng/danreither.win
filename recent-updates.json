@@ -1,6 +1,13 @@
 {
-  "generatedAt": "2026-12-13T17:41:37.209Z",
+  "generatedAt": "2026-12-13T17:46:01.983Z",
   "updates": [
+    {
+      "title": "Philadelphia Cybersecurity Events 2027",
+      "url": "cyber-events.html",
+      "date": "2026-12-13T12:45:48-05:00",
+      "description": "Add annual cybersecurity event listings",
+      "image": "img-career-resources/005.jpg"
+    },
     {
       "title": "CyberPro Hub | Seasoned Practitioner Resources",
       "url": "index.html",
@@ -35,13 +42,6 @@
       "date": "2026-12-13T11:12:50-05:00",
       "description": "Improve certification pathways and preparedness resources",
       "image": "img-cyberpathways-careers/033.jpg"
-    },
-    {
-      "title": "Philadelphia Cybersecurity Events 2027",
-      "url": "cyber-events.html",
-      "date": "2026-12-13T10:52:27-05:00",
-      "description": "Expand certification pathways and site guides",
-      "image": "img-career-resources/005.jpg"
     },
     {
       "title": "AWS Certified AI Practitioner Credential Guide",
