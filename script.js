@@ -22,6 +22,7 @@
     ]],
     ['Beyond the screen', [
       ['Beyond the Screen', 'beyond-the-screen.html'], ['My Garden', 'garden.html'],
+      ['Emergency Preparedness', 'emergency-preparedness.html'],
       ['Home Canning', 'garden-canning.html'], ['Hot Peppers', 'garden-hot-peppers.html'],
       ['Garden-to-Table Recipes', 'garden-to-table.html'], ['BBQ & Outdoor Cooking', 'bbq.html'],
       ['Coffee', 'coffee.html'], ['Everyday Carry', 'edc.html'],
@@ -90,6 +91,14 @@
     panel.appendChild(group);
   });
   menu.append(summary, panel);
+  const certifications = document.createElement('a');
+  certifications.className = 'site-cert-link';
+  certifications.href = 'certification-pathways.html';
+  certifications.textContent = 'Certifications';
+  if (currentPage === 'certification-pathways' || currentPage === 'certification-pathways.html') {
+    certifications.setAttribute('aria-current', 'page');
+  }
+  header.insertBefore(certifications, header.querySelector('.theme-toggle'));
   header.insertBefore(menu, header.querySelector('.theme-toggle'));
   const search = document.createElement('details');
   search.className = 'site-search';

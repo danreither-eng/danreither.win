@@ -143,7 +143,10 @@ body {
 .garden-link:hover{transform:scale(1.1)}
 .garden-link img{display:block;height:36px;width:auto}
 
-.site-nav-menu, .site-search { flex: 0 0 auto; }
+.site-nav-menu, .site-search, .site-cert-link { flex: 0 0 auto; }
+.site-cert-link { color: var(--accent-bright); font-size: .875rem; font-weight: 700; text-decoration: none; }
+.site-cert-link:hover { text-decoration: underline; }
+.site-cert-link:focus-visible { outline: 2px solid var(--accent-bright); outline-offset: 3px; }
 .site-nav-menu > summary, .site-search > summary {
   display: flex;
   align-items: center;
@@ -213,6 +216,8 @@ body {
 .site-search-results p { margin-top: .2rem; color: var(--text-muted); font-size: .82rem; line-height: 1.4; }
 @media (max-width: 480px) {
   .site-nav-ready .header-inner { gap: .3rem; padding-left: .5rem; padding-right: .5rem; }
+  .site-nav-ready .logo-text { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .site-cert-link { font-size: .8rem; }
   .site-nav-menu > summary { padding-left: .45rem; padding-right: .45rem; }
   .site-search > summary { font-size: 0; gap: 0; padding: .45rem .6rem; }
 }
