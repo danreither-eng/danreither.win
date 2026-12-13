@@ -33,6 +33,7 @@ The root `favicon.ico` supplies the shield for pages without an explicit icon. I
 - When a card has a related destination, link its picture to that destination as well, while preserving any separate actions and accessible labels.
 - `students-start-here.html` offers a beginner pathway, linked from the homepage's Students Start Here box and the Career Launchpad. Keep introductory links and free-access claims current.
 - `reserve-shelf-image-credits.html` records third-party image attribution and licenses; update it whenever a credited Reserve Shelf image changes.
+- Keep all Reserve Shelf (Top Shelf) pages out of Cyber Update Radar. Add new shelf page paths to `recent-update-policy.js`; the feed builder and homepage both apply this shared policy.
 - Explore `ai-resources.html`, `security-essentials.html`, and `homelab.html` from the homepage's More field guides section. `beyond-the-screen.html` brings together the garden, Reserve Shelf, motorcycles, coffee, everyday carry, BBQ, and heritage goods guides.
 - The garden's planting timeline is generated from the same month arrays as the crop cards in `garden.js`. Custom crops have text notes but no month arrays, so their timeline shows no recorded windows.
 - `garden-canning.html` links to tested preservation guidance; `garden-hot-peppers.html` includes the color-printable Scoville chart. Keep food-safety and heat references current.

@@ -3,6 +3,7 @@ const fs = require('fs');
 const path = require('path');
 const crypto = require('crypto');
 const { execFileSync } = require('child_process');
+const { isShelfUpdate } = require('./recent-update-policy');
 
 const root = __dirname;
 const output = path.join(root, 'recent-updates.json');
@@ -145,7 +146,7 @@ function build() {
       }
       for (const route of routes) {
         const title = titleFor(route);
-        if (title && !found.has(route)) found.set(route, { title, url: route, date: change.date, description: change.subject });
+        if (title && !isShelfUpdate(route, title) && !found.has(route)) found.set(route, { title, url: route, date: change.date, description: change.subject });
       }
       if ((file === 'script.js' || file === 'styles.css') && !found.has('navigation')) {
         found.set('navigation', { title: 'Site navigation and search', url: 'index.html#update-radar', date: change.date, description: change.subject });

@@ -1,26 +1,12 @@
 {
-  "generatedAt": "2026-12-13T18:05:18.371Z",
+  "generatedAt": "2026-12-13T18:30:40.973Z",
   "updates": [
     {
-      "title": "Best Beers | The Reserve Shelf",
-      "url": "best-beers.html",
-      "date": "2026-12-13T13:05:06-05:00",
-      "description": "Use the shield favicon across the site",
-      "image": "img-whisky/leffe.jpg"
-    },
-    {
-      "title": "Best Bourbons | The Reserve Shelf",
-      "url": "best-bourbons.html",
-      "date": "2026-12-13T13:05:06-05:00",
-      "description": "Use the shield favicon across the site",
-      "image": "img-whisky/woodford-double-oaked.png"
-    },
-    {
-      "title": "Best Wines | The Reserve Shelf",
-      "url": "best-wines.html",
-      "date": "2026-12-13T13:05:06-05:00",
-      "description": "Use the shield favicon across the site",
-      "image": "img-whisky/rompicollo.jpg"
+      "title": "CyberPro Hub | Seasoned Practitioner Resources",
+      "url": "index.html",
+      "date": "2026-12-13T18:30:40.973Z",
+      "description": "Latest site updates",
+      "image": "img-home-refresh/around-the-hub.jpg"
     },
     {
       "title": "Career Launchpad",
@@ -28,13 +14,6 @@
       "date": "2026-12-13T13:05:06-05:00",
       "description": "Use the shield favicon across the site",
       "image": "img-career-resources/001.jpg"
-    },
-    {
-      "title": "CyberPro Hub | Seasoned Practitioner Resources",
-      "url": "index.html",
-      "date": "2026-12-13T13:05:06-05:00",
-      "description": "Use the shield favicon across the site",
-      "image": "img-home-refresh/around-the-hub.jpg"
     },
     {
       "title": "My Garden | Personal Growing Guide",
@@ -51,25 +30,11 @@
       "image": "jonathan-taylor.jpg"
     },
     {
-      "title": "Single Malt Scotch | The Reserve Shelf",
-      "url": "single-malt-scotch.html",
-      "date": "2026-12-13T13:05:06-05:00",
-      "description": "Use the shield favicon across the site",
-      "image": "img-whisky/oban.jpg"
-    },
-    {
       "title": "Students Start Here",
       "url": "students-start-here.html",
       "date": "2026-12-13T13:05:06-05:00",
       "description": "Use the shield favicon across the site",
       "image": "img-cyberpathways-careers/030.jpg"
-    },
-    {
-      "title": "The Reserve Shelf | Scotch & Bourbon",
-      "url": "reserve-shelf.html",
-      "date": "2026-12-13T13:05:06-05:00",
-      "description": "Use the shield favicon across the site",
-      "image": "img-whisky/glenmorangie.jpg"
     },
     {
       "title": "Threat Actor Guide",

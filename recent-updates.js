@@ -24,6 +24,7 @@
         const time = Date.parse(item.date);
         return typeof item.title === 'string' && typeof item.description === 'string' &&
           typeof item.url === 'string' && /^[a-z0-9][a-z0-9._/-]*\.html(?:#[a-z0-9-]+)?$/i.test(item.url) &&
+          !window.recentUpdatePolicy.isShelfUpdate(item.url, item.title) &&
           !item.url.split('/').includes('..') && Number.isFinite(time) &&
           time <= now + 60000 && time >= now - 7 * 24 * 60 * 60 * 1000;
       }).sort((a, b) => Date.parse(b.date) - Date.parse(a.date) ||
@@ -112,7 +113,7 @@
       };
       more.textContent = 'Show more updates';
       const stale = now - Date.parse(data.generatedAt) > 48 * 60 * 60 * 1000;
-      status.textContent = (recent.length ? `${recent.length} pages updated in the last seven days.` : 'No updates in the last seven days. Please check back soon.') +
+      status.textContent = (recent.length ? `${recent.length} ${recent.length === 1 ? 'page' : 'pages'} updated in the last seven days.` : 'No updates in the last seven days. Please check back soon.') +
         (stale ? ' Update information may be stale; the automatic refresh needs attention.' : '');
     })
     .catch(error => {

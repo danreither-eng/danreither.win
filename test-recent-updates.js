@@ -1,6 +1,9 @@
 const { test } = require('node:test');
 const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const vm = require('node:vm');
 const { isMeaningful, routesFor, imageCandidates } = require('./build-recent-updates');
+const { isShelfUpdate } = require('./recent-update-policy');
 
 test('ignores cache-version-only HTML changes but keeps content changes', () => {
   const old = '<link href="styles.css?v=old"><script src="script.js?v=old"></script><h1>Old</h1>';
@@ -29,4 +32,50 @@ test('selects local, topic-specific update images and rejects traversal', () => 
   assert.equal(imageCandidates('cyber-events.html')[0], 'img-career-resources/005.jpg');
   assert.equal(imageCandidates('emergency-preparedness.html')[0], 'img-emergency-preparedness/household-plan.jpg');
   assert.deepEqual(imageCandidates('../outside.html'), []);
+});
+
+test('excludes all Reserve Shelf pages, including future titles and anchors', () => {
+  for (const url of ['reserve-shelf.html', 'reserve-shelf-image-credits.html', 'single-malt-scotch.html',
+    'best-bourbons.html', 'best-wines.html', 'best-beers.html', 'wineries.html']) {
+    assert.equal(isShelfUpdate(url, 'Updated page'), true, url);
+    assert.equal(isShelfUpdate(`${url}#details`, 'Updated page'), true, url);
+  }
+  assert.equal(isShelfUpdate('new-collection.html', 'A new guide | The Reserve Shelf'), true);
+  assert.equal(isShelfUpdate('new-collection.html', 'The Top Shelf'), true);
+  assert.equal(isShelfUpdate('garden.html', 'My Garden'), false);
+  assert.equal(isShelfUpdate('index.html', 'CyberPro Hub'), false);
+});
+
+test('radar hides shelf entries from an older feed and updates its count', async () => {
+  function element() {
+    return {
+      children: [], hidden: false, attributes: {},
+      appendChild(child) { this.children.push(child); },
+      append(...children) { this.children.push(...children); },
+      replaceChildren() { this.children = []; },
+      setAttribute(name, value) { this.attributes[name] = value; },
+      getAttribute(name) { return this.attributes[name]; }
+    };
+  }
+  const list = element();
+  const status = element();
+  const more = element();
+  const elements = { 'recent-updates-list': list, 'recent-updates-status': status, 'recent-updates-more': more };
+  const date = new Date().toISOString();
+  const updates = [
+    { url: 'best-beers.html', title: 'Beer', description: 'Updated', date },
+    { url: 'new.html', title: 'Collection | The Reserve Shelf', description: 'Updated', date },
+    { url: 'garden.html', title: 'My Garden', description: 'Updated', date }
+  ];
+  vm.runInNewContext(fs.readFileSync('recent-updates.js', 'utf8'), {
+    document: { getElementById: id => elements[id], createElement: element },
+    window: { recentUpdatePolicy: { isShelfUpdate } },
+    fetch: async () => ({ ok: true, json: async () => ({ generatedAt: date, updates }) }),
+    Date
+  });
+  await new Promise(resolve => setImmediate(resolve));
+  assert.equal(list.children.length, 1);
+  assert.equal(list.children[0].children[0].href, 'garden.html');
+  assert.equal(status.textContent, '1 page updated in the last seven days.');
+  assert.equal(more.hidden, true);
 });
