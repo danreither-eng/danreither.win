@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-13T17:46:01.983Z",
+  "generatedAt": "2026-12-13T17:47:30.328Z",
   "updates": [
+    {
+      "title": "CyberPro Hub | Seasoned Practitioner Resources",
+      "url": "index.html",
+      "date": "2026-12-13T12:47:07-05:00",
+      "description": "Prepare distribution list signup emails",
+      "image": "img-home-refresh/around-the-hub.jpg"
+    },
     {
       "title": "Philadelphia Cybersecurity Events 2027",
       "url": "cyber-events.html",
       "date": "2026-12-13T12:45:48-05:00",
       "description": "Add annual cybersecurity event listings",
       "image": "img-career-resources/005.jpg"
-    },
-    {
-      "title": "CyberPro Hub | Seasoned Practitioner Resources",
-      "url": "index.html",
-      "date": "2026-12-13T12:41:25-05:00",
-      "description": "Add prominent email updates contact",
-      "image": "img-home-refresh/around-the-hub.jpg"
     },
     {
       "title": "Site navigation and search",
