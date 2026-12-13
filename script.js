@@ -1,3 +1,111 @@
+// Shared, keyboard-accessible site navigation.
+(function () {
+  const header = document.querySelector('.site-header .header-inner');
+  if (!header) return;
+
+  const groups = [
+    ['Cybersecurity & technology', [
+      ['Main Hub', 'index.html'], ['Threat Actor Guide', 'threat-actors.html'],
+      ['Security Essentials', 'security-essentials.html'], ['Red Team & Penetration Testing', 'red-team-field-guide.html'],
+      ['Cybersecurity Leadership & Mentoring', 'cyber-leadership.html'], ['CISO Mind Map', 'ciso-mind-map.html'],
+      ['Cybersecurity Tabletop Exercises', 'cyber-tabletop.html'], ['AI Resources', 'ai-resources.html'],
+      ['Quantum Computing & Cybersecurity', 'quantum-computing.html'], ['Signal Boost', 'signal-boost.html']
+    ]],
+    ['Careers & learning', [
+      ['Career Launchpad', 'career-resources.html'], ['CyberPathways', 'cyberpathways.html'],
+      ['Certification Career Pathways', 'certification-pathways.html'], ['Students Start Here', 'students-start-here.html']
+    ]],
+    ['Home technology', [
+      ['Everyday Tech Safety', 'home-cyber-command.html'], ['Computer & Internet Flashback', 'home-cyber-command.html#flashback'],
+      ['Family Tech Safety Guide', 'household-cyber-handbook.html'], ['Digital Privacy', 'digital-privacy.html'],
+      ['Homelab', 'homelab.html'], ['Resilient Homelab & Backups', 'homelab-resilience.html']
+    ]],
+    ['Beyond the screen', [
+      ['Beyond the Screen', 'beyond-the-screen.html'], ['My Garden', 'garden.html'],
+      ['Home Canning', 'garden-canning.html'], ['Hot Peppers', 'garden-hot-peppers.html'],
+      ['Garden-to-Table Recipes', 'garden-to-table.html'], ['BBQ & Outdoor Cooking', 'bbq.html'],
+      ['Coffee', 'coffee.html'], ['Everyday Carry', 'edc.html'],
+      ['Heritage Goods', 'heritage.html'], ['Heritage Goods Care & Repair', 'heritage-care.html'],
+      ['Lehigh Valley & Nearby Hiking', 'local-hiking.html'], ['Hiking Out West', 'hiking-out-west.html'],
+      ['Pennsylvania Weekend Itineraries', 'pa-weekend-trips.html'], ['Bed & Breakfast Getaways', 'bed-and-breakfasts.html'],
+      ['Motorcycles', 'motorcycles.html'], ['The Reserve Shelf', 'reserve-shelf.html'],
+      ['Single Malt Scotch', 'single-malt-scotch.html'], ['Best Bourbons', 'best-bourbons.html'],
+      ['Best Wines', 'best-wines.html'], ['Best Beers', 'best-beers.html'],
+      ['Wineries', 'wineries.html'], ['Reserve Shelf Image Credits', 'reserve-shelf-image-credits.html']
+    ]]
+  ];
+
+  const menu = document.createElement('details');
+  menu.className = 'site-nav-menu';
+  const summary = document.createElement('summary');
+  summary.textContent = 'Menu';
+  const panel = document.createElement('nav');
+  panel.className = 'site-nav-panel';
+  panel.setAttribute('aria-label', 'Site navigation');
+
+  const localLinks = [
+    ...header.querySelectorAll('.main-nav a, .home-header-links a, .header-resource-icons a, a.garden-link')
+  ];
+  if (localLinks.length) {
+    const local = document.createElement('section');
+    local.className = 'site-nav-local';
+    const heading = document.createElement('h2');
+    heading.textContent = 'This page';
+    local.appendChild(heading);
+    const list = document.createElement('div');
+    list.className = 'site-nav-links';
+    localLinks.forEach((source) => {
+      const link = document.createElement('a');
+      link.href = source.getAttribute('href');
+      link.textContent = source.textContent.trim() || source.getAttribute('aria-label') || source.title;
+      if (source.getAttribute('aria-current')) link.setAttribute('aria-current', source.getAttribute('aria-current'));
+      list.appendChild(link);
+    });
+    local.appendChild(list);
+    panel.appendChild(local);
+  }
+
+  const directoryHeading = document.createElement('h2');
+  directoryHeading.textContent = 'All pages';
+  panel.appendChild(directoryHeading);
+  const currentPage = location.pathname.split('/').pop() || 'index.html';
+  groups.forEach(([label, links]) => {
+    const group = document.createElement('details');
+    group.className = 'site-nav-group';
+    const groupSummary = document.createElement('summary');
+    groupSummary.textContent = label;
+    const list = document.createElement('div');
+    list.className = 'site-nav-links';
+    links.forEach(([text, href]) => {
+      const link = document.createElement('a');
+      link.href = href;
+      link.textContent = text;
+      const page = href.split('#')[0];
+      if (!href.includes('#') && (page === currentPage || page.replace(/\.html$/, '') === currentPage)) {
+        link.setAttribute('aria-current', 'page');
+      }
+      list.appendChild(link);
+    });
+    group.append(groupSummary, list);
+    panel.appendChild(group);
+  });
+  menu.append(summary, panel);
+  header.insertBefore(menu, header.querySelector('.theme-toggle'));
+  document.body.classList.add('site-nav-ready');
+  panel.addEventListener('click', (event) => {
+    if (event.target.closest('a')) menu.open = false;
+  });
+  document.addEventListener('click', (event) => {
+    if (!menu.contains(event.target)) menu.open = false;
+  });
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' && menu.open) {
+      menu.open = false;
+      summary.focus();
+    }
+  });
+}());
+
 // Theme toggle + simple enhancements
 (function () {
   const root = document.documentElement;
