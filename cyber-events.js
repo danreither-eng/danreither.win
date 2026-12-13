@@ -5,6 +5,7 @@
   const caption = document.getElementById('calendar-caption');
   const listHeading = document.getElementById('event-list-heading');
   const list = document.getElementById('events-list');
+  const yearList = document.getElementById('events-year-list');
   const status = document.getElementById('events-status');
   const previous = document.getElementById('previous-month');
   const next = document.getElementById('next-month');
@@ -68,6 +69,44 @@
     setTimeout(() => URL.revokeObjectURL(url), 1000);
   }
 
+  function eventCard(event, headingLevel) {
+    const card = document.createElement('article');
+    card.className = 'event-card';
+    const heading = document.createElement(headingLevel);
+    const link = document.createElement('a');
+    link.href = event.url;
+    link.target = '_blank';
+    link.rel = 'noopener noreferrer';
+    link.textContent = event.title;
+    heading.appendChild(link);
+    const date = document.createElement('p');
+    date.textContent = dateRange(event);
+    const place = document.createElement('p');
+    place.textContent = event.location;
+    const note = document.createElement('p');
+    note.textContent = event.source === 'manual'
+      ? `${event.note} Listing reviewed ${event.reviewedAt}.`
+      : event.note;
+    const download = document.createElement('button');
+    download.type = 'button';
+    download.className = 'event-download';
+    download.textContent = 'Add all-day event to calendar (.ics)';
+    download.addEventListener('click', () => downloadEvent(event));
+    card.append(heading, date, place, note, download);
+    return card;
+  }
+
+  function renderYear() {
+    yearList.replaceChildren();
+    if (!events.length) {
+      const empty = document.createElement('p');
+      empty.textContent = 'No dated events are currently listed for 2027. Check the announcement watch list below.';
+      yearList.appendChild(empty);
+      return;
+    }
+    for (const event of events) yearList.appendChild(eventCard(event, 'h3'));
+  }
+
   function render() {
     const label = new Intl.DateTimeFormat('en-US', { month: 'long', year: 'numeric', timeZone: 'UTC' })
       .format(new Date(Date.UTC(year, month, 1)));
@@ -109,32 +148,7 @@
       list.appendChild(empty);
       return;
     }
-    for (const event of monthEvents) {
-      const card = document.createElement('article');
-      card.className = 'event-card';
-      const heading = document.createElement('h4');
-      const link = document.createElement('a');
-      link.href = event.url;
-      link.target = '_blank';
-      link.rel = 'noopener noreferrer';
-      link.textContent = event.title;
-      heading.appendChild(link);
-      const date = document.createElement('p');
-      date.textContent = dateRange(event);
-      const place = document.createElement('p');
-      place.textContent = event.location;
-      const note = document.createElement('p');
-      note.textContent = event.source === 'manual'
-        ? `${event.note} Listing reviewed ${event.reviewedAt}.`
-        : event.note;
-      const download = document.createElement('button');
-      download.type = 'button';
-      download.className = 'event-download';
-      download.textContent = 'Add all-day event to calendar (.ics)';
-      download.addEventListener('click', () => downloadEvent(event));
-      card.append(heading, date, place, note, download);
-      list.appendChild(card);
-    }
+    for (const event of monthEvents) list.appendChild(eventCard(event, 'h4'));
   }
 
   previous.addEventListener('click', () => { if (month > 0) { month--; render(); } });
@@ -163,10 +177,12 @@
         ? `Some automatic sources are unavailable or more than 48 hours old. Oldest successful feed update: ${last}. Verify details with organizers.`
         : `Automatic sources last refreshed: ${last}. Separately reviewed entries last checked: ${data.manualReviewedAt}.`;
       status.classList.toggle('events-warning', failed);
+      renderYear();
       render();
     })
     .catch(error => {
       status.classList.add('events-warning');
       status.textContent = `The event calendar could not load (${error.message}). Visit the sources below for current listings.`;
+      yearList.textContent = 'The 2027 event listing is unavailable. Visit the sources below for current listings.';
     });
 })();

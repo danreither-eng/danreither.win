@@ -22,4 +22,9 @@
 .event-card p { margin: .3rem 0; color: var(--text-muted); }
 .event-card .event-download { margin-top: .5rem; }
 .events-warning { color: var(--text) !important; font-weight: 700; }
+.event-year-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr)); gap: 1rem; }
+.event-year-grid .event-card { height: 100%; margin: 0; }
+.event-year-grid .event-card h3 { margin: 0 0 .35rem; font-size: 1.05rem; }
+.events-panel .event-archive { list-style: none; margin: 0; padding: 0; }
+.events-panel .event-archive li { margin: 0; }
 .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
