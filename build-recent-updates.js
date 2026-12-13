@@ -8,6 +8,7 @@ const root = __dirname;
 const output = path.join(root, 'recent-updates.json');
 const maxAge = 7 * 24 * 60 * 60 * 1000;
 const assets = {
+  'img-home-refresh/': 'index.html',
   'img-emergency-preparedness/': 'emergency-preparedness.html',
   'img-cyberpathways-expansion/': 'cyberpathways.html',
   'img-cyberpathways-careers/': 'cyberpathways.html',
@@ -17,6 +18,7 @@ const assets = {
   'img-ai-resources/': 'ai-resources.html'
 };
 const relatedFiles = {
+  'home-refresh.css': ['index.html'],
   'emergency-preparedness.css': ['emergency-preparedness.html'],
   'emergency-preparedness.js': ['emergency-preparedness.html'],
   'cyber-events.css': ['cyber-events.html'],

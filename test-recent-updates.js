@@ -19,6 +19,8 @@ test('ignores event refresh timestamps when event content is unchanged', () => {
 test('maps guide images and relevant assets to their pages and rejects traversal', () => {
   assert.deepEqual(routesFor('img-emergency-preparedness/go-bag.jpg'), ['emergency-preparedness.html']);
   assert.deepEqual(routesFor('img-cert-mindmap/identity.jpg'), ['certification-pathways.html']);
+  assert.deepEqual(routesFor('img-home-refresh/students.jpg'), ['index.html']);
+  assert.deepEqual(routesFor('home-refresh.css'), ['index.html']);
   assert.deepEqual(routesFor('cyber-events.js'), ['cyber-events.html']);
   assert.deepEqual(routesFor('../outside.html'), []);
 });

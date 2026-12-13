@@ -21,6 +21,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css?v=guide-header-20261213">
   <link rel="stylesheet" href="field-guides.css?v=quantum-1">
+  <link rel="stylesheet" href="home-refresh.css?v=1">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛡️</text></svg>">
 </head>
 <body class="home-page">
@@ -35,6 +36,7 @@
       <nav class="main-nav">
         <a href="#me">Me</a>
         <a href="#news">News</a>
+        <a href="#fresh-resources">Fresh Resources</a>
         <a href="#feeds">Feeds</a>
         <a href="#experts">Experts</a>
         <a href="#podcasts">Podcasts</a>
@@ -45,6 +47,7 @@
         <a href="#philly-groups">Philly Groups</a>
         <a href="#philly-events">Conferences</a>
         <a href="career-resources.html">Career</a>
+        <a href="#career-start">Starting in Cyber</a>
         <a href="#students-start">Students</a>
         <a href="signal-boost.html">Signal Boost</a>
         <a href="#new-guides">Guides</a>
@@ -154,9 +157,31 @@
       </div>
     </section>
 
-    <section class="section section-alt" id="students-start" aria-labelledby="students-start-title">
+    <section class="section section-alt" id="career-start" aria-labelledby="career-start-title">
       <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Your next chapter</span>
+          <h2 id="career-start-title">Find your way into cybersecurity</h2>
+          <p>Whether you are changing careers or starting your studies, there is more than one way in.</p>
+        </div>
+        <div class="card student-start newcomer-card">
+          <img src="img-home-refresh/career-transition.jpg" alt="" loading="lazy" decoding="async" width="720" height="450">
+          <div class="student-start-intro">
+            <span class="section-tag">For career changers</span>
+            <h3>Bring the experience you already have</h3>
+            <p>Healthcare, education, finance, customer service and operations can build valuable communication, investigation and risk-management skills. Explore how those strengths connect to cybersecurity work, then choose a practical skill to develop.</p>
+          </div>
+          <ol class="student-start-steps">
+            <li><strong>Map your strengths.</strong> Connect examples from your previous work to the roles in <a href="cyberpathways.html#backgrounds">CyberPathways</a>.</li>
+            <li><strong>Explore real work.</strong> Compare responsibilities and knowledge in <a href="https://www.nist.gov/itl/applied-cybersecurity/nice/resources/cyber-careers" target="_blank" rel="noopener noreferrer">NIST's cyber career resources</a>.</li>
+            <li><strong>Build evidence.</strong> Practice in authorized labs, document a small project, and seek feedback from practitioners.</li>
+            <li><strong>Plan your transition.</strong> Consider adjacent roles, training costs and job requirements; there is no guaranteed shortcut.</li>
+          </ol>
+          <a class="btn btn-primary" href="cyberpathways.html">Explore the career transition guide &rarr;</a>
+        </div>
+        <div id="students-start" class="student-start-anchor">
         <div class="card student-start">
+          <img class="newcomer-photo" src="img-home-refresh/students.jpg" alt="" loading="lazy" decoding="async" width="720" height="450">
           <div class="student-start-intro">
             <span class="section-tag">New to cybersecurity?</span>
             <h2 id="students-start-title">Students Start Here</h2>
@@ -169,6 +194,7 @@
             <li><strong>Try a beginner challenge.</strong> A capture-the-flag (CTF) is a set of security puzzles. Practice at <a href="https://www.cylabacademy.org/" target="_blank" rel="noopener noreferrer">CyLab Security Academy</a>, then look for beginner-friendly events on <a href="https://ctftime.org/" target="_blank" rel="noopener noreferrer">CTFtime</a>.</li>
           </ol>
           <a class="btn btn-primary" href="students-start-here.html">Open the beginner's guide &rarr;</a>
+        </div>
         </div>
       </div>
     </section>
@@ -188,6 +214,7 @@
             <span>Category</span>
             <select id="resourceCategory">
               <option value="all">All categories</option>
+              <option value="fresh-resources">Fresh resources</option>
               <option value="news">News & analysis</option>
               <option value="feeds">Threat feeds & briefs</option>
               <option value="experts">Experts</option>
@@ -213,6 +240,52 @@
           <p>A rotating set of trusted briefings, with new picks each week.</p>
         </div>
         <div class="card-grid weekly-picks-grid" id="weeklyPicks"></div>
+      </div>
+    </section>
+
+    <section id="fresh-resources" class="section" aria-labelledby="fresh-resources-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Recently published &amp; practical</span>
+          <h2 id="fresh-resources-title">Fresh signals for your toolkit</h2>
+          <p>Selected resources reviewed December 2026. Check the original sources for updates and current guidance.</p>
+        </div>
+        <div class="card-grid fresh-resource-grid">
+          <a class="card fresh-resource" href="https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog" target="_blank" rel="noopener noreferrer">
+            <img src="img-home-refresh/active-exploitation.jpg" alt="" loading="lazy" decoding="async" width="720" height="450">
+            <span class="section-tag">CISA &middot; December 2026</span><h3>Known exploited vulnerabilities</h3><p>Review CISA's December 9 alert and follow the live KEV catalog to prioritize exposures relevant to your environment.</p><span class="card-link">Read the alert &rarr;</span>
+          </a>
+          <a class="card fresh-resource" href="https://www.microsoft.com/en-us/security/security-insider/threat-landscape/2026-digital-defense-report" target="_blank" rel="noopener noreferrer">
+            <img src="img-home-refresh/threat-report.jpg" alt="" loading="lazy" decoding="async" width="720" height="450">
+            <span class="section-tag">Microsoft &middot; 2026</span><h3>Digital Defense Report</h3><p>Explore Microsoft's analysis of changing threat tactics, AI-enabled activity and defensive priorities.</p><span class="card-link">Explore the report &rarr;</span>
+          </a>
+          <a class="card fresh-resource" href="https://www.verizon.com/business/resources/T6c2/reports/2026-dbir-data-breach-investigations-report.pdf" target="_blank" rel="noopener noreferrer">
+            <img src="img-home-refresh/breach-research.jpg" alt="" loading="lazy" decoding="async" width="720" height="450">
+            <span class="section-tag">Verizon &middot; 2026 &middot; PDF</span><h3>Data Breach Investigations Report</h3><p>Examine incident and breach patterns, from vulnerability exploitation to social engineering and ransomware.</p><span class="card-link">Read the report &rarr;</span>
+          </a>
+          <a class="card fresh-resource" href="https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-new-threat-horizons-report-highlights-current-cloud-threats" target="_blank" rel="noopener noreferrer">
+            <img src="img-home-refresh/cloud-threats.jpg" alt="" loading="lazy" decoding="async" width="720" height="450">
+            <span class="section-tag">Google Cloud &middot; 2026</span><h3>Cloud Threat Horizons</h3><p>Read about cloud entry points, third-party software exposure and risks in development workflows.</p><span class="card-link">Explore cloud threats &rarr;</span>
+          </a>
+          <a class="card fresh-resource" href="https://csrc.nist.gov/News/2026/csf-2-0-informative-references-qsg" target="_blank" rel="noopener noreferrer">
+            <img src="img-home-refresh/security-framework.jpg" alt="" loading="lazy" decoding="async" width="720" height="450">
+            <span class="section-tag">NIST &middot; 2026</span><h3>CSF 2.0 references guide</h3><p>Use NIST's quick-start guide to connect framework outcomes to practical security references and tools.</p><span class="card-link">Open the guide &rarr;</span>
+          </a>
+          <a class="card fresh-resource" href="https://top10.owasp.org/2025/" target="_blank" rel="noopener noreferrer">
+            <img src="img-home-refresh/application-security.jpg" alt="" loading="lazy" decoding="async" width="720" height="450">
+            <span class="section-tag">OWASP &middot; 2025 edition</span><h3>Web application security risks</h3><p>Explore the current OWASP Top 10, including access control, misconfiguration and software supply chain risks.</p><span class="card-link">Explore the Top 10 &rarr;</span>
+          </a>
+        </div>
+        <details class="fresh-photo-credits"><summary>Illustrative photo credits</summary><p>Photos are illustrative and do not depict the named organizations.</p>
+          <a href="https://www.pexels.com/photo/professional-focused-on-data-analysis-in-office-37828832/">Data analysis</a> &middot;
+          <a href="https://www.pexels.com/photo/laptop-with-cyber-security-text-on-the-screen-5483240/">Cybersecurity laptop</a> &middot;
+          <a href="https://www.pexels.com/photo/a-group-of-people-working-together-7698715/">Team analysis</a> &middot;
+          <a href="https://www.pexels.com/photo/server-rack-in-modern-data-center-37605910/">Server rack</a> &middot;
+          <a href="https://www.pexels.com/photo/people-working-together-at-the-office-6326260/">Office collaboration</a> &middot;
+          <a href="https://www.pexels.com/photo/developer-working-on-code-in-a-modern-office-36706460/">Software developer</a> &middot;
+          <a href="https://www.pexels.com/photo/creative-team-collaboration-in-bright-office-36765681/">Career collaboration</a> &middot;
+          <a href="https://www.pexels.com/photo/students-studying-at-the-library-6281030/">Students</a>
+        </details>
       </div>
     </section>
 
@@ -1891,7 +1964,7 @@
   </footer>
 
   <a href="#me" class="back-to-top" id="backToTop" aria-label="Back to top" hidden>↑</a>
-  <script src="script.js?v=guide-header-20261213"></script>
+  <script src="script.js?v=home-refresh-20261213"></script>
   <script src="recent-updates.js?v=2" defer></script>
 </body>
 </html>

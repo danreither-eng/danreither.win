@@ -1,0 +1,12 @@
+.newcomer-card { margin-bottom: 1.25rem; }
+.newcomer-card > img, .newcomer-photo { width: 100%; max-height: 15rem; object-fit: cover; border-radius: .75rem; margin-bottom: 1rem; }
+.newcomer-card h3 { margin: .25rem 0 .5rem; color: var(--text); font-size: 1.4rem; }
+.student-start-anchor { scroll-margin-top: 5rem; }
+#career-start, #fresh-resources { scroll-margin-top: 5rem; }
+.fresh-resource-grid .fresh-resource { overflow: hidden; gap: .55rem; }
+.fresh-resource img { display: block; width: calc(100% + 2.8rem); max-width: none; height: 11rem; margin: -1.4rem -1.4rem .3rem; object-fit: cover; }
+.fresh-resource h3, .fresh-resource p { margin: 0; }
+.fresh-resource .card-link { margin-top: auto; padding-top: .5rem; }
+.fresh-photo-credits { margin-top: 1.25rem; color: var(--text-muted); font-size: .85rem; }
+.fresh-photo-credits summary { cursor: pointer; color: var(--text); }
+.fresh-photo-credits a { color: var(--accent-bright); }

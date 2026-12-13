@@ -467,7 +467,7 @@
   const searchStatus = document.getElementById('resourceSearchStatus');
   const clearSearchButton = document.getElementById('clearResourceSearch');
   const filterableItems = Array.from(document.querySelectorAll(
-    '#news .card, #feeds .link-list li, #experts .expert-card, #podcasts .podcast-card, #xaccounts .account-chip, #reddit .card, #tools .link-list li, #philly-groups .local-card, #philly-events .local-card'
+    '#fresh-resources .fresh-resource, #news .card, #feeds .link-list li, #experts .expert-card, #podcasts .podcast-card, #xaccounts .account-chip, #reddit .card, #tools .link-list li, #philly-groups .local-card, #philly-events .local-card'
   ));
 
   function filterResources() {

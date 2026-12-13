@@ -1,6 +1,27 @@
 {
-  "generatedAt": "2026-12-13T16:30:45.277Z",
+  "generatedAt": "2026-12-13T16:51:30.050Z",
   "updates": [
+    {
+      "title": "CyberPathways | Turn Your Experience Into a Cyber Career",
+      "url": "cyberpathways.html",
+      "date": "2026-12-13T16:51:30.050Z",
+      "description": "Latest site updates",
+      "image": "img-cyberpathways-expansion/001.jpg"
+    },
+    {
+      "title": "CyberPro Hub | Seasoned Practitioner Resources",
+      "url": "index.html",
+      "date": "2026-12-13T16:51:30.050Z",
+      "description": "Latest site updates",
+      "image": "dan-reither-headshot.jpg"
+    },
+    {
+      "title": "Site navigation and search",
+      "url": "index.html#update-radar",
+      "date": "2026-12-13T16:51:30.050Z",
+      "description": "Latest site updates",
+      "image": "img-cyberpathways-expansion/011.jpg"
+    },
     {
       "title": "Emergency Preparedness & Printable Checklists",
       "url": "emergency-preparedness.html",
@@ -9,25 +30,11 @@
       "image": "img-emergency-preparedness/household-plan.jpg"
     },
     {
-      "title": "Site navigation and search",
-      "url": "index.html#update-radar",
-      "date": "2026-12-13T11:30:30-05:00",
-      "description": "Simplify site header and illustrate preparedness checklists",
-      "image": "img-cyberpathways-expansion/011.jpg"
-    },
-    {
       "title": "Certification Career Pathways",
       "url": "certification-pathways.html",
       "date": "2026-12-13T11:12:50-05:00",
       "description": "Improve certification pathways and preparedness resources",
       "image": "img-cyberpathways-careers/033.jpg"
-    },
-    {
-      "title": "CyberPro Hub | Seasoned Practitioner Resources",
-      "url": "index.html",
-      "date": "2026-12-13T11:12:50-05:00",
-      "description": "Improve certification pathways and preparedness resources",
-      "image": "dan-reither-headshot.jpg"
     },
     {
       "title": "Philadelphia Cybersecurity Events 2027",
@@ -525,13 +532,6 @@
       "date": "2026-12-13T10:04:33-05:00",
       "description": "Add certification career pathways guide",
       "image": "img-career-resources/001.jpg"
-    },
-    {
-      "title": "CyberPathways | Turn Your Experience Into a Cyber Career",
-      "url": "cyberpathways.html",
-      "date": "2026-12-13T10:04:33-05:00",
-      "description": "Add certification career pathways guide",
-      "image": "img-cyberpathways-expansion/001.jpg"
     },
     {
       "title": "Cybersecurity Leadership & Mentoring",
