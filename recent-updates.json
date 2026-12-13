@@ -1,6 +1,20 @@
 {
-  "generatedAt": "2026-12-13T18:32:22.191Z",
+  "generatedAt": "2026-12-13T18:42:14.590Z",
   "updates": [
+    {
+      "title": "Beyond the Screen",
+      "url": "beyond-the-screen.html",
+      "date": "2026-12-13T13:41:57-05:00",
+      "description": "Replace repeated guide photos",
+      "image": "img-beyond/garden.jpg"
+    },
+    {
+      "title": "Family Tech Safety Guide",
+      "url": "household-cyber-handbook.html",
+      "date": "2026-12-13T13:41:57-05:00",
+      "description": "Replace repeated guide photos",
+      "image": "img-home-photos/020.jpg"
+    },
     {
       "title": "CyberPro Hub | Seasoned Practitioner Resources",
       "url": "index.html",
@@ -525,13 +539,6 @@
       "date": "2026-12-13T10:52:27-05:00",
       "description": "Expand certification pathways and site guides",
       "image": "img-cyberpathways-expansion/291.jpg"
-    },
-    {
-      "title": "Beyond the Screen",
-      "url": "beyond-the-screen.html",
-      "date": "2026-12-13T10:34:38-05:00",
-      "description": "Add emergency readiness guide and certification header link",
-      "image": "img-beyond/garden.jpg"
     },
     {
       "title": "AI Resources",
