@@ -143,8 +143,8 @@ body {
 .garden-link:hover{transform:scale(1.1)}
 .garden-link img{display:block;height:36px;width:auto}
 
-.site-nav-menu { flex: 0 0 auto; }
-.site-nav-menu > summary {
+.site-nav-menu, .site-search { flex: 0 0 auto; }
+.site-nav-menu > summary, .site-search > summary {
   display: flex;
   align-items: center;
   gap: .4rem;
@@ -158,14 +158,16 @@ body {
   font-weight: 700;
   list-style: none;
 }
-.site-nav-menu > summary::-webkit-details-marker { display: none; }
+.site-nav-menu > summary::-webkit-details-marker, .site-search > summary::-webkit-details-marker { display: none; }
 .site-nav-menu > summary::before { content: "\2630"; font-size: 1rem; }
-.site-nav-menu[open] > summary { border-color: var(--accent-bright); }
-.site-nav-menu summary:focus-visible, .site-nav-panel a:focus-visible {
+.site-search > summary::before { content: "\2315"; font-size: 1.15rem; line-height: 1; }
+.site-nav-menu[open] > summary, .site-search[open] > summary { border-color: var(--accent-bright); }
+.site-nav-menu summary:focus-visible, .site-nav-panel a:focus-visible,
+.site-search summary:focus-visible, .site-search input:focus-visible, .site-search a:focus-visible {
   outline: 2px solid var(--accent-bright);
   outline-offset: 3px;
 }
-.site-nav-panel {
+.site-nav-panel, .site-search-panel {
   position: absolute;
   top: calc(100% + .4rem);
   right: 1.5rem;
@@ -194,6 +196,26 @@ body {
 .site-nav-links a { display: block; padding: .4rem .3rem; color: var(--accent-bright); font-size: .875rem; line-height: 1.35; text-decoration: none; }
 .site-nav-links a:hover { text-decoration: underline; }
 .site-nav-links a[aria-current="page"] { color: var(--text); font-weight: 700; }
+.site-search-panel label { display: block; margin-bottom: .4rem; font-size: .95rem; font-weight: 700; }
+.site-search-panel input {
+  width: 100%;
+  padding: .65rem;
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+}
+.site-search-status { margin: .65rem 0; color: var(--text-muted); font-size: .85rem; }
+.site-search-results { list-style: none; }
+.site-search-results li { padding: .65rem 0; border-top: 1px solid var(--border); }
+.site-search-results a { color: var(--accent-bright); font-weight: 700; }
+.site-search-results p { margin-top: .2rem; color: var(--text-muted); font-size: .82rem; line-height: 1.4; }
+@media (max-width: 480px) {
+  .site-nav-ready .header-inner { gap: .3rem; padding-left: .5rem; padding-right: .5rem; }
+  .site-nav-menu > summary { padding-left: .45rem; padding-right: .45rem; }
+  .site-search > summary { font-size: 0; gap: 0; padding: .45rem .6rem; }
+}
 
 .theme-toggle {
   background: var(--surface);

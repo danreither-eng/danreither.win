@@ -91,17 +91,132 @@
   });
   menu.append(summary, panel);
   header.insertBefore(menu, header.querySelector('.theme-toggle'));
+  const search = document.createElement('details');
+  search.className = 'site-search';
+  const searchSummary = document.createElement('summary');
+  searchSummary.textContent = 'Search';
+  const searchPanel = document.createElement('div');
+  searchPanel.className = 'site-search-panel';
+  const label = document.createElement('label');
+  label.htmlFor = 'siteSearchInput';
+  label.textContent = 'Search the site';
+  const input = document.createElement('input');
+  input.id = 'siteSearchInput';
+  input.type = 'search';
+  input.placeholder = 'Search pages and resources';
+  input.autocomplete = 'off';
+  const status = document.createElement('p');
+  status.className = 'site-search-status';
+  status.setAttribute('role', 'status');
+  status.setAttribute('aria-live', 'polite');
+  status.textContent = 'Search page titles and content.';
+  const results = document.createElement('ul');
+  results.className = 'site-search-results';
+  searchPanel.append(label, input, status, results);
+  search.append(searchSummary, searchPanel);
+  header.insertBefore(search, menu.nextSibling);
+
+  let searchIndex;
+  let searchIndexRequest;
+  let searchTimer;
+  function loadSearchIndex() {
+    if (searchIndex) return Promise.resolve(searchIndex);
+    if (!searchIndexRequest) {
+      status.textContent = 'Loading site search...';
+      searchIndexRequest = fetch('site-search-index.json', {cache: 'no-cache'})
+        .then(response => {
+          if (!response.ok) throw new Error('Search index unavailable');
+          return response.json();
+        })
+        .then(pages => {
+          if (!Array.isArray(pages) || !pages.every(page =>
+            typeof page.url === 'string' && /^[a-z0-9-]+\.html$/.test(page.url) &&
+            typeof page.title === 'string' && typeof page.text === 'string')) {
+            throw new Error('Invalid search index');
+          }
+          searchIndex = pages.map(page => ({
+            ...page, searchable: (page.title + ' ' + page.text).toLocaleLowerCase()
+          }));
+          return searchIndex;
+        })
+        .catch(error => {
+          searchIndexRequest = null;
+          throw error;
+        });
+    }
+    return searchIndexRequest;
+  }
+  function updateSearch() {
+    const query = input.value.trim().toLocaleLowerCase();
+    results.replaceChildren();
+    if (!query) {
+      status.textContent = 'Search page titles and content.';
+      return;
+    }
+    if (!searchIndex) {
+      loadSearchIndex().then(updateSearch).catch(() => {
+        status.textContent = 'Search could not load. Close and reopen Search to try again.';
+      });
+      return;
+    }
+    const words = query.split(/\s+/).filter(Boolean);
+    const matches = searchIndex.filter(page => words.every(word => page.searchable.includes(word)))
+      .map(page => {
+        const title = page.title.toLocaleLowerCase();
+        const body = page.text.toLocaleLowerCase();
+        const position = body.indexOf(words.find(word => body.includes(word)) || '');
+        const start = Math.max(0, position - 65);
+        const excerpt = (start ? '...' : '') + page.text.slice(start, start + 180) +
+          (start + 180 < page.text.length ? '...' : '');
+        return {page, excerpt, rank: words.reduce((score, word) => score + (title.includes(word) ? 2 : 0), 0)};
+      })
+      .sort((a, b) => b.rank - a.rank || a.page.title.localeCompare(b.page.title));
+    status.textContent = matches.length
+      ? `${matches.length} page${matches.length === 1 ? '' : 's'} found${matches.length > 12 ? '; showing the first 12' : ''}.`
+      : 'No matching pages. Try different keywords.';
+    matches.slice(0, 12).forEach(({page, excerpt}) => {
+      const item = document.createElement('li');
+      const link = document.createElement('a');
+      link.href = page.url;
+      link.textContent = page.title;
+      const description = document.createElement('p');
+      description.textContent = excerpt;
+      item.append(link, description);
+      results.appendChild(item);
+    });
+  }
+  input.addEventListener('input', () => {
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(updateSearch, 150);
+  });
+  search.addEventListener('toggle', () => {
+    if (!search.open) return;
+    menu.open = false;
+    input.focus();
+    loadSearchIndex().then(updateSearch).catch(() => {
+      status.textContent = 'Search could not load. Close and reopen Search to try again.';
+    });
+  });
+  menu.addEventListener('toggle', () => {
+    if (menu.open) search.open = false;
+  });
   document.body.classList.add('site-nav-ready');
   panel.addEventListener('click', (event) => {
     if (event.target.closest('a')) menu.open = false;
   });
   document.addEventListener('click', (event) => {
     if (!menu.contains(event.target)) menu.open = false;
+    if (!search.contains(event.target)) search.open = false;
   });
   document.addEventListener('keydown', (event) => {
-    if (event.key === 'Escape' && menu.open) {
-      menu.open = false;
-      summary.focus();
+    if (event.key === 'Escape') {
+      if (search.open) {
+        search.open = false;
+        searchSummary.focus();
+      } else if (menu.open) {
+        menu.open = false;
+        summary.focus();
+      }
     }
   });
 }());
