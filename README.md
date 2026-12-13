@@ -26,6 +26,8 @@ This GitHub repository is the source of truth: make and commit site updates here
 
 No build step is required. Keep `_headers` in the static asset root and `.well-known/security.txt` at its exact path.
 
+The root `favicon.ico` supplies the shield for pages without an explicit icon. If a page declares an icon, use `/favicon.svg` so it matches the site-wide shield; keep both assets when adding or deploying pages. Run `node --test test-favicon.js` to check the assets and all page icon declarations; this also runs on pushes and pull requests.
+
 ## Customize
 
 - When a card has a related destination, link its picture to that destination as well, while preserving any separate actions and accessible labels.
