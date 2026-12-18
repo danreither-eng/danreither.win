@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-17T16:41:10.785Z",
+  "updatedAt": "2026-12-18T16:21:57.756Z",
   "manualReviewedAt": "2026-12-13",
   "sources": [
     {
       "id": "philadelphia",
       "url": "https://www.securitycalendar.com/philadelphia-pa.html",
-      "lastSuccess": "2026-12-17T16:41:10.785Z",
+      "lastSuccess": "2026-12-18T16:21:57.756Z",
       "error": null
     },
     {
       "id": "newark",
       "url": "https://www.securitycalendar.com/newark-de.html",
-      "lastSuccess": "2026-12-17T16:41:10.785Z",
+      "lastSuccess": "2026-12-18T16:21:57.756Z",
       "error": null
     }
   ],
