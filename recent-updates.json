@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T15:30:04.886Z",
+  "generatedAt": "2026-12-20T15:43:05.764Z",
   "updates": [
     {
       "title": "Beyond the Screen",
@@ -546,34 +546,6 @@
       "date": "2026-12-13T10:52:27-05:00",
       "description": "Expand certification pathways and site guides",
       "image": "img-cyberpathways-expansion/291.jpg"
-    },
-    {
-      "title": "AI Resources",
-      "url": "ai-resources.html",
-      "date": "2026-12-13T10:27:47-05:00",
-      "description": "Add site search and certification pathway map",
-      "image": "img-ai-resources/intro.jpg"
-    },
-    {
-      "title": "CISO Mind Map 2025 & 2026",
-      "url": "ciso-mind-map.html",
-      "date": "2026-12-13T10:27:47-05:00",
-      "description": "Add site search and certification pathway map",
-      "image": "img-ciso-mind-map/001.jpg"
-    },
-    {
-      "title": "Red Team & Penetration Testing",
-      "url": "red-team-field-guide.html",
-      "date": "2026-12-13T10:27:47-05:00",
-      "description": "Add site search and certification pathway map",
-      "image": "img-career-pathways/red-purpose.jpg"
-    },
-    {
-      "title": "Cybersecurity Leadership & Mentoring",
-      "url": "cyber-leadership.html",
-      "date": "2026-12-12T16:00:43-05:00",
-      "description": "Add CISO resources and expand CyberPathways",
-      "image": "img-guide-photos/101.jpg"
     }
   ]
 }
