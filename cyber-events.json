@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-25T17:16:27.046Z",
+  "updatedAt": "2026-12-26T16:28:53.019Z",
   "manualReviewedAt": "2026-12-13",
   "sources": [
     {
       "id": "philadelphia",
       "url": "https://www.securitycalendar.com/philadelphia-pa.html",
-      "lastSuccess": "2026-12-25T17:16:27.046Z",
+      "lastSuccess": "2026-12-26T16:28:53.019Z",
       "error": null
     },
     {
       "id": "newark",
       "url": "https://www.securitycalendar.com/newark-de.html",
       "lastSuccess": "2026-12-25T17:16:27.046Z",
-      "error": null
+      "error": "Last refresh failed; retained earlier results."
     }
   ],
   "events": [
