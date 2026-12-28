@@ -1,4 +1,12 @@
 {
-  "generatedAt": "2026-12-27T16:59:47.494Z",
-  "updates": []
+  "generatedAt": "2026-12-28T18:58:16.573Z",
+  "updates": [
+    {
+      "title": "CyberPro Hub | Seasoned Practitioner Resources",
+      "url": "index.html",
+      "date": "2026-12-28T13:58:02-05:00",
+      "description": "Fix update radar, Intel Board headlines and Newark event source (#2)",
+      "image": "img-home-refresh/around-the-hub.jpg"
+    }
+  ]
 }
