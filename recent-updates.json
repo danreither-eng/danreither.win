@@ -1,12 +1,80 @@
 {
-  "generatedAt": "2026-12-28T23:43:13.266Z",
+  "generatedAt": "2026-12-28T23:55:59.789Z",
   "updates": [
+    {
+      "title": "Blue Team Field Guide",
+      "url": "blue-team-field-guide.html",
+      "date": "2026-12-28T18:55:43-05:00",
+      "description": "Merge pull request #4 from danreither-eng/defense-guides",
+      "image": "img-cyberpathways-careers/022.jpg"
+    },
+    {
+      "title": "Career Launchpad",
+      "url": "career-resources.html",
+      "date": "2026-12-28T18:55:43-05:00",
+      "description": "Merge pull request #4 from danreither-eng/defense-guides",
+      "image": "img-career-resources/001.jpg"
+    },
+    {
+      "title": "CyberPro Hub | Seasoned Practitioner Resources",
+      "url": "index.html",
+      "date": "2026-12-28T18:55:43-05:00",
+      "description": "Merge pull request #4 from danreither-eng/defense-guides",
+      "image": "img-home-refresh/around-the-hub.jpg"
+    },
+    {
+      "title": "Digital Forensics & Incident Response",
+      "url": "digital-forensics.html",
+      "date": "2026-12-28T18:55:43-05:00",
+      "description": "Merge pull request #4 from danreither-eng/defense-guides",
+      "image": "img-cyberpathways-careers/038.jpg"
+    },
+    {
+      "title": "Email Security & Business Email Compromise",
+      "url": "email-security.html",
+      "date": "2026-12-28T18:55:43-05:00",
+      "description": "Merge pull request #4 from danreither-eng/defense-guides",
+      "image": "img-cyberpathways-expansion/040.jpg"
+    },
+    {
+      "title": "Healthcare Cybersecurity",
+      "url": "healthcare-cybersecurity.html",
+      "date": "2026-12-28T18:55:43-05:00",
+      "description": "Merge pull request #4 from danreither-eng/defense-guides",
+      "image": "img-cyberpathways-expansion/119.jpg"
+    },
+    {
+      "title": "Ransomware Readiness & Recovery",
+      "url": "ransomware-readiness.html",
+      "date": "2026-12-28T18:55:43-05:00",
+      "description": "Merge pull request #4 from danreither-eng/defense-guides",
+      "image": "img-cyberpathways-expansion/188.jpg"
+    },
+    {
+      "title": "Red Team & Penetration Testing",
+      "url": "red-team-field-guide.html",
+      "date": "2026-12-28T18:55:43-05:00",
+      "description": "Merge pull request #4 from danreither-eng/defense-guides",
+      "image": "img-career-pathways/red-purpose.jpg"
+    },
+    {
+      "title": "Site navigation and search",
+      "url": "index.html#update-radar",
+      "date": "2026-12-28T18:55:43-05:00",
+      "description": "Merge pull request #4 from danreither-eng/defense-guides",
+      "image": "img-cyberpathways-expansion/011.jpg"
+    },
+    {
+      "title": "Vulnerability Management",
+      "url": "vulnerability-management.html",
+      "date": "2026-12-28T18:55:43-05:00",
+      "description": "Merge pull request #4 from danreither-eng/defense-guides"
+    },
     {
       "title": "Dan Reither: Leadership & Writing",
       "url": "about-dan.html",
       "date": "2026-12-28T18:42:53-05:00",
-      "description": "Remove location from About page",
-      "image": "img-cyberpathways-careers/022.jpg"
+      "description": "Remove location from About page"
     },
     {
       "title": "AI Resources",
@@ -23,32 +91,16 @@
       "image": "img-cyberpathways-expansion/001.jpg"
     },
     {
-      "title": "CyberPro Hub | Seasoned Practitioner Resources",
-      "url": "index.html",
-      "date": "2026-12-28T18:39:30-05:00",
-      "description": "Site refresh: fix outdated listings, add guides and metadata (#3)",
-      "image": "img-home-refresh/around-the-hub.jpg"
-    },
-    {
       "title": "Quantum Computing & Cybersecurity",
       "url": "quantum-computing.html",
       "date": "2026-12-28T18:39:30-05:00",
-      "description": "Site refresh: fix outdated listings, add guides and metadata (#3)",
-      "image": "img-cyberpathways-careers/038.jpg"
+      "description": "Site refresh: fix outdated listings, add guides and metadata (#3)"
     },
     {
       "title": "SaaS & Identity Security",
       "url": "saas-identity-security.html",
       "date": "2026-12-28T18:39:30-05:00",
-      "description": "Site refresh: fix outdated listings, add guides and metadata (#3)",
-      "image": "img-cyberpathways-expansion/040.jpg"
-    },
-    {
-      "title": "Site navigation and search",
-      "url": "index.html#update-radar",
-      "date": "2026-12-28T18:39:30-05:00",
-      "description": "Site refresh: fix outdated listings, add guides and metadata (#3)",
-      "image": "img-cyberpathways-expansion/011.jpg"
+      "description": "Site refresh: fix outdated listings, add guides and metadata (#3)"
     },
     {
       "title": "Students Start Here",
@@ -61,8 +113,7 @@
       "title": "Threat Actor Guide",
       "url": "threat-actors.html",
       "date": "2026-12-28T18:39:30-05:00",
-      "description": "Site refresh: fix outdated listings, add guides and metadata (#3)",
-      "image": "img-cyberpathways-expansion/119.jpg"
+      "description": "Site refresh: fix outdated listings, add guides and metadata (#3)"
     }
   ]
 }
