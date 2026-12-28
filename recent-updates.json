@@ -1,12 +1,68 @@
 {
-  "generatedAt": "2026-12-28T20:53:25.001Z",
+  "generatedAt": "2026-12-28T23:39:44.819Z",
   "updates": [
+    {
+      "title": "AI Resources",
+      "url": "ai-resources.html",
+      "date": "2026-12-28T18:39:30-05:00",
+      "description": "Site refresh: fix outdated listings, add guides and metadata (#3)",
+      "image": "img-ai-resources/intro.jpg"
+    },
+    {
+      "title": "CyberPathways | Turn Your Experience Into a Cyber Career",
+      "url": "cyberpathways.html",
+      "date": "2026-12-28T18:39:30-05:00",
+      "description": "Site refresh: fix outdated listings, add guides and metadata (#3)",
+      "image": "img-cyberpathways-expansion/001.jpg"
+    },
     {
       "title": "CyberPro Hub | Seasoned Practitioner Resources",
       "url": "index.html",
-      "date": "2026-12-28T13:58:02-05:00",
-      "description": "Fix update radar, Intel Board headlines and Newark event source (#2)",
+      "date": "2026-12-28T18:39:30-05:00",
+      "description": "Site refresh: fix outdated listings, add guides and metadata (#3)",
       "image": "img-home-refresh/around-the-hub.jpg"
+    },
+    {
+      "title": "Dan Reither: Leadership & Writing",
+      "url": "about-dan.html",
+      "date": "2026-12-28T18:39:30-05:00",
+      "description": "Site refresh: fix outdated listings, add guides and metadata (#3)",
+      "image": "img-cyberpathways-careers/022.jpg"
+    },
+    {
+      "title": "Quantum Computing & Cybersecurity",
+      "url": "quantum-computing.html",
+      "date": "2026-12-28T18:39:30-05:00",
+      "description": "Site refresh: fix outdated listings, add guides and metadata (#3)",
+      "image": "img-cyberpathways-careers/038.jpg"
+    },
+    {
+      "title": "SaaS & Identity Security",
+      "url": "saas-identity-security.html",
+      "date": "2026-12-28T18:39:30-05:00",
+      "description": "Site refresh: fix outdated listings, add guides and metadata (#3)",
+      "image": "img-cyberpathways-expansion/040.jpg"
+    },
+    {
+      "title": "Site navigation and search",
+      "url": "index.html#update-radar",
+      "date": "2026-12-28T18:39:30-05:00",
+      "description": "Site refresh: fix outdated listings, add guides and metadata (#3)",
+      "image": "img-cyberpathways-expansion/011.jpg"
+    },
+    {
+      "title": "Students Start Here",
+      "url": "students-start-here.html",
+      "date": "2026-12-28T18:39:30-05:00",
+      "description": "Site refresh: fix outdated listings, add guides and metadata (#3)",
+      "image": "img-cyberpathways-careers/030.jpg"
+    },
+    {
+      "title": "Threat Actor Guide",
+      "url": "threat-actors.html",
+      "date": "2026-12-28T18:39:30-05:00",
+      "description": "Site refresh: fix outdated listings, add guides and metadata (#3)",
+      "image": "img-cyberpathways-expansion/119.jpg"
     }
   ]
 }
