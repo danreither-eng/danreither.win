@@ -5,6 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="A practical, sourced guide to advanced persistent threat groups, their assessed origins, typical targets, objectives, and defensive priorities.">
   <title>Threat Actor Guide | CyberPro Hub</title>
+<link rel="canonical" href="https://danreither.win/threat-actors.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CyberPro Hub">
+<meta property="og:title" content="Threat Actor Guide | CyberPro Hub">
+<meta property="og:description" content="A practical, sourced guide to advanced persistent threat groups, their assessed origins, typical targets, objectives, and defensive priorities.">
+<meta property="og:url" content="https://danreither.win/threat-actors.html">
+<meta property="og:image" content="https://danreither.win/dan-reither-cyberpro.png">
+<meta name="twitter:card" content="summary">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -144,6 +152,45 @@
             </dl>
             <p class="actor-source"><a href="https://attack.mitre.org/groups/G1017/" target="_blank" rel="noopener">MITRE profile →</a> · <a href="https://www.cisa.gov/news-events/cybersecurity-advisories/aa24-038a" target="_blank" rel="noopener">CISA advisory →</a></p>
           </article>
+
+          <article class="card actor-card">
+            <a href="https://attack.mitre.org/groups/G1045/" target="_blank" rel="noopener" aria-label="Salt Typhoon MITRE ATT&amp;CK profile"><img class="actor-art" src="threat-espionage.svg" alt="Concept art for cyber espionage; not an official group emblem" loading="lazy" decoding="async"></a>
+            <div class="card-top"><span class="actor-kind">State-linked · Espionage</span><span class="badge">Salt Typhoon</span></div>
+            <h3>Salt Typhoon</h3>
+            <dl>
+              <div><dt>Assessed origin</dt><dd>People’s Republic of China (PRC); assessed as state-backed. Government advisories note that naming only partly overlaps between vendors.</dd></div>
+              <div><dt>Typical targets</dt><dd>Telecommunications and internet service providers, with related activity reported against government, transportation, lodging, and military networks.</dd></div>
+              <div><dt>What it seeks</dt><dd>Long-term access to network infrastructure that supports intelligence collection, including tracking of communications.</dd></div>
+              <div><dt>Defender focus</dt><dd>Patch and inventory routers and edge devices, restrict management interfaces, monitor for unexpected configuration changes and tunnels, and verify device integrity.</dd></div>
+            </dl>
+            <p class="actor-source"><a href="https://attack.mitre.org/groups/G1045/" target="_blank" rel="noopener">MITRE profile →</a> · <a href="https://www.cisa.gov/news-events/alerts/2025/08/27/cisa-and-partners-release-joint-advisory-countering-chinese-state-sponsored-actors-compromise" target="_blank" rel="noopener">CISA joint advisory →</a></p>
+          </article>
+
+          <article class="card actor-card">
+            <a href="https://attack.mitre.org/groups/G0069/" target="_blank" rel="noopener" aria-label="MuddyWater MITRE ATT&amp;CK profile"><img class="actor-art" src="threat-espionage.svg" alt="Concept art for cyber espionage; not an official group emblem" loading="lazy" decoding="async"></a>
+            <div class="card-top"><span class="actor-kind">State-linked · Espionage</span><span class="badge">MuddyWater</span></div>
+            <h3>MuddyWater (Mango Sandstorm / Seedworm)</h3>
+            <dl>
+              <div><dt>Assessed origin</dt><dd>Iran; assessed to be a subordinate element of the Ministry of Intelligence and Security (MOIS).</dd></div>
+              <div><dt>Typical targets</dt><dd>Government and private organizations in telecommunications, local government, defense, finance, and oil and gas, across the Middle East, Asia, Africa, Europe, and North America.</dd></div>
+              <div><dt>What it seeks</dt><dd>Intelligence collection and sustained access to organizations of interest to Iran.</dd></div>
+              <div><dt>Defender focus</dt><dd>Filter and investigate spearphishing, control which remote-management tools may run, and alert on unusual PowerShell and script activity.</dd></div>
+            </dl>
+            <p class="actor-source"><a href="https://attack.mitre.org/groups/G0069/" target="_blank" rel="noopener">MITRE ATT&CK profile →</a></p>
+          </article>
+
+          <article class="card actor-card">
+            <a href="https://attack.mitre.org/groups/G1044/" target="_blank" rel="noopener" aria-label="APT42 MITRE ATT&amp;CK profile"><img class="actor-art" src="threat-espionage.svg" alt="Concept art for cyber espionage; not an official group emblem" loading="lazy" decoding="async"></a>
+            <div class="card-top"><span class="actor-kind">State-linked · Surveillance</span><span class="badge">APT42</span></div>
+            <h3>APT42</h3>
+            <dl>
+              <div><dt>Assessed origin</dt><dd>Iran; assessed as state-sponsored. Some vendors link it to Magic Hound, but MITRE tracks the two separately.</dd></div>
+              <div><dt>Typical targets</dt><dd>Primarily people and organizations in the Middle East, with activity against a range of industries and countries.</dd></div>
+              <div><dt>What it seeks</dt><dd>Espionage and surveillance, often starting with tailored spearphishing or Android malware.</dd></div>
+              <div><dt>Defender focus</dt><dd>Give high-risk staff phishing-resistant MFA and managed mobile devices; watch for unfamiliar sign-ins, new MFA enrollments, and mailbox access.</dd></div>
+            </dl>
+            <p class="actor-source"><a href="https://attack.mitre.org/groups/G1044/" target="_blank" rel="noopener">MITRE ATT&CK profile →</a></p>
+          </article>
         </div>
       </div>
     </section>
@@ -167,6 +214,19 @@
               <div><dt>Defender focus</dt><dd>Protect identity and SaaS accounts, restrict bulk data exports, monitor anomalous API and administrator activity, and prepare a tested data-breach and extortion response.</dd></div>
             </dl>
             <p class="actor-source"><a href="https://www.cisa.gov/stopransomware" target="_blank" rel="noopener">CISA ransomware and extortion guidance →</a></p>
+          </article>
+
+          <article class="card actor-card criminal">
+            <a href="https://attack.mitre.org/groups/G1015/" target="_blank" rel="noopener" aria-label="Scattered Spider MITRE ATT&amp;CK profile"><img class="actor-art" src="threat-cybercrime.svg" alt="Concept art for financially motivated cybercrime; not an official group emblem" loading="lazy" decoding="async"></a>
+            <div class="card-top"><span class="actor-kind">Cybercrime · Social engineering</span><span class="badge">Scattered Spider</span></div>
+            <h3>Scattered Spider (Octo Tempest / UNC3944)</h3>
+            <dl>
+              <div><dt>Assessed origin</dt><dd>A native English-speaking cybercriminal group; not assessed as state-sponsored.</dd></div>
+              <div><dt>Typical targets</dt><dd>Large companies and their IT help desks, including telecom, technology, retail, hospitality, gaming, finance, and managed service providers.</dd></div>
+              <div><dt>What it seeks</dt><dd>Data theft, extortion, and ransomware deployment for financial gain.</dd></div>
+              <div><dt>Defender focus</dt><dd>Require strong identity proofing for help-desk password and MFA resets, use phishing-resistant MFA, limit remote-access tools, and monitor identity-provider and virtualization admin activity.</dd></div>
+            </dl>
+            <p class="actor-source"><a href="https://attack.mitre.org/groups/G1015/" target="_blank" rel="noopener">MITRE profile →</a> · <a href="https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-320a" target="_blank" rel="noopener">CISA advisory →</a></p>
           </article>
         </div>
         <p class="threat-note"><strong>Why include ShinyHunters?</strong> Because defenders encounter the name in breach and extortion reporting. It is useful to understand its reported criminal motives, but calling it an “APT” or assigning it a state origin without evidence would be misleading.</p>
@@ -212,6 +272,8 @@
         <ul class="source-list">
           <li><a href="https://attack.mitre.org/groups/" target="_blank" rel="noopener">MITRE ATT&CK Groups →</a></li>
           <li><a href="https://www.cisa.gov/news-events/cybersecurity-advisories/aa24-038a" target="_blank" rel="noopener">CISA / NSA / FBI: Volt Typhoon →</a></li>
+          <li><a href="https://www.cisa.gov/news-events/alerts/2025/08/27/cisa-and-partners-release-joint-advisory-countering-chinese-state-sponsored-actors-compromise" target="_blank" rel="noopener">CISA and partners: PRC compromise of networks worldwide →</a></li>
+          <li><a href="https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-320a" target="_blank" rel="noopener">CISA / FBI: Scattered Spider →</a></li>
           <li><a href="https://www.cisa.gov/stopransomware" target="_blank" rel="noopener">CISA StopRansomware →</a></li>
           <li><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog" target="_blank" rel="noopener">CISA Known Exploited Vulnerabilities Catalog →</a></li>
         </ul>
@@ -223,7 +285,7 @@
     <div class="container footer-inner">
       <div class="footer-brand"><span>🛡️</span> CyberPro Hub</div>
       <p>Threat Actor Field Guide · <a class="footer-link" href="index.html">Return to the main hub</a></p>
-      <p class="footer-meta">Public reporting can be incomplete or change over time. Last reviewed: October 2026.</p>
+      <p class="footer-meta">Public reporting can be incomplete or change over time. Last reviewed: December 2026.</p>
     </div>
   </footer>
 

@@ -6,10 +6,11 @@
   const groups = [
     ['Cybersecurity & technology', [
       ['Main Hub', 'index.html'], ['Threat Actor Guide', 'threat-actors.html'],
-      ['Security Essentials', 'security-essentials.html'], ['Red Team & Penetration Testing', 'red-team-field-guide.html'],
+      ['Security Essentials', 'security-essentials.html'], ['SaaS & Identity Security', 'saas-identity-security.html'], ['Red Team & Penetration Testing', 'red-team-field-guide.html'],
       ['Cybersecurity Leadership & Mentoring', 'cyber-leadership.html'], ['CISO Mind Map', 'ciso-mind-map.html'],
       ['Cybersecurity Tabletop Exercises', 'cyber-tabletop.html'], ['AI Resources', 'ai-resources.html'],
-      ['Quantum Computing & Cybersecurity', 'quantum-computing.html'], ['Signal Boost', 'signal-boost.html']
+      ['Quantum Computing & Cybersecurity', 'quantum-computing.html'], ['Signal Boost', 'signal-boost.html'],
+      ['About Dan: Leadership & Writing', 'about-dan.html']
     ]],
     ['Careers & learning', [
       ['Career Launchpad', 'career-resources.html'], ['CyberPathways', 'cyberpathways.html'], ['Cyber Events Calendar', 'cyber-events.html'],
