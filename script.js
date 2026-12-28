@@ -6,11 +6,20 @@
   const groups = [
     ['Cybersecurity & technology', [
       ['Main Hub', 'index.html'], ['Threat Actor Guide', 'threat-actors.html'],
-      ['Security Essentials', 'security-essentials.html'], ['SaaS & Identity Security', 'saas-identity-security.html'], ['Red Team & Penetration Testing', 'red-team-field-guide.html'],
+      ['Security Essentials', 'security-essentials.html'], ['Red Team & Penetration Testing', 'red-team-field-guide.html'],
       ['Cybersecurity Leadership & Mentoring', 'cyber-leadership.html'], ['CISO Mind Map', 'ciso-mind-map.html'],
       ['Cybersecurity Tabletop Exercises', 'cyber-tabletop.html'], ['AI Resources', 'ai-resources.html'],
       ['Quantum Computing & Cybersecurity', 'quantum-computing.html'], ['Signal Boost', 'signal-boost.html'],
       ['About Dan: Leadership & Writing', 'about-dan.html']
+    ]],
+    ['Cyber defense', [
+      ['Digital Forensics & Response', 'digital-forensics.html'],
+      ['Blue Team Field Guide', 'blue-team-field-guide.html'],
+      ['Ransomware Readiness & Recovery', 'ransomware-readiness.html'],
+      ['Healthcare Cybersecurity', 'healthcare-cybersecurity.html'],
+      ['Vulnerability Management', 'vulnerability-management.html'],
+      ['Email Security & Payment Fraud', 'email-security.html'],
+      ['SaaS & Identity Security', 'saas-identity-security.html']
     ]],
     ['Careers & learning', [
       ['Career Launchpad', 'career-resources.html'], ['CyberPathways', 'cyberpathways.html'], ['Cyber Events Calendar', 'cyber-events.html'],
@@ -137,7 +146,8 @@
     ['CISO Mind Map', 'ciso-mind-map.html'],
     ['Emergency Prep', 'emergency-preparedness.html'],
     ['Events', 'cyber-events.html'],
-    ['Red Team Guide', 'red-team-field-guide.html']
+    ['Red Team Guide', 'red-team-field-guide.html'],
+    ['Blue Team Guide', 'blue-team-field-guide.html']
   ].forEach(([label, href]) => {
     const link = document.createElement('a');
     link.href = href;
