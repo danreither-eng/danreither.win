@@ -49,6 +49,11 @@ test('signals a broken or changed source rather than pretending it is empty', ()
   assert.throws(() => extractEvents('<script type="application/ld+json">{bad}</script>', source), /Invalid structured data/);
 });
 
+test('treats a city page with a Datebook but no local events as empty, not broken', () => {
+  const quiet = page({ '@type': 'WebPage' }) + '<h2 id="datebook">Datebook</h2>';
+  assert.deepEqual(extractEvents(quiet, source), []);
+});
+
 test('a failed source retains its previous events and last successful refresh', async () => {
   const previous = {
     sources: [{ id: 'regional', lastSuccess: '2026-12-01T10:00:00Z' }],

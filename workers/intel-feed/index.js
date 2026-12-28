@@ -6,7 +6,7 @@ const FEEDS = {
   'https://dailysecurityreview.com/': 'https://dailysecurityreview.com/feed/',
   'https://stratquad.co.uk/news': 'https://stratquad.co.uk/news/feed.xml',
   'https://www.decryptiondigest.com/': 'https://www.decryptiondigest.com/feed.xml',
-  'https://blog.it-learn.io/newsletter/': 'https://blog.it-learn.io/newsletter/index.xml'
+  'https://blog.it-learn.io/newsletter/': 'https://blog.it-learn.io/index.xml'
 };
 
 const PAGE_SOURCES = {
@@ -30,6 +30,34 @@ const decode = (value) => value
   .replace(/\s+/g, ' ')
   .trim();
 
+// Split a card's HTML into its separate pieces of text, so labels don't run into the headline.
+const textParts = (html) => html
+  .replace(/<!--[\s\S]*?-->/g, '')
+  .split(/<[^>]+>/)
+  .map(decode)
+  .filter(Boolean);
+
+function pageItem(href, html, url, kind) {
+  const parts = textParts(html);
+  if (kind === 'cybernet') {
+    const match = href.match(/\/publications\/daily-threat-publications-(\d{4}-\d{2}-\d{2})\//);
+    if (!match) return null;
+    const headline = parts.map((part) => part.split('**')[0].replace(/\s*\d{4}-\d{2}-\d{2}\s*$/, '').trim())
+      .find((part) => part.length >= 20);
+    if (!headline) return null;
+    return { title: headline.slice(0, 200), link: new URL(href, url).href, date: new Date(`${match[1]}T12:00:00Z`).toISOString() };
+  }
+  if (kind === 'ctiwatch') {
+    if (!/^https:\/\//i.test(href) || /ctiwatch\.com|\/events\//i.test(href)) return null;
+    // Cards read: source, optional severity, age, headline, summary.
+    const age = parts.findIndex((part) => /^(just now|\d+\s*[mhd] ago)$/i.test(part));
+    const headline = age < 0 ? '' : parts[age + 1] || '';
+    if (headline.length < 15) return null;
+    return { title: headline.slice(0, 200), link: href, date: null };
+  }
+  return null;
+}
+
 const tag = (block, name) => {
   const match = block.match(new RegExp(`<${name}(?:\\s[^>]*)?>([\\s\\S]*?)</${name}>`, 'i'));
   return match ? decode(match[1]) : '';
@@ -47,7 +75,7 @@ function parseLatest(xml) {
     }
     const title = tag(block, 'title').replace(/\s*https?:\/\/\S+/g, '');
     const date = tag(block, 'pubDate') || tag(block, 'published') || tag(block, 'updated') || tag(block, 'dc:date');
-    if (!title || !/^https:\/\//i.test(link) || /\/newsletter\/thanks\//.test(link)) continue;
+    if (!title || !/^https:\/\//i.test(link) || /blog\.it-learn\.io\/newsletter\//.test(link)) continue;
     const timestamp = Date.parse(date);
     const item = { title: title.slice(0, 200), link, date: Number.isNaN(timestamp) ? null : new Date(timestamp).toISOString() };
     if (!latest || (item.date && (!latest.date || Date.parse(item.date) > Date.parse(latest.date)))) latest = item;
@@ -75,21 +103,8 @@ async function latestFromPage(url, kind) {
     const html = await response.text();
     const anchors = [...html.matchAll(/<a\b[^>]*href=["']([^"']+)["'][^>]*>([\s\S]*?)<\/a>/gi)];
     for (const match of anchors) {
-      const href = decode(match[1]);
-      const text = decode(match[2]);
-      if (kind === 'cybernet') {
-        if (!/\/publications\/daily-threat-publications-\d{4}-\d{2}-\d{2}\//.test(href)) continue;
-        const link = new URL(href, url).href;
-        const title = text.replace(/\s*\d{4}-\d{2}-\d{2}\s*$/, '').trim();
-        const datePart = href.match(/(\d{4}-\d{2}-\d{2})/);
-        return { title: title.slice(0, 200), link, date: datePart ? new Date(`${datePart[1]}T12:00:00Z`).toISOString() : null };
-      }
-      if (kind === 'ctiwatch') {
-        if (!/^https:\/\//i.test(href) || /ctiwatch\.com|\/events\//i.test(href) || text.length < 35) continue;
-        const age = text.match(/\b(just now|\d+\s*[mhd] ago)\b/i);
-        const title = age ? text.slice(text.indexOf(age[0]) + age[0].length).trim() : text;
-        return { title: title.slice(0, 200), link: href, date: null };
-      }
+      const item = pageItem(decode(match[1]), match[2], url, kind);
+      if (item) return item;
     }
     return null;
   } catch {
@@ -106,7 +121,7 @@ async function refresh(env) {
   const items = { ...previous.items };
   for (const [site, item] of entries) {
     if (item) items[site] = item;
-    else if (site === 'https://blog.it-learn.io/newsletter/' && items[site]?.link.includes('/thanks/')) delete items[site];
+    else if (site === 'https://blog.it-learn.io/newsletter/' && items[site]?.link.includes('/newsletter/')) delete items[site];
   }
   const result = { generated: new Date().toISOString(), items };
   if (env.INTEL_FEED) await env.INTEL_FEED.put(CACHE_KEY, JSON.stringify(result), { expirationTtl: 172800 });

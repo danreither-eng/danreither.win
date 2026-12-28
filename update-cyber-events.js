@@ -78,7 +78,9 @@ function extractEvents(html, source) {
       throw new Error(`Invalid structured data: ${error.message}`);
     }
   }
-  if (!structuredEvents) throw new Error('No structured event records found');
+  // A city page that still has its Datebook but no local events is empty, not broken.
+  const hasDatebook = /<h2\b[^>]*>(?:\s|<[^>]+>)*Datebook\b/i.test(html);
+  if (!structuredEvents && !hasDatebook) throw new Error('No structured event records found');
   return records;
 }
 

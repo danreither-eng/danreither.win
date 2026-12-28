@@ -8,6 +8,7 @@ const { isShelfUpdate } = require('./recent-update-policy');
 const root = __dirname;
 const output = path.join(root, 'recent-updates.json');
 const maxAge = 7 * 24 * 60 * 60 * 1000;
+const fallbackCount = 6;
 const assets = {
   'img-home-refresh/': 'index.html',
   'img-emergency-preparedness/': 'emergency-preparedness.html',
@@ -108,15 +109,63 @@ function show(revision, file) {
   });
 }
 
-function build() {
-  const now = Date.now();
-  const cutoff = now - maxAge;
-  const log = git('log', '--first-parent', `--since=${new Date(cutoff).toISOString()}`,
-    '--format=%H%x09%cI%x09%s');
-  const commits = log ? log.split('\n').map(line => {
+function collect(change, found) {
+  for (const file of change.files) {
+    if (!validPath(file)) continue;
+    const routes = routesFor(file);
+    if (routes.length && (file.endsWith('.html') || file === 'cyber-events.json')) {
+      const before = show(change.before, file);
+      const after = change.working
+        ? (fs.existsSync(path.join(root, file)) ? fs.readFileSync(path.join(root, file), 'utf8') : '')
+        : show(change.sha, file);
+      if (!isMeaningful(file, before, after)) continue;
+    }
+    for (const route of routes) {
+      const title = titleFor(route);
+      if (title && !isShelfUpdate(route, title) && !found.has(route)) found.set(route, { title, url: route, date: change.date, description: change.subject });
+    }
+    if ((file === 'script.js' || file === 'styles.css') && !found.has('navigation')) {
+      found.set('navigation', { title: 'Site navigation and search', url: 'index.html#update-radar', date: change.date, description: change.subject });
+    }
+  }
+}
+
+function sortUpdates(updates) {
+  return updates.sort((a, b) => Date.parse(b.date) - Date.parse(a.date) ||
+    Number(a.url.startsWith('cert-')) - Number(b.url.startsWith('cert-')) || a.title.localeCompare(b.title));
+}
+
+function commitsFrom(...options) {
+  const log = git('log', '--first-parent', ...options, '--format=%H%x09%cI%x09%s');
+  return log ? log.split('\n').map(line => {
     const [sha, date, ...subject] = line.split('\t');
     return { sha, date, subject: subject.join('\t') };
   }) : [];
+}
+
+function changeFor(commit) {
+  const parent = git('rev-list', '--parents', '-n', '1', commit.sha).split(' ')[1] || null;
+  const files = git('diff-tree', '--root', '--no-commit-id', '--name-only', '--no-renames', '-r', '-m',
+    '--first-parent', commit.sha).split('\n').filter(Boolean);
+  return { ...commit, files, before: parent };
+}
+
+// Used only when the seven-day feed is empty, so the radar always has something to show.
+function latestUpdates(now) {
+  const found = new Map();
+  for (const commit of commitsFrom('-n', '300')) {
+    const timestamp = Date.parse(commit.date);
+    if (!Number.isFinite(timestamp) || timestamp > now + 60000) continue;
+    collect(changeFor(commit), found);
+    if ([...found.values()].filter(item => !item.url.startsWith('cert-')).length >= fallbackCount) break;
+  }
+  return sortUpdates([...found.values()].filter(item => !item.url.startsWith('cert-'))).slice(0, fallbackCount);
+}
+
+function build() {
+  const now = Date.now();
+  const cutoff = now - maxAge;
+  const commits = commitsFrom(`--since=${new Date(cutoff).toISOString()}`);
   const changes = [];
   const dirty = git('status', '--porcelain', '--untracked-files=all').split('\n').filter(Boolean)
     .map(line => line.slice(3).replace(/\\/g, '/')).filter(validPath);
@@ -124,39 +173,21 @@ function build() {
     date: new Date(now).toISOString(), subject: 'Latest site updates',
     files: dirty, before: 'HEAD', working: true
   });
-  for (const commit of commits) {
-    const parent = git('rev-list', '--parents', '-n', '1', commit.sha).split(' ')[1] || null;
-    const files = git('diff-tree', '--root', '--no-commit-id', '--name-only', '--no-renames', '-r', '-m',
-      '--first-parent', commit.sha).split('\n').filter(Boolean);
-    changes.push({ ...commit, files, before: parent });
-  }
+  for (const commit of commits) changes.push(changeFor(commit));
   const found = new Map();
   for (const change of changes) {
     const timestamp = Date.parse(change.date);
     if (!Number.isFinite(timestamp) || timestamp < cutoff || timestamp > now + 60000) continue;
-    for (const file of change.files) {
-      if (!validPath(file)) continue;
-      const routes = routesFor(file);
-      if (routes.length && (file.endsWith('.html') || file === 'cyber-events.json')) {
-        const before = show(change.before, file);
-        const after = change.working
-          ? (fs.existsSync(path.join(root, file)) ? fs.readFileSync(path.join(root, file), 'utf8') : '')
-          : show(change.sha, file);
-        if (!isMeaningful(file, before, after)) continue;
-      }
-      for (const route of routes) {
-        const title = titleFor(route);
-        if (title && !isShelfUpdate(route, title) && !found.has(route)) found.set(route, { title, url: route, date: change.date, description: change.subject });
-      }
-      if ((file === 'script.js' || file === 'styles.css') && !found.has('navigation')) {
-        found.set('navigation', { title: 'Site navigation and search', url: 'index.html#update-radar', date: change.date, description: change.subject });
-      }
-    }
+    collect(change, found);
   }
-  const updates = [...found.values()].sort((a, b) => Date.parse(b.date) - Date.parse(a.date) ||
-    Number(a.url.startsWith('cert-')) - Number(b.url.startsWith('cert-')) || a.title.localeCompare(b.title));
+  const updates = sortUpdates([...found.values()]);
   addImages(updates);
-  fs.writeFileSync(output, JSON.stringify({ generatedAt: new Date(now).toISOString(), updates }, null, 2) + '\n');
+  const feed = { generatedAt: new Date(now).toISOString(), updates };
+  if (!updates.length) {
+    feed.latest = latestUpdates(now);
+    addImages(feed.latest);
+  }
+  fs.writeFileSync(output, JSON.stringify(feed, null, 2) + '\n');
   console.log(`Recorded ${updates.length} recently updated pages.`);
 }
 
