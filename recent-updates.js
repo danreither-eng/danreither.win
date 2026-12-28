@@ -20,15 +20,22 @@
     .then(data => {
       if (!Array.isArray(data.updates) || !Number.isFinite(Date.parse(data.generatedAt))) throw new Error('Invalid update data');
       const now = Date.now();
-      const recent = data.updates.filter(item => {
+      const usable = item => {
         const time = Date.parse(item.date);
         return typeof item.title === 'string' && typeof item.description === 'string' &&
           typeof item.url === 'string' && /^[a-z0-9][a-z0-9._/-]*\.html(?:#[a-z0-9-]+)?$/i.test(item.url) &&
           !window.recentUpdatePolicy.isShelfUpdate(item.url, item.title) &&
           !item.url.split('/').includes('..') && Number.isFinite(time) &&
-          time <= now + 60000 && time >= now - 7 * 24 * 60 * 60 * 1000;
-      }).sort((a, b) => Date.parse(b.date) - Date.parse(a.date) ||
-        Number(a.url.startsWith('cert-')) - Number(b.url.startsWith('cert-')) || a.title.localeCompare(b.title));
+          time <= now + 60000;
+      };
+      const newestFirst = (a, b) => Date.parse(b.date) - Date.parse(a.date) ||
+        Number(a.url.startsWith('cert-')) - Number(b.url.startsWith('cert-')) || a.title.localeCompare(b.title);
+      const dated = data.updates.filter(usable).sort(newestFirst);
+      const thisWeek = dated.filter(item => Date.parse(item.date) >= now - 7 * 24 * 60 * 60 * 1000);
+      // In a quiet week, show the most recent older updates instead of an empty section.
+      const older = [...dated, ...(Array.isArray(data.latest) ? data.latest.filter(usable) : [])]
+        .sort(newestFirst).slice(0, visibleCount);
+      const recent = thisWeek.length ? thisWeek : older;
       const guides = recent.filter(item => item.url.startsWith('cert-'));
       const cards = recent.filter(item => !item.url.startsWith('cert-')).map(item => ({ ...item }));
       if (guides.length) {
@@ -113,7 +120,8 @@
       };
       more.textContent = 'Show more updates';
       const stale = now - Date.parse(data.generatedAt) > 48 * 60 * 60 * 1000;
-      status.textContent = (recent.length ? `${recent.length} ${recent.length === 1 ? 'page' : 'pages'} updated in the last seven days.` : 'No updates in the last seven days. Please check back soon.') +
+      status.textContent = (thisWeek.length ? `${thisWeek.length} ${thisWeek.length === 1 ? 'page' : 'pages'} updated in the last seven days.` :
+        recent.length ? 'Nothing new in the last seven days. Here are the most recent updates.' : 'No recent updates. Please check back soon.') +
         (stale ? ' Update information may be stale; the automatic refresh needs attention.' : '');
     })
     .catch(error => {

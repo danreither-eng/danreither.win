@@ -79,3 +79,31 @@ test('radar hides shelf entries from an older feed and updates its count', async
   assert.equal(status.textContent, '1 page updated in the last seven days.');
   assert.equal(more.hidden, true);
 });
+
+test('radar shows the most recent older updates in a quiet week', async () => {
+  const element = () => ({
+    children: [], hidden: false, attributes: {},
+    appendChild(child) { this.children.push(child); },
+    append(...children) { this.children.push(...children); },
+    replaceChildren() { this.children = []; },
+    setAttribute(name, value) { this.attributes[name] = value; },
+    getAttribute(name) { return this.attributes[name]; }
+  });
+  const elements = { 'recent-updates-list': element(), 'recent-updates-status': element(), 'recent-updates-more': element() };
+  const daysAgo = days => new Date(Date.now() - days * 24 * 60 * 60 * 1000).toISOString();
+  const latest = [
+    { url: 'garden.html', title: 'My Garden', description: 'Updated', date: daysAgo(20) },
+    { url: 'best-beers.html', title: 'Beer', description: 'Updated', date: daysAgo(12) },
+    { url: 'cyber-events.html', title: 'Events', description: 'Updated', date: daysAgo(15) }
+  ];
+  vm.runInNewContext(fs.readFileSync('recent-updates.js', 'utf8'), {
+    document: { getElementById: id => elements[id], createElement: element },
+    window: { recentUpdatePolicy: { isShelfUpdate } },
+    fetch: async () => ({ ok: true, json: async () => ({ generatedAt: daysAgo(0), updates: [], latest }) }),
+    Date
+  });
+  await new Promise(resolve => setImmediate(resolve));
+  const list = elements['recent-updates-list'];
+  assert.deepEqual(list.children.map(item => item.children[0].href), ['cyber-events.html', 'garden.html']);
+  assert.match(elements['recent-updates-status'].textContent, /most recent updates/);
+});
