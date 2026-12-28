@@ -1,6 +1,13 @@
 {
-  "generatedAt": "2026-12-28T23:39:44.819Z",
+  "generatedAt": "2026-12-28T23:43:13.266Z",
   "updates": [
+    {
+      "title": "Dan Reither: Leadership & Writing",
+      "url": "about-dan.html",
+      "date": "2026-12-28T18:42:53-05:00",
+      "description": "Remove location from About page",
+      "image": "img-cyberpathways-careers/022.jpg"
+    },
     {
       "title": "AI Resources",
       "url": "ai-resources.html",
@@ -21,13 +28,6 @@
       "date": "2026-12-28T18:39:30-05:00",
       "description": "Site refresh: fix outdated listings, add guides and metadata (#3)",
       "image": "img-home-refresh/around-the-hub.jpg"
-    },
-    {
-      "title": "Dan Reither: Leadership & Writing",
-      "url": "about-dan.html",
-      "date": "2026-12-28T18:39:30-05:00",
-      "description": "Site refresh: fix outdated listings, add guides and metadata (#3)",
-      "image": "img-cyberpathways-careers/022.jpg"
     },
     {
       "title": "Quantum Computing & Cybersecurity",
