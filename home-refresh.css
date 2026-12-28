@@ -24,3 +24,6 @@
 @media (max-width: 640px) {
   .updates-signup { align-items: stretch; flex-direction: column; }
 }
+
+.credential-row a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+#philly-events .section-header .btn { margin-top: 1rem; }

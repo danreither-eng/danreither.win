@@ -107,3 +107,11 @@ test('radar shows the most recent older updates in a quiet week', async () => {
   assert.deepEqual(list.children.map(item => item.children[0].href), ['cyber-events.html', 'garden.html']);
   assert.match(elements['recent-updates-status'].textContent, /most recent updates/);
 });
+
+test('link-preview tag changes and the 404 page do not count as page updates', () => {
+  const old = '<title>Page</title><h1>Same</h1>';
+  const tagged = '<title>Page</title>\n<link rel="canonical" href="https://danreither.win/a.html">\n<meta property="og:title" content="Page">\n<meta name="twitter:card" content="summary"><h1>Same</h1>';
+  assert.equal(isMeaningful('sample.html', old, tagged), false);
+  assert.equal(isMeaningful('sample.html', old, tagged.replace('Same', 'New')), true);
+  assert.deepEqual(routesFor('404.html'), []);
+});

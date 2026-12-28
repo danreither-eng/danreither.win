@@ -49,7 +49,9 @@ const fallbackImages = [
 const git = (...args) => execFileSync('git', args, { cwd: root, encoding: 'utf8', maxBuffer: 64 * 1024 * 1024 }).trimEnd();
 const validPath = value => /^[a-zA-Z0-9][a-zA-Z0-9._/-]*$/.test(value) && !value.split('/').includes('..');
 const normalizeHtml = html => html.replace(/\r\n/g, '\n')
-  .replace(/(styles\.css|script\.js|career-pathways\.css)\?v=[^"'\s>]+/g, '$1');
+  .replace(/(styles\.css|script\.js|career-pathways\.css)\?v=[^"'\s>]+/g, '$1')
+  // Link-preview tags are not visible content, so they do not count as page updates.
+  .replace(/\s*<(?:meta (?:property="og:|name="twitter:)|link rel="canonical")[^>]*>/g, '');
 
 function isMeaningful(file, before, after) {
   if (file.endsWith('.html')) return normalizeHtml(before || '') !== normalizeHtml(after || '');
@@ -71,6 +73,7 @@ function titleFor(file) {
 
 function routesFor(file) {
   if (!validPath(file)) return [];
+  if (file === '404.html') return [];
   if (file.endsWith('.html')) return [file];
   if (relatedFiles[file]) return relatedFiles[file];
   const prefix = Object.keys(assets).find(item => file.startsWith(item));

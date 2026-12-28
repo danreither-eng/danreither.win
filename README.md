@@ -44,6 +44,9 @@ The root `favicon.ico` supplies the shield for pages without an explicit icon. I
 - Review the weekly picks, social profile links, and `security.txt` expiration when publishing. Update `Expires` in `security.txt` annually.
 - The site's contact email is assembled in `script.js` rather than embedded in the homepage HTML. `security.txt` points to the contact section.
 - Edit `threat-actors.html` to update threat-group profiles and defensive notes.
+- After adding, removing, or renaming a page, run `node build-sitemap.js` and `node build-search-index.js`.
+- Give each new page a canonical link and link-preview (`og:`) tags in its `<head>`; copy the pattern from an existing guide.
+- Change a page's "Last reviewed" date only after checking its content and links.
 - Adjust colors and spacing in `styles.css` (CSS variables at the top).
 - Theme toggle (dark/light) is built-in and remembers preference.
 

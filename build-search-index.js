@@ -25,7 +25,7 @@ function text(html) {
 }
 
 const root = __dirname;
-const pages = fs.readdirSync(root).filter(name => name.endsWith('.html')).sort().map(name => {
+const pages = fs.readdirSync(root).filter(name => name.endsWith('.html') && name !== '404.html').sort().map(name => {
   const html = fs.readFileSync(path.join(root, name), 'utf8');
   const title = html.match(/<title\b[^>]*>([\s\S]*?)<\/title>/i);
   const main = html.match(/<main\b[^>]*>([\s\S]*?)<\/main>/i);
