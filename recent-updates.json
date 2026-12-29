@@ -1,6 +1,62 @@
 {
-  "generatedAt": "2026-12-29T18:08:35.552Z",
+  "generatedAt": "2026-12-29T19:21:14.214Z",
   "updates": [
+    {
+      "title": "2027 Security Deadlines",
+      "url": "security-deadlines-2027.html",
+      "date": "2026-12-29T14:20:43-05:00",
+      "description": "Add 2027 security deadlines guide, fix garbled icons, refresh CISA and HIPAA content (#6)",
+      "image": "img-cyberpathways-careers/022.jpg"
+    },
+    {
+      "title": "CISO Mind Map 2025 & 2026",
+      "url": "ciso-mind-map.html",
+      "date": "2026-12-29T14:20:43-05:00",
+      "description": "Add 2027 security deadlines guide, fix garbled icons, refresh CISA and HIPAA content (#6)",
+      "image": "img-ciso-mind-map/001.jpg"
+    },
+    {
+      "title": "CyberPro Hub | Seasoned Practitioner Resources",
+      "url": "index.html",
+      "date": "2026-12-29T14:20:43-05:00",
+      "description": "Add 2027 security deadlines guide, fix garbled icons, refresh CISA and HIPAA content (#6)",
+      "image": "img-home-refresh/around-the-hub.jpg"
+    },
+    {
+      "title": "Everyday Tech Safety",
+      "url": "home-cyber-command.html",
+      "date": "2026-12-29T14:20:43-05:00",
+      "description": "Add 2027 security deadlines guide, fix garbled icons, refresh CISA and HIPAA content (#6)",
+      "image": "img-home-photos/001.jpg"
+    },
+    {
+      "title": "Family Tech Safety Guide",
+      "url": "household-cyber-handbook.html",
+      "date": "2026-12-29T14:20:43-05:00",
+      "description": "Add 2027 security deadlines guide, fix garbled icons, refresh CISA and HIPAA content (#6)",
+      "image": "img-home-photos/020.jpg"
+    },
+    {
+      "title": "Healthcare Cybersecurity",
+      "url": "healthcare-cybersecurity.html",
+      "date": "2026-12-29T14:20:43-05:00",
+      "description": "Add 2027 security deadlines guide, fix garbled icons, refresh CISA and HIPAA content (#6)",
+      "image": "img-cyber-defense/healthcare-cybersecurity-01.jpg"
+    },
+    {
+      "title": "Site navigation and search",
+      "url": "index.html#update-radar",
+      "date": "2026-12-29T14:20:43-05:00",
+      "description": "Add 2027 security deadlines guide, fix garbled icons, refresh CISA and HIPAA content (#6)",
+      "image": "img-cyberpathways-expansion/011.jpg"
+    },
+    {
+      "title": "Vulnerability Management",
+      "url": "vulnerability-management.html",
+      "date": "2026-12-29T14:20:43-05:00",
+      "description": "Add 2027 security deadlines guide, fix garbled icons, refresh CISA and HIPAA content (#6)",
+      "image": "img-cyber-defense/vulnerability-management-01.jpg"
+    },
     {
       "title": "Beyond the Screen",
       "url": "beyond-the-screen.html",
@@ -20,7 +76,7 @@
       "url": "exercise-sheets.html",
       "date": "2026-12-28T20:46:51-05:00",
       "description": "Add Atholl Brose guide and remove yoga content",
-      "image": "img-cyberpathways-careers/022.jpg"
+      "image": "img-cyberpathways-careers/038.jpg"
     },
     {
       "title": "Identity & Access Management Career Path",
@@ -58,13 +114,6 @@
       "image": "img-career-paths/net-01.jpg"
     },
     {
-      "title": "Site navigation and search",
-      "url": "index.html#update-radar",
-      "date": "2026-12-28T20:11:38-05:00",
-      "description": "Add exercise guide, printable sheets, and GRC, IAM and networking career paths",
-      "image": "img-cyberpathways-expansion/011.jpg"
-    },
-    {
       "title": "Blue Team Field Guide",
       "url": "blue-team-field-guide.html",
       "date": "2026-12-28T19:43:13-05:00",
@@ -86,32 +135,11 @@
       "image": "img-cyber-defense/email-security-01.jpg"
     },
     {
-      "title": "Healthcare Cybersecurity",
-      "url": "healthcare-cybersecurity.html",
-      "date": "2026-12-28T19:43:13-05:00",
-      "description": "Add unique photos to all cyber defense cards (#5)",
-      "image": "img-cyber-defense/healthcare-cybersecurity-01.jpg"
-    },
-    {
       "title": "Ransomware Readiness & Recovery",
       "url": "ransomware-readiness.html",
       "date": "2026-12-28T19:43:13-05:00",
       "description": "Add unique photos to all cyber defense cards (#5)",
       "image": "img-cyber-defense/ransomware-readiness-01.jpg"
-    },
-    {
-      "title": "Vulnerability Management",
-      "url": "vulnerability-management.html",
-      "date": "2026-12-28T19:43:13-05:00",
-      "description": "Add unique photos to all cyber defense cards (#5)",
-      "image": "img-cyber-defense/vulnerability-management-01.jpg"
-    },
-    {
-      "title": "CyberPro Hub | Seasoned Practitioner Resources",
-      "url": "index.html",
-      "date": "2026-12-28T18:55:43-05:00",
-      "description": "Merge pull request #4 from danreither-eng/defense-guides",
-      "image": "img-home-refresh/around-the-hub.jpg"
     },
     {
       "title": "Red Team & Penetration Testing",
@@ -125,7 +153,7 @@
       "url": "about-dan.html",
       "date": "2026-12-28T18:42:53-05:00",
       "description": "Remove location from About page",
-      "image": "img-cyberpathways-careers/038.jpg"
+      "image": "img-cyberpathways-expansion/040.jpg"
     },
     {
       "title": "AI Resources",
@@ -146,14 +174,14 @@
       "url": "quantum-computing.html",
       "date": "2026-12-28T18:39:30-05:00",
       "description": "Site refresh: fix outdated listings, add guides and metadata (#3)",
-      "image": "img-cyberpathways-expansion/040.jpg"
+      "image": "img-cyberpathways-expansion/119.jpg"
     },
     {
       "title": "SaaS & Identity Security",
       "url": "saas-identity-security.html",
       "date": "2026-12-28T18:39:30-05:00",
       "description": "Site refresh: fix outdated listings, add guides and metadata (#3)",
-      "image": "img-cyberpathways-expansion/119.jpg"
+      "image": "img-cyberpathways-expansion/188.jpg"
     },
     {
       "title": "Students Start Here",
@@ -166,8 +194,7 @@
       "title": "Threat Actor Guide",
       "url": "threat-actors.html",
       "date": "2026-12-28T18:39:30-05:00",
-      "description": "Site refresh: fix outdated listings, add guides and metadata (#3)",
-      "image": "img-cyberpathways-expansion/188.jpg"
+      "description": "Site refresh: fix outdated listings, add guides and metadata (#3)"
     }
   ]
 }
