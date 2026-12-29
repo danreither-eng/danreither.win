@@ -1,6 +1,27 @@
 {
-  "generatedAt": "2026-12-29T01:14:26.710Z",
+  "generatedAt": "2026-12-29T01:32:59.440Z",
   "updates": [
+    {
+      "title": "Exercise & Movement | Beyond the Screen",
+      "url": "exercise.html",
+      "date": "2026-12-28T20:30:39-05:00",
+      "description": "Add passkeys deep dive to IAM path and expand exercise library to 169 moves with benefits",
+      "image": "img-exercise/stretching.jpg"
+    },
+    {
+      "title": "Identity & Access Management Career Path",
+      "url": "career-iam.html",
+      "date": "2026-12-28T20:30:39-05:00",
+      "description": "Add passkeys deep dive to IAM path and expand exercise library to 169 moves with benefits",
+      "image": "img-career-paths/iam-01.jpg"
+    },
+    {
+      "title": "Printable Exercise Sheets | Beyond the Screen",
+      "url": "exercise-sheets.html",
+      "date": "2026-12-28T20:30:39-05:00",
+      "description": "Add passkeys deep dive to IAM path and expand exercise library to 169 moves with benefits",
+      "image": "img-cyberpathways-careers/022.jpg"
+    },
     {
       "title": "Beyond the Screen",
       "url": "beyond-the-screen.html",
@@ -23,13 +44,6 @@
       "image": "img-cyberpathways-careers/033.jpg"
     },
     {
-      "title": "Exercise & Movement | Beyond the Screen",
-      "url": "exercise.html",
-      "date": "2026-12-28T20:11:38-05:00",
-      "description": "Add exercise guide, printable sheets, and GRC, IAM and networking career paths",
-      "image": "img-exercise/stretching.jpg"
-    },
-    {
       "title": "GRC Career Path",
       "url": "career-grc.html",
       "date": "2026-12-28T20:11:38-05:00",
@@ -37,25 +51,11 @@
       "image": "img-career-paths/grc-01.jpg"
     },
     {
-      "title": "Identity & Access Management Career Path",
-      "url": "career-iam.html",
-      "date": "2026-12-28T20:11:38-05:00",
-      "description": "Add exercise guide, printable sheets, and GRC, IAM and networking career paths",
-      "image": "img-career-paths/iam-01.jpg"
-    },
-    {
       "title": "Networking & Network Security Career Path",
       "url": "career-network-security.html",
       "date": "2026-12-28T20:11:38-05:00",
       "description": "Add exercise guide, printable sheets, and GRC, IAM and networking career paths",
       "image": "img-career-paths/net-01.jpg"
-    },
-    {
-      "title": "Printable Exercise Sheets | Beyond the Screen",
-      "url": "exercise-sheets.html",
-      "date": "2026-12-28T20:11:38-05:00",
-      "description": "Add exercise guide, printable sheets, and GRC, IAM and networking career paths",
-      "image": "img-cyberpathways-careers/022.jpg"
     },
     {
       "title": "Site navigation and search",
