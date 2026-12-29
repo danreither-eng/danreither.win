@@ -1,6 +1,13 @@
 {
-  "generatedAt": "2026-12-29T19:21:14.214Z",
+  "generatedAt": "2026-12-29T20:00:17.909Z",
   "updates": [
+    {
+      "title": "Beyond the Screen",
+      "url": "beyond-the-screen.html",
+      "date": "2026-12-29T14:59:56-05:00",
+      "description": "Replace photo on Printable Exercise Sheets card",
+      "image": "img-beyond/garden.jpg"
+    },
     {
       "title": "2027 Security Deadlines",
       "url": "security-deadlines-2027.html",
@@ -56,13 +63,6 @@
       "date": "2026-12-29T14:20:43-05:00",
       "description": "Add 2027 security deadlines guide, fix garbled icons, refresh CISA and HIPAA content (#6)",
       "image": "img-cyber-defense/vulnerability-management-01.jpg"
-    },
-    {
-      "title": "Beyond the Screen",
-      "url": "beyond-the-screen.html",
-      "date": "2026-12-28T20:46:51-05:00",
-      "description": "Add Atholl Brose guide and remove yoga content",
-      "image": "img-beyond/garden.jpg"
     },
     {
       "title": "Exercise & Movement | Beyond the Screen",
