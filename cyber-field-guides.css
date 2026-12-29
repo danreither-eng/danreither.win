@@ -11,3 +11,8 @@
 .cyber-guide-card details ul { padding-left: 1.15rem; margin-top: .55rem; }
 .cyber-guide-card details li { margin-bottom: .45rem; }
 .cyber-guide-card summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+
+.personal-card-photo[src^="img-cyber-defense/"] { height: auto; aspect-ratio: 16 / 9; }
+@media (min-width: 1000px) {
+  .pathway-grid:has(> :nth-child(4):last-child .personal-card-photo[src^="img-cyber-defense/"]) { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}

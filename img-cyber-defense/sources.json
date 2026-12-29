@@ -1,0 +1,832 @@
+[
+  {
+    "title": "Order of volatility",
+    "source": "https://www.pexels.com/photo/280254/",
+    "file": "digital-forensics-01.jpg"
+  },
+  {
+    "title": "Work from copies",
+    "source": "https://www.pexels.com/photo/32920312/",
+    "file": "digital-forensics-02.jpg"
+  },
+  {
+    "title": "Chain of custody",
+    "source": "https://www.pexels.com/photo/10481245/",
+    "file": "digital-forensics-03.jpg"
+  },
+  {
+    "title": "Time matters",
+    "source": "https://www.pexels.com/photo/4911546/",
+    "file": "digital-forensics-04.jpg"
+  },
+  {
+    "title": "Prepare",
+    "source": "https://www.pexels.com/photo/9606740/",
+    "file": "digital-forensics-05.jpg"
+  },
+  {
+    "title": "Detect and analyze",
+    "source": "https://www.pexels.com/photo/10481270/",
+    "file": "digital-forensics-06.jpg"
+  },
+  {
+    "title": "Contain, then eradicate",
+    "source": "https://www.pexels.com/photo/18527688/",
+    "file": "digital-forensics-07.jpg"
+  },
+  {
+    "title": "Recover and learn",
+    "source": "https://www.pexels.com/photo/8450476/",
+    "file": "digital-forensics-08.jpg"
+  },
+  {
+    "title": "Windows",
+    "source": "https://www.pexels.com/photo/3888149/",
+    "file": "digital-forensics-09.jpg"
+  },
+  {
+    "title": "Memory",
+    "source": "https://www.pexels.com/photo/18734809/",
+    "file": "digital-forensics-10.jpg"
+  },
+  {
+    "title": "Linux and macOS",
+    "source": "https://www.pexels.com/photo/4578665/",
+    "file": "digital-forensics-11.jpg"
+  },
+  {
+    "title": "Cloud and SaaS",
+    "source": "https://www.pexels.com/photo/5480781/",
+    "file": "digital-forensics-12.jpg"
+  },
+  {
+    "title": "Mobile devices",
+    "source": "https://www.pexels.com/photo/24181865/",
+    "file": "digital-forensics-13.jpg"
+  },
+  {
+    "title": "Network",
+    "source": "https://www.pexels.com/photo/2881224/",
+    "file": "digital-forensics-14.jpg"
+  },
+  {
+    "title": "Autopsy",
+    "source": "https://www.pexels.com/photo/1082327/",
+    "file": "digital-forensics-15.jpg"
+  },
+  {
+    "title": "Volatility 3",
+    "source": "https://www.pexels.com/photo/34514242/",
+    "file": "digital-forensics-16.jpg"
+  },
+  {
+    "title": "Velociraptor",
+    "source": "https://www.pexels.com/photo/2881228/",
+    "file": "digital-forensics-17.jpg"
+  },
+  {
+    "title": "Eric Zimmerman’s tools",
+    "source": "https://www.pexels.com/photo/4144768/",
+    "file": "digital-forensics-18.jpg"
+  },
+  {
+    "title": "SIFT Workstation",
+    "source": "https://www.pexels.com/photo/8985913/",
+    "file": "digital-forensics-19.jpg"
+  },
+  {
+    "title": "Wireshark",
+    "source": "https://www.pexels.com/photo/2420212/",
+    "file": "digital-forensics-20.jpg"
+  },
+  {
+    "title": "Digital Corpora",
+    "source": "https://www.pexels.com/photo/8382609/",
+    "file": "digital-forensics-21.jpg"
+  },
+  {
+    "title": "NIST CFReDS",
+    "source": "https://www.pexels.com/photo/8369513/",
+    "file": "digital-forensics-22.jpg"
+  },
+  {
+    "title": "Defense certifications",
+    "source": "https://www.pexels.com/photo/4494641/",
+    "file": "digital-forensics-23.jpg"
+  },
+  {
+    "title": "Tabletop exercises",
+    "source": "https://www.pexels.com/photo/5960157/",
+    "file": "digital-forensics-24.jpg"
+  },
+  {
+    "title": "NIST SP 800-61 Rev. 3",
+    "source": "https://www.pexels.com/photo/33349191/",
+    "file": "digital-forensics-25.jpg"
+  },
+  {
+    "title": "NIST SP 800-86",
+    "source": "https://www.pexels.com/photo/17543457/",
+    "file": "digital-forensics-26.jpg"
+  },
+  {
+    "title": "Ransomware readiness",
+    "source": "https://www.pexels.com/photo/4304021/",
+    "file": "digital-forensics-27.jpg"
+  },
+  {
+    "title": "Know your assets",
+    "source": "https://www.pexels.com/photo/4277794/",
+    "file": "blue-team-field-guide-01.jpg"
+  },
+  {
+    "title": "Collect useful logs",
+    "source": "https://www.pexels.com/photo/1370294/",
+    "file": "blue-team-field-guide-02.jpg"
+  },
+  {
+    "title": "SIEM",
+    "source": "https://www.pexels.com/photo/12048916/",
+    "file": "blue-team-field-guide-03.jpg"
+  },
+  {
+    "title": "EDR and XDR",
+    "source": "https://www.pexels.com/photo/3945672/",
+    "file": "blue-team-field-guide-04.jpg"
+  },
+  {
+    "title": "Start with a behavior",
+    "source": "https://www.pexels.com/photo/14577963/",
+    "file": "blue-team-field-guide-05.jpg"
+  },
+  {
+    "title": "Write it portably",
+    "source": "https://www.pexels.com/photo/1972464/",
+    "file": "blue-team-field-guide-06.jpg"
+  },
+  {
+    "title": "Test it",
+    "source": "https://www.pexels.com/photo/8532824/",
+    "file": "blue-team-field-guide-07.jpg"
+  },
+  {
+    "title": "Tune and measure",
+    "source": "https://www.pexels.com/photo/2810140/",
+    "file": "blue-team-field-guide-08.jpg"
+  },
+  {
+    "title": "Form a hypothesis",
+    "source": "https://www.pexels.com/photo/17184744/",
+    "file": "blue-team-field-guide-09.jpg"
+  },
+  {
+    "title": "Hunt the outliers",
+    "source": "https://www.pexels.com/photo/7430701/",
+    "file": "blue-team-field-guide-10.jpg"
+  },
+  {
+    "title": "Finish the hunt",
+    "source": "https://www.pexels.com/photo/21336293/",
+    "file": "blue-team-field-guide-11.jpg"
+  },
+  {
+    "title": "Separate admin tiers",
+    "source": "https://www.pexels.com/photo/18101862/",
+    "file": "blue-team-field-guide-12.jpg"
+  },
+  {
+    "title": "Fix service accounts",
+    "source": "https://www.pexels.com/photo/7630510/",
+    "file": "blue-team-field-guide-13.jpg"
+  },
+  {
+    "title": "Retire legacy protocols",
+    "source": "https://www.pexels.com/photo/8872679/",
+    "file": "blue-team-field-guide-14.jpg"
+  },
+  {
+    "title": "Plan forest recovery",
+    "source": "https://www.pexels.com/photo/9906080/",
+    "file": "blue-team-field-guide-15.jpg"
+  },
+  {
+    "title": "Inventory every API",
+    "source": "https://www.pexels.com/photo/1054397/",
+    "file": "blue-team-field-guide-16.jpg"
+  },
+  {
+    "title": "Check object-level access",
+    "source": "https://www.pexels.com/photo/6333743/",
+    "file": "blue-team-field-guide-17.jpg"
+  },
+  {
+    "title": "Limit and log",
+    "source": "https://www.pexels.com/photo/14866056/",
+    "file": "blue-team-field-guide-18.jpg"
+  },
+  {
+    "title": "Canary tokens",
+    "source": "https://www.pexels.com/photo/6478087/",
+    "file": "blue-team-field-guide-19.jpg"
+  },
+  {
+    "title": "Honeypots",
+    "source": "https://www.pexels.com/photo/20116848/",
+    "file": "blue-team-field-guide-20.jpg"
+  },
+  {
+    "title": "Decoy accounts",
+    "source": "https://www.pexels.com/photo/6022438/",
+    "file": "blue-team-field-guide-21.jpg"
+  },
+  {
+    "title": "Build it with partners",
+    "source": "https://www.pexels.com/photo/7688191/",
+    "file": "blue-team-field-guide-22.jpg"
+  },
+  {
+    "title": "Watch the transitions",
+    "source": "https://www.pexels.com/photo/29940222/",
+    "file": "blue-team-field-guide-23.jpg"
+  },
+  {
+    "title": "Classify before you block",
+    "source": "https://www.pexels.com/photo/19316513/",
+    "file": "blue-team-field-guide-24.jpg"
+  },
+  {
+    "title": "Sigma",
+    "source": "https://www.pexels.com/photo/12081657/",
+    "file": "blue-team-field-guide-25.jpg"
+  },
+  {
+    "title": "Atomic Red Team",
+    "source": "https://www.pexels.com/photo/8533087/",
+    "file": "blue-team-field-guide-26.jpg"
+  },
+  {
+    "title": "Security Onion",
+    "source": "https://www.pexels.com/photo/17489155/",
+    "file": "blue-team-field-guide-27.jpg"
+  },
+  {
+    "title": "Wazuh",
+    "source": "https://www.pexels.com/photo/40134578/",
+    "file": "blue-team-field-guide-28.jpg"
+  },
+  {
+    "title": "MITRE D3FEND",
+    "source": "https://www.pexels.com/photo/7416846/",
+    "file": "blue-team-field-guide-29.jpg"
+  },
+  {
+    "title": "LOLBAS",
+    "source": "https://www.pexels.com/photo/7640990/",
+    "file": "blue-team-field-guide-30.jpg"
+  },
+  {
+    "title": "Splunk BOTS v3",
+    "source": "https://www.pexels.com/photo/5306495/",
+    "file": "blue-team-field-guide-31.jpg"
+  },
+  {
+    "title": "Canarytokens",
+    "source": "https://www.pexels.com/photo/6478104/",
+    "file": "blue-team-field-guide-32.jpg"
+  },
+  {
+    "title": "OWASP API Security Top 10",
+    "source": "https://www.pexels.com/photo/4682189/",
+    "file": "blue-team-field-guide-33.jpg"
+  },
+  {
+    "title": "CISA insider threat mitigation",
+    "source": "https://www.pexels.com/photo/37591155/",
+    "file": "blue-team-field-guide-34.jpg"
+  },
+  {
+    "title": "Red team field guide",
+    "source": "https://www.pexels.com/photo/33688464/",
+    "file": "blue-team-field-guide-35.jpg"
+  },
+  {
+    "title": "Digital forensics & response",
+    "source": "https://www.pexels.com/photo/7479537/",
+    "file": "blue-team-field-guide-36.jpg"
+  },
+  {
+    "title": "Remote access",
+    "source": "https://www.pexels.com/photo/3949101/",
+    "file": "ransomware-readiness-01.jpg"
+  },
+  {
+    "title": "Stolen credentials",
+    "source": "https://www.pexels.com/photo/41507195/",
+    "file": "ransomware-readiness-02.jpg"
+  },
+  {
+    "title": "Lateral movement",
+    "source": "https://www.pexels.com/photo/8673063/",
+    "file": "ransomware-readiness-03.jpg"
+  },
+  {
+    "title": "Data theft",
+    "source": "https://www.pexels.com/photo/38412994/",
+    "file": "ransomware-readiness-04.jpg"
+  },
+  {
+    "title": "Keep one copy out of reach",
+    "source": "https://www.pexels.com/photo/37949790/",
+    "file": "ransomware-readiness-05.jpg"
+  },
+  {
+    "title": "Back up the rebuild kit",
+    "source": "https://www.pexels.com/photo/8986044/",
+    "file": "ransomware-readiness-06.jpg"
+  },
+  {
+    "title": "Test full restores",
+    "source": "https://www.pexels.com/photo/28729682/",
+    "file": "ransomware-readiness-07.jpg"
+  },
+  {
+    "title": "Know the order",
+    "source": "https://www.pexels.com/photo/35719566/",
+    "file": "ransomware-readiness-08.jpg"
+  },
+  {
+    "title": "1. Isolate",
+    "source": "https://www.pexels.com/photo/442150/",
+    "file": "ransomware-readiness-09.jpg"
+  },
+  {
+    "title": "2. Move communications",
+    "source": "https://www.pexels.com/photo/7580908/",
+    "file": "ransomware-readiness-10.jpg"
+  },
+  {
+    "title": "3. Protect backups",
+    "source": "https://www.pexels.com/photo/37095097/",
+    "file": "ransomware-readiness-11.jpg"
+  },
+  {
+    "title": "4. Call for help",
+    "source": "https://www.pexels.com/photo/4990743/",
+    "file": "ransomware-readiness-12.jpg"
+  },
+  {
+    "title": "5. Preserve evidence",
+    "source": "https://www.pexels.com/photo/10481293/",
+    "file": "ransomware-readiness-13.jpg"
+  },
+  {
+    "title": "6. Set a rhythm",
+    "source": "https://www.pexels.com/photo/39425428/",
+    "file": "ransomware-readiness-14.jpg"
+  },
+  {
+    "title": "Whether to pay",
+    "source": "https://www.pexels.com/photo/14820446/",
+    "file": "ransomware-readiness-15.jpg"
+  },
+  {
+    "title": "What to shut down",
+    "source": "https://www.pexels.com/photo/9696272/",
+    "file": "ransomware-readiness-16.jpg"
+  },
+  {
+    "title": "Who to notify",
+    "source": "https://www.pexels.com/photo/248537/",
+    "file": "ransomware-readiness-17.jpg"
+  },
+  {
+    "title": "When to reconnect",
+    "source": "https://www.pexels.com/photo/13963756/",
+    "file": "ransomware-readiness-18.jpg"
+  },
+  {
+    "title": "Tested recovery time",
+    "source": "https://www.pexels.com/photo/37808313/",
+    "file": "ransomware-readiness-19.jpg"
+  },
+  {
+    "title": "Protected backup coverage",
+    "source": "https://www.pexels.com/photo/36750789/",
+    "file": "ransomware-readiness-20.jpg"
+  },
+  {
+    "title": "Privileged MFA",
+    "source": "https://www.pexels.com/photo/7522609/",
+    "file": "ransomware-readiness-21.jpg"
+  },
+  {
+    "title": "Exposed services",
+    "source": "https://www.pexels.com/photo/1405724/",
+    "file": "ransomware-readiness-22.jpg"
+  },
+  {
+    "title": "Exercise results",
+    "source": "https://www.pexels.com/photo/9810172/",
+    "file": "ransomware-readiness-23.jpg"
+  },
+  {
+    "title": "#StopRansomware Guide",
+    "source": "https://www.pexels.com/photo/33222053/",
+    "file": "ransomware-readiness-24.jpg"
+  },
+  {
+    "title": "CISA StopRansomware",
+    "source": "https://www.pexels.com/photo/30901558/",
+    "file": "ransomware-readiness-25.jpg"
+  },
+  {
+    "title": "FBI IC3",
+    "source": "https://www.pexels.com/photo/4240540/",
+    "file": "ransomware-readiness-26.jpg"
+  },
+  {
+    "title": "Resilient homelab & backups",
+    "source": "https://www.pexels.com/photo/27691024/",
+    "file": "ransomware-readiness-27.jpg"
+  },
+  {
+    "title": "Tabletop exercises",
+    "source": "https://www.pexels.com/photo/9760259/",
+    "file": "ransomware-readiness-28.jpg"
+  },
+  {
+    "title": "Digital forensics & response",
+    "source": "https://www.pexels.com/photo/3074542/",
+    "file": "ransomware-readiness-29.jpg"
+  },
+  {
+    "title": "Map care to technology",
+    "source": "https://www.pexels.com/photo/31499386/",
+    "file": "healthcare-cybersecurity-01.jpg"
+  },
+  {
+    "title": "Design for shared workstations",
+    "source": "https://www.pexels.com/photo/14797864/",
+    "file": "healthcare-cybersecurity-02.jpg"
+  },
+  {
+    "title": "Coordinate changes",
+    "source": "https://www.pexels.com/photo/6129681/",
+    "file": "healthcare-cybersecurity-03.jpg"
+  },
+  {
+    "title": "Current Security Rule",
+    "source": "https://www.pexels.com/photo/9574346/",
+    "file": "healthcare-cybersecurity-04.jpg"
+  },
+  {
+    "title": "Proposed update",
+    "source": "https://www.pexels.com/photo/8466229/",
+    "file": "healthcare-cybersecurity-05.jpg"
+  },
+  {
+    "title": "Breach notification",
+    "source": "https://www.pexels.com/photo/6963849/",
+    "file": "healthcare-cybersecurity-06.jpg"
+  },
+  {
+    "title": "Minimum necessary",
+    "source": "https://www.pexels.com/photo/9574532/",
+    "file": "healthcare-cybersecurity-07.jpg"
+  },
+  {
+    "title": "Build one inventory",
+    "source": "https://www.pexels.com/photo/6129679/",
+    "file": "healthcare-cybersecurity-08.jpg"
+  },
+  {
+    "title": "Segment by risk",
+    "source": "https://www.pexels.com/photo/10987574/",
+    "file": "healthcare-cybersecurity-09.jpg"
+  },
+  {
+    "title": "Buy with security in mind",
+    "source": "https://www.pexels.com/photo/8943283/",
+    "file": "healthcare-cybersecurity-10.jpg"
+  },
+  {
+    "title": "Never scan blindly",
+    "source": "https://www.pexels.com/photo/6291261/",
+    "file": "healthcare-cybersecurity-11.jpg"
+  },
+  {
+    "title": "Paper that works",
+    "source": "https://www.pexels.com/photo/6010789/",
+    "file": "healthcare-cybersecurity-12.jpg"
+  },
+  {
+    "title": "Critical results and medications",
+    "source": "https://www.pexels.com/photo/6129585/",
+    "file": "healthcare-cybersecurity-13.jpg"
+  },
+  {
+    "title": "Diversion and transfers",
+    "source": "https://www.pexels.com/photo/28123697/",
+    "file": "healthcare-cybersecurity-14.jpg"
+  },
+  {
+    "title": "Return to normal",
+    "source": "https://www.pexels.com/photo/19471016/",
+    "file": "healthcare-cybersecurity-15.jpg"
+  },
+  {
+    "title": "Rank by impact",
+    "source": "https://www.pexels.com/photo/4487383/",
+    "file": "healthcare-cybersecurity-16.jpg"
+  },
+  {
+    "title": "Business associates",
+    "source": "https://www.pexels.com/photo/7688187/",
+    "file": "healthcare-cybersecurity-17.jpg"
+  },
+  {
+    "title": "Plan the disconnect",
+    "source": "https://www.pexels.com/photo/1597776/",
+    "file": "healthcare-cybersecurity-18.jpg"
+  },
+  {
+    "title": "HHS Cybersecurity Performance Goals",
+    "source": "https://www.pexels.com/photo/8293635/",
+    "file": "healthcare-cybersecurity-19.jpg"
+  },
+  {
+    "title": "HHS 405(d) and HICP",
+    "source": "https://www.pexels.com/photo/6129686/",
+    "file": "healthcare-cybersecurity-20.jpg"
+  },
+  {
+    "title": "HIPAA Security Rule",
+    "source": "https://www.pexels.com/photo/6333730/",
+    "file": "healthcare-cybersecurity-21.jpg"
+  },
+  {
+    "title": "HIPAA breach notification",
+    "source": "https://www.pexels.com/photo/7318931/",
+    "file": "healthcare-cybersecurity-22.jpg"
+  },
+  {
+    "title": "FDA medical device cybersecurity",
+    "source": "https://www.pexels.com/photo/8442446/",
+    "file": "healthcare-cybersecurity-23.jpg"
+  },
+  {
+    "title": "Health-ISAC",
+    "source": "https://www.pexels.com/photo/8851786/",
+    "file": "healthcare-cybersecurity-24.jpg"
+  },
+  {
+    "title": "Health Sector Coordinating Council",
+    "source": "https://www.pexels.com/photo/6129870/",
+    "file": "healthcare-cybersecurity-25.jpg"
+  },
+  {
+    "title": "Ransomware readiness",
+    "source": "https://www.pexels.com/photo/12081338/",
+    "file": "healthcare-cybersecurity-26.jpg"
+  },
+  {
+    "title": "Is it being exploited?",
+    "source": "https://www.pexels.com/photo/2036656/",
+    "file": "vulnerability-management-01.jpg"
+  },
+  {
+    "title": "How likely is it?",
+    "source": "https://www.pexels.com/photo/36269609/",
+    "file": "vulnerability-management-02.jpg"
+  },
+  {
+    "title": "Can attackers reach it?",
+    "source": "https://www.pexels.com/photo/284923/",
+    "file": "vulnerability-management-03.jpg"
+  },
+  {
+    "title": "What would it affect?",
+    "source": "https://www.pexels.com/photo/1181354/",
+    "file": "vulnerability-management-04.jpg"
+  },
+  {
+    "title": "Act",
+    "source": "https://www.pexels.com/photo/32852779/",
+    "file": "vulnerability-management-05.jpg"
+  },
+  {
+    "title": "Attend",
+    "source": "https://www.pexels.com/photo/33893298/",
+    "file": "vulnerability-management-06.jpg"
+  },
+  {
+    "title": "Track*",
+    "source": "https://www.pexels.com/photo/5792970/",
+    "file": "vulnerability-management-07.jpg"
+  },
+  {
+    "title": "Track",
+    "source": "https://www.pexels.com/photo/96612/",
+    "file": "vulnerability-management-08.jpg"
+  },
+  {
+    "title": "Discover",
+    "source": "https://www.pexels.com/photo/6033805/",
+    "file": "vulnerability-management-09.jpg"
+  },
+  {
+    "title": "Assign",
+    "source": "https://www.pexels.com/photo/6949476/",
+    "file": "vulnerability-management-10.jpg"
+  },
+  {
+    "title": "Fix or mitigate",
+    "source": "https://www.pexels.com/photo/9607048/",
+    "file": "vulnerability-management-11.jpg"
+  },
+  {
+    "title": "Verify",
+    "source": "https://www.pexels.com/photo/8850721/",
+    "file": "vulnerability-management-12.jpg"
+  },
+  {
+    "title": "Accept risk openly",
+    "source": "https://www.pexels.com/photo/35029019/",
+    "file": "vulnerability-management-13.jpg"
+  },
+  {
+    "title": "First hour",
+    "source": "https://www.pexels.com/photo/31884411/",
+    "file": "vulnerability-management-14.jpg"
+  },
+  {
+    "title": "First day",
+    "source": "https://www.pexels.com/photo/5475752/",
+    "file": "vulnerability-management-15.jpg"
+  },
+  {
+    "title": "First week",
+    "source": "https://www.pexels.com/photo/11773871/",
+    "file": "vulnerability-management-16.jpg"
+  },
+  {
+    "title": "Time to fix exploited flaws",
+    "source": "https://www.pexels.com/photo/9075945/",
+    "file": "vulnerability-management-17.jpg"
+  },
+  {
+    "title": "Coverage",
+    "source": "https://www.pexels.com/photo/4487364/",
+    "file": "vulnerability-management-18.jpg"
+  },
+  {
+    "title": "Overdue by owner",
+    "source": "https://www.pexels.com/photo/8580716/",
+    "file": "vulnerability-management-19.jpg"
+  },
+  {
+    "title": "Reopened findings",
+    "source": "https://www.pexels.com/photo/8910942/",
+    "file": "vulnerability-management-20.jpg"
+  },
+  {
+    "title": "CISA KEV catalog",
+    "source": "https://www.pexels.com/photo/27152413/",
+    "file": "vulnerability-management-21.jpg"
+  },
+  {
+    "title": "FIRST EPSS",
+    "source": "https://www.pexels.com/photo/14436288/",
+    "file": "vulnerability-management-22.jpg"
+  },
+  {
+    "title": "CISA SSVC",
+    "source": "https://www.pexels.com/photo/40834288/",
+    "file": "vulnerability-management-23.jpg"
+  },
+  {
+    "title": "NIST NVD",
+    "source": "https://www.pexels.com/photo/12485504/",
+    "file": "vulnerability-management-24.jpg"
+  },
+  {
+    "title": "NIST SP 800-40 Rev. 4",
+    "source": "https://www.pexels.com/photo/9754810/",
+    "file": "vulnerability-management-25.jpg"
+  },
+  {
+    "title": "Blue team field guide",
+    "source": "https://www.pexels.com/photo/693751/",
+    "file": "vulnerability-management-26.jpg"
+  },
+  {
+    "title": "SPF",
+    "source": "https://www.pexels.com/photo/190295/",
+    "file": "email-security-01.jpg"
+  },
+  {
+    "title": "DKIM",
+    "source": "https://www.pexels.com/photo/36824939/",
+    "file": "email-security-02.jpg"
+  },
+  {
+    "title": "DMARC",
+    "source": "https://www.pexels.com/photo/5605061/",
+    "file": "email-security-03.jpg"
+  },
+  {
+    "title": "Parked domains",
+    "source": "https://www.pexels.com/photo/12069495/",
+    "file": "email-security-04.jpg"
+  },
+  {
+    "title": "Changed bank details",
+    "source": "https://www.pexels.com/photo/7651555/",
+    "file": "email-security-05.jpg"
+  },
+  {
+    "title": "Executive requests",
+    "source": "https://www.pexels.com/photo/4800923/",
+    "file": "email-security-06.jpg"
+  },
+  {
+    "title": "Payroll diversion",
+    "source": "https://www.pexels.com/photo/5942707/",
+    "file": "email-security-07.jpg"
+  },
+  {
+    "title": "Voice and video fakes",
+    "source": "https://www.pexels.com/photo/13844013/",
+    "file": "email-security-08.jpg"
+  },
+  {
+    "title": "Stronger sign-in",
+    "source": "https://www.pexels.com/photo/17155842/",
+    "file": "email-security-09.jpg"
+  },
+  {
+    "title": "Forwarding and rules",
+    "source": "https://www.pexels.com/photo/6868621/",
+    "file": "email-security-10.jpg"
+  },
+  {
+    "title": "App consent",
+    "source": "https://www.pexels.com/photo/5426403/",
+    "file": "email-security-11.jpg"
+  },
+  {
+    "title": "Easy reporting",
+    "source": "https://www.pexels.com/photo/7821760/",
+    "file": "email-security-12.jpg"
+  },
+  {
+    "title": "1. Money",
+    "source": "https://www.pexels.com/photo/7580845/",
+    "file": "email-security-13.jpg"
+  },
+  {
+    "title": "2. Mailbox",
+    "source": "https://www.pexels.com/photo/27522902/",
+    "file": "email-security-14.jpg"
+  },
+  {
+    "title": "3. Scope",
+    "source": "https://www.pexels.com/photo/5083396/",
+    "file": "email-security-15.jpg"
+  },
+  {
+    "title": "4. Notify",
+    "source": "https://www.pexels.com/photo/4968675/",
+    "file": "email-security-16.jpg"
+  },
+  {
+    "title": "DMARC overview",
+    "source": "https://www.pexels.com/photo/2882555/",
+    "file": "email-security-17.jpg"
+  },
+  {
+    "title": "MXToolbox",
+    "source": "https://www.pexels.com/photo/5658532/",
+    "file": "email-security-18.jpg"
+  },
+  {
+    "title": "CheckTLS",
+    "source": "https://www.pexels.com/photo/13963754/",
+    "file": "email-security-19.jpg"
+  },
+  {
+    "title": "FBI IC3: business email compromise",
+    "source": "https://www.pexels.com/photo/906055/",
+    "file": "email-security-20.jpg"
+  },
+  {
+    "title": "SaaS & identity security",
+    "source": "https://www.pexels.com/photo/3850252/",
+    "file": "email-security-21.jpg"
+  },
+  {
+    "title": "Everyday Tech Safety",
+    "source": "https://www.pexels.com/photo/3202235/",
+    "file": "email-security-22.jpg"
+  }
+]
