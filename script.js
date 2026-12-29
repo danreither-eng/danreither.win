@@ -22,7 +22,9 @@
       ['SaaS & Identity Security', 'saas-identity-security.html']
     ]],
     ['Careers & learning', [
-      ['Career Launchpad', 'career-resources.html'], ['CyberPathways', 'cyberpathways.html'], ['Cyber Events Calendar', 'cyber-events.html'],
+      ['Career Launchpad', 'career-resources.html'], ['CyberPathways', 'cyberpathways.html'],
+      ['GRC Career Path', 'career-grc.html'], ['Identity & Access Career Path', 'career-iam.html'],
+      ['Networking & Network Security Path', 'career-network-security.html'], ['Cyber Events Calendar', 'cyber-events.html'],
       ['Certification Career Pathways', 'certification-pathways.html'], ['Students Start Here', 'students-start-here.html']
     ]],
     ['Home technology', [
@@ -33,6 +35,7 @@
     ['Beyond the screen', [
       ['Beyond the Screen', 'beyond-the-screen.html'], ['My Garden', 'garden.html'],
       ['Emergency Preparedness', 'emergency-preparedness.html'],
+      ['Exercise & Movement', 'exercise.html'], ['Printable Exercise Sheets', 'exercise-sheets.html'],
       ['Home Canning', 'garden-canning.html'], ['Hot Peppers', 'garden-hot-peppers.html'],
       ['Garden-to-Table Recipes', 'garden-to-table.html'], ['BBQ & Outdoor Cooking', 'bbq.html'],
       ['Coffee', 'coffee.html'], ['Everyday Carry', 'edc.html'],

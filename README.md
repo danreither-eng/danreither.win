@@ -38,6 +38,8 @@ The root `favicon.ico` supplies the shield for pages without an explicit icon. I
 - Explore `ai-resources.html`, `security-essentials.html`, and `homelab.html` from the homepage's More field guides section. `beyond-the-screen.html` brings together the garden, Reserve Shelf, motorcycles, coffee, everyday carry, BBQ, and heritage goods guides.
 - The garden's planting timeline is generated from the same month arrays as the crop cards in `garden.js`. Custom crops have text notes but no month arrays, so their timeline shows no recorded windows.
 - `garden-canning.html` links to tested preservation guidance; `garden-hot-peppers.html` includes the color-printable Scoville chart. Keep food-safety and heat references current.
+- `exercise.html` covers 13 kinds of exercise. Its animated figures come from keyframed poses in `exercise-moves.js`; the starting pose is also stored in the page so it shows without JavaScript. `exercise-sheets.html` holds the printable sheets, and `exercise-sheets.pdf` is that page printed to PDF, so regenerate the PDF after changing a sheet. Photo sources are in `img-exercise/sources.json`.
+- `career-grc.html`, `career-iam.html` and `career-network-security.html` are career path guides. Every card has its own photo, recorded in `img-career-paths/sources.json`. Review the BLS pay and outlook figures each year.
 - Motorcycle card photo attributions are listed in the expandable photo credits on `motorcycles.html`; update the credits when replacing an image.
 - Edit `index.html` to add/remove links or change copy.
 - Update the homepage footer's revision date in `index.html` when publishing a new revision. This static site has no build-time version stamping.
