@@ -1,6 +1,69 @@
 {
-  "generatedAt": "2026-12-29T00:43:29.362Z",
+  "generatedAt": "2026-12-29T01:14:26.710Z",
   "updates": [
+    {
+      "title": "Beyond the Screen",
+      "url": "beyond-the-screen.html",
+      "date": "2026-12-28T20:11:38-05:00",
+      "description": "Add exercise guide, printable sheets, and GRC, IAM and networking career paths",
+      "image": "img-beyond/garden.jpg"
+    },
+    {
+      "title": "Career Launchpad",
+      "url": "career-resources.html",
+      "date": "2026-12-28T20:11:38-05:00",
+      "description": "Add exercise guide, printable sheets, and GRC, IAM and networking career paths",
+      "image": "img-career-paths/grc-17.jpg"
+    },
+    {
+      "title": "Certification Career Pathways",
+      "url": "certification-pathways.html",
+      "date": "2026-12-28T20:11:38-05:00",
+      "description": "Add exercise guide, printable sheets, and GRC, IAM and networking career paths",
+      "image": "img-cyberpathways-careers/033.jpg"
+    },
+    {
+      "title": "Exercise & Movement | Beyond the Screen",
+      "url": "exercise.html",
+      "date": "2026-12-28T20:11:38-05:00",
+      "description": "Add exercise guide, printable sheets, and GRC, IAM and networking career paths",
+      "image": "img-exercise/stretching.jpg"
+    },
+    {
+      "title": "GRC Career Path",
+      "url": "career-grc.html",
+      "date": "2026-12-28T20:11:38-05:00",
+      "description": "Add exercise guide, printable sheets, and GRC, IAM and networking career paths",
+      "image": "img-career-paths/grc-01.jpg"
+    },
+    {
+      "title": "Identity & Access Management Career Path",
+      "url": "career-iam.html",
+      "date": "2026-12-28T20:11:38-05:00",
+      "description": "Add exercise guide, printable sheets, and GRC, IAM and networking career paths",
+      "image": "img-career-paths/iam-01.jpg"
+    },
+    {
+      "title": "Networking & Network Security Career Path",
+      "url": "career-network-security.html",
+      "date": "2026-12-28T20:11:38-05:00",
+      "description": "Add exercise guide, printable sheets, and GRC, IAM and networking career paths",
+      "image": "img-career-paths/net-01.jpg"
+    },
+    {
+      "title": "Printable Exercise Sheets | Beyond the Screen",
+      "url": "exercise-sheets.html",
+      "date": "2026-12-28T20:11:38-05:00",
+      "description": "Add exercise guide, printable sheets, and GRC, IAM and networking career paths",
+      "image": "img-cyberpathways-careers/022.jpg"
+    },
+    {
+      "title": "Site navigation and search",
+      "url": "index.html#update-radar",
+      "date": "2026-12-28T20:11:38-05:00",
+      "description": "Add exercise guide, printable sheets, and GRC, IAM and networking career paths",
+      "image": "img-cyberpathways-expansion/011.jpg"
+    },
     {
       "title": "Blue Team Field Guide",
       "url": "blue-team-field-guide.html",
@@ -44,13 +107,6 @@
       "image": "img-cyber-defense/vulnerability-management-01.jpg"
     },
     {
-      "title": "Career Launchpad",
-      "url": "career-resources.html",
-      "date": "2026-12-28T18:55:43-05:00",
-      "description": "Merge pull request #4 from danreither-eng/defense-guides",
-      "image": "img-career-resources/001.jpg"
-    },
-    {
       "title": "CyberPro Hub | Seasoned Practitioner Resources",
       "url": "index.html",
       "date": "2026-12-28T18:55:43-05:00",
@@ -65,18 +121,11 @@
       "image": "img-career-pathways/red-purpose.jpg"
     },
     {
-      "title": "Site navigation and search",
-      "url": "index.html#update-radar",
-      "date": "2026-12-28T18:55:43-05:00",
-      "description": "Merge pull request #4 from danreither-eng/defense-guides",
-      "image": "img-cyberpathways-expansion/011.jpg"
-    },
-    {
       "title": "Dan Reither: Leadership & Writing",
       "url": "about-dan.html",
       "date": "2026-12-28T18:42:53-05:00",
       "description": "Remove location from About page",
-      "image": "img-cyberpathways-careers/022.jpg"
+      "image": "img-cyberpathways-careers/038.jpg"
     },
     {
       "title": "AI Resources",
@@ -97,14 +146,14 @@
       "url": "quantum-computing.html",
       "date": "2026-12-28T18:39:30-05:00",
       "description": "Site refresh: fix outdated listings, add guides and metadata (#3)",
-      "image": "img-cyberpathways-careers/038.jpg"
+      "image": "img-cyberpathways-expansion/040.jpg"
     },
     {
       "title": "SaaS & Identity Security",
       "url": "saas-identity-security.html",
       "date": "2026-12-28T18:39:30-05:00",
       "description": "Site refresh: fix outdated listings, add guides and metadata (#3)",
-      "image": "img-cyberpathways-expansion/040.jpg"
+      "image": "img-cyberpathways-expansion/119.jpg"
     },
     {
       "title": "Students Start Here",
@@ -118,7 +167,7 @@
       "url": "threat-actors.html",
       "date": "2026-12-28T18:39:30-05:00",
       "description": "Site refresh: fix outdated listings, add guides and metadata (#3)",
-      "image": "img-cyberpathways-expansion/119.jpg"
+      "image": "img-cyberpathways-expansion/188.jpg"
     }
   ]
 }
