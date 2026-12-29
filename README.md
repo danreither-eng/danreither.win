@@ -48,6 +48,7 @@ The root `favicon.ico` supplies the shield for pages without an explicit icon. I
 - Edit `threat-actors.html` to update threat-group profiles and defensive notes.
 - After adding, removing, or renaming a page, run `node build-sitemap.js` and `node build-search-index.js`.
 - Give each new page a canonical link and link-preview (`og:`) tags in its `<head>`; copy the pattern from an existing guide.
+- `security-deadlines-2027.html` lists dated rules and end-of-support milestones. Recheck the "Not final yet" section monthly, and replace the page at year end.
 - Change a page's "Last reviewed" date only after checking its content and links.
 - Adjust colors and spacing in `styles.css` (CSS variables at the top).
 - Theme toggle (dark/light) is built-in and remembers preference.

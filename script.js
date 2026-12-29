@@ -19,7 +19,8 @@
       ['Healthcare Cybersecurity', 'healthcare-cybersecurity.html'],
       ['Vulnerability Management', 'vulnerability-management.html'],
       ['Email Security & Payment Fraud', 'email-security.html'],
-      ['SaaS & Identity Security', 'saas-identity-security.html']
+      ['SaaS & Identity Security', 'saas-identity-security.html'],
+      ['2027 Security Deadlines', 'security-deadlines-2027.html']
     ]],
     ['Careers & learning', [
       ['Career Launchpad', 'career-resources.html'], ['CyberPathways', 'cyberpathways.html'],
@@ -283,7 +284,7 @@
 
   if (stored === 'light') {
     root.setAttribute('data-theme', 'light');
-    if (toggle) toggle.textContent = 'Ã¢Ëœâ‚¬Ã¯Â¸Â';
+    if (toggle) toggle.textContent = '☀️';
   }
 
   if (toggle) {
@@ -292,11 +293,11 @@
       if (isLight) {
         root.removeAttribute('data-theme');
         localStorage.setItem('cyberpro-theme', 'dark');
-        toggle.textContent = 'Ã°Å¸Å’â„¢';
+        toggle.textContent = '🌙';
       } else {
         root.setAttribute('data-theme', 'light');
         localStorage.setItem('cyberpro-theme', 'light');
-        toggle.textContent = 'Ã¢Ëœâ‚¬Ã¯Â¸Â';
+        toggle.textContent = '☀️';
       }
     });
   }
@@ -402,7 +403,7 @@
       title: 'SANS Internet StormCast',
       image: 'podcast-isc-icon.png',
       description: 'Short daily audio on significant vulnerabilities, malware, exploitation, and security developments.',
-      format: 'Daily podcast Ã‚Â· Technical Ã‚Â· Free',
+      format: 'Daily podcast · Technical · Free',
       links: [
         ['Listen to StormCast', 'https://isc.sans.edu/podcast.html'],
         ["Today's briefing", 'https://isc.sans.edu/today.html']
@@ -412,7 +413,7 @@
       title: 'SANS NewsBites',
       image: 'reference-sans.png',
       description: 'Expert-annotated security news for a broad view beyond technical indicators. SANS also publishes the weekly @RISK vulnerability brief.',
-      format: 'Twice weekly Ã‚Â· Executive-friendly Ã‚Â· Free',
+      format: 'Twice weekly · Executive-friendly · Free',
       links: [['Subscribe to SANS newsletters', 'https://www.sans.org/newsletters/']]
     },
     {
@@ -429,28 +430,28 @@
       title: 'CISA Cybersecurity Advisories',
       image: 'reference-cisa.png',
       description: 'Authoritative alerts on significant threats, exploited vulnerabilities, and recommended defensive actions.',
-      format: 'Advisories and alerts Ã‚Â· Official U.S. source',
+      format: 'Advisories and alerts · Official U.S. source',
       links: [['Browse CISA advisories', 'https://www.cisa.gov/news-events/cybersecurity-advisories']]
     },
     {
       title: 'BleepingComputer',
       image: 'news-bleepingcomputer.png',
       description: 'Fast-moving coverage of ransomware, breaches, exploited vulnerabilities, and security-product issues.',
-      format: 'Frequently updated Ã‚Â· Practitioner-friendly',
+      format: 'Frequently updated · Practitioner-friendly',
       links: [['Read BleepingComputer', 'https://www.bleepingcomputer.com/']]
     },
     {
       title: 'tl;dr sec',
       image: 'feed-tldrsec.png',
       description: 'High-signal security research, tools, talks, and technical write-ups across AppSec, cloud, detection, and AI security.',
-      format: 'Weekly email Ã‚Â· Free',
+      format: 'Weekly email · Free',
       links: [['Subscribe to tl;dr sec', 'https://tldrsec.com/subscribe']]
     },
     {
       title: 'Krebs on Security',
       image: 'news-krebs-security.png',
       description: 'Investigative reporting on cybercrime, fraud, criminal infrastructure, and data breaches.',
-      format: 'Investigative articles Ã‚Â· Free',
+      format: 'Investigative articles · Free',
       links: [['Read Krebs on Security', 'https://krebsonsecurity.com/']]
     }
   ];
