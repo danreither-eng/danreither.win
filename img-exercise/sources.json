@@ -42,12 +42,6 @@
     "file": "hiit.jpg"
   },
   {
-    "title": "yoga",
-    "source": "https://www.pexels.com/photo/8173517/",
-    "photographer": "RDNE Stock project",
-    "file": "yoga.jpg"
-  },
-  {
     "title": "pilates",
     "source": "https://www.pexels.com/photo/25596886/",
     "photographer": "Ahmet Kurt",
@@ -105,11 +99,6 @@
     "title": "creator-bobbrad",
     "source": "https://www.pexels.com/photo/16513603/",
     "file": "creator-bobbrad.jpg"
-  },
-  {
-    "title": "creator-adriene",
-    "source": "https://www.pexels.com/photo/6739055/",
-    "file": "creator-adriene.jpg"
   },
   {
     "title": "creator-nippard",

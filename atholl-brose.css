@@ -1,0 +1,20 @@
+.brose-photo { display: block; width: 100%; height: auto; aspect-ratio: 8 / 3; object-fit: cover; margin-bottom: 1.25rem; border-radius: var(--radius); }
+.brose-heading { margin: 2.75rem 0 1rem; font-size: 1.35rem; scroll-margin-top: 110px; }
+.brose-lead { max-width: 780px; margin-bottom: 1.25rem; color: var(--text-muted); }
+.brose-columns { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 1.25rem; }
+.brose-columns ul, .brose-columns ol { margin: 0 0 1rem; padding-left: 1.25rem; color: var(--text-muted); font-size: .9rem; }
+.brose-columns li { margin: .4rem 0; }
+.brose-columns strong { color: var(--text); }
+#atholl-brose .brose-columns .card > p { flex-grow: 0; }
+.brose-safety { padding: .85rem 1rem; border-left: 3px solid var(--amber); background: var(--bg-alt); }
+#atholl-brose .bottle-fig img { width: 100%; height: auto; max-height: none; aspect-ratio: 4 / 3; object-fit: cover; }
+#atholl-brose .brose-buying { margin-top: 1.25rem; }
+#atholl-brose .brose-buying a { color: var(--accent-bright); }
+.brose-table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: var(--radius-sm); }
+.brose-table-wrap:focus-visible { outline: 3px solid var(--accent-bright); outline-offset: 2px; }
+.brose-table { width: 100%; min-width: 560px; border-collapse: collapse; background: var(--surface); font-size: .9rem; }
+.brose-table th, .brose-table td { padding: .65rem .9rem; border-bottom: 1px solid var(--border); text-align: left; }
+.brose-table td { color: var(--text-muted); }
+.brose-table thead th { background: var(--bg-alt); }
+.brose-table tbody tr:last-child > * { border-bottom: 0; }
+[data-theme="light"] #atholl-brose .brose-buying a { color: #1d4ed8; }
