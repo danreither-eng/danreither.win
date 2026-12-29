@@ -61,3 +61,9 @@ test('every exercise explains its benefit and every section has thirteen moves',
     assert.equal((section.match(/class="move-benefit"/g) || []).length, 13);
   }
 });
+
+test('printable sheets show all thirteen moves for every section', () => {
+  const sheets = read('exercise-sheets.html').split('<div class="sheet-wrap"').filter(part => part.includes('sheet-more'));
+  assert.equal(sheets.length, 13);
+  for (const sheet of sheets) assert.equal((sheet.match(/<svg /g) || []).length, 26);
+});

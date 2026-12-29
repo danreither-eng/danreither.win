@@ -75,3 +75,4 @@
 .more-moves>summary:focus-visible{outline:3px solid var(--accent-bright);outline-offset:2px}
 .more-moves>summary span{display:block;margin-top:.15rem;color:var(--text-muted);font-size:.85rem;font-weight:400}
 .more-moves>.pathway-grid{margin-top:1rem}
+.creator-card .personal-card-photo{height:auto;aspect-ratio:16/10}
