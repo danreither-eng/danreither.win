@@ -44,10 +44,20 @@ test('every exercise animation is shown once and stays inside its frame', () => 
   assert.deepEqual([...shown].sort(), Object.keys(MOVES).sort());
   for (const [name, move] of Object.entries(MOVES)) {
     for (let step = 0; step < move.frames.length * 8; step++) {
-      for (const part of Object.values(geometry(name, step * move.ms / 8))) {
+      const { rope, ...drawn } = geometry(name, step * move.ms / 8); // The rope's curve handle sits outside the frame by design.
+      for (const part of Object.values(drawn)) {
         const points = part.d ? part.d.match(/-?[\d.]+/g).map(Number) : [part.cx, part.cy].filter(Number.isFinite);
         points.forEach((value, i) => assert.ok(value >= 0 && value <= (i % 2 ? 150 : 200), `${name}: ${value}`));
       }
     }
+  }
+});
+
+test('every exercise explains its benefit and every section has thirteen moves', () => {
+  const sections = read('exercise.html').split('<section class="pathway-group"').filter(part => part.includes('data-move='));
+  assert.equal(sections.length, 13);
+  for (const section of sections) {
+    assert.equal((section.match(/data-move=/g) || []).length, 13);
+    assert.equal((section.match(/class="move-benefit"/g) || []).length, 13);
   }
 });

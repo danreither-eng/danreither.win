@@ -11,5 +11,17 @@
 .path-steps li { margin: .7rem 0; line-height: 1.65; }
 [data-theme="light"] :is(.path-intro a, .path-certs a) { color: #1d4ed8; }
 @media (min-width: 1000px) {
-  #roles .pathway-grid, #skills .pathway-grid, #projects .pathway-grid, #resources .pathway-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  #roles .pathway-grid, #skills .pathway-grid, #passkeys .pathway-grid, #projects .pathway-grid, #resources .pathway-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 }
+#passkeys { min-width: 0; }
+.passkey-heading { margin: 2.25rem 0 1rem; font-size: 1.2rem; scroll-margin-top: 110px; }
+.passkey-table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: var(--radius-sm); }
+.passkey-table-wrap:focus-visible { outline: 3px solid var(--accent-bright); outline-offset: 2px; }
+.passkey-table { width: 100%; min-width: 620px; border-collapse: collapse; background: var(--surface); font-size: .9rem; }
+.passkey-table th, .passkey-table td { padding: .7rem .9rem; border-bottom: 1px solid var(--border); text-align: left; vertical-align: top; }
+.passkey-table td { color: var(--text-muted); }
+.passkey-table thead th { background: var(--bg-alt); }
+.passkey-table tbody tr:last-child > * { border-bottom: 0; }
+.passkey-standards { margin-top: 1rem; }
+.passkey-practice { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 1rem; }
+.cyber-guide-card details a { color: var(--accent-bright); }

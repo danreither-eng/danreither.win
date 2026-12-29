@@ -10,7 +10,7 @@
 .sheet dl{display:grid;grid-template-columns:repeat(3,1fr);gap:.2in;margin:.12in 0}
 .sheet dt{font-weight:700}
 .sheet-line{height:.3in;border-bottom:1px solid #64748b}
-.sheet-move{display:grid;grid-template-columns:3in 1fr;gap:.06in .2in;padding:.1in 0;border-top:1px solid #cbd5e1;break-inside:avoid}
+.sheet-move{display:grid;grid-template-columns:2.55in 1fr;gap:.06in .2in;padding:.1in 0;border-top:1px solid #cbd5e1;break-inside:avoid}
 .sheet-move h3{grid-column:1/-1;font-size:13pt}
 .sheet-poses{display:grid;grid-template-columns:1fr 1fr;gap:.1in;align-self:start}
 .sheet-poses svg{display:block;width:100%;height:auto}
@@ -29,7 +29,7 @@
 .sheet-plan i,.sheet-days i{display:block;width:.24in;height:.24in;border:1.5px solid #1d4ed8;border-radius:50%}
 .sheet-plan i{margin:auto}
 .sheet-notes{padding-top:.08in}
-.sheet-notes span{display:block;height:.27in;border-bottom:1px solid #94a3b8}
+.sheet-notes span{display:block;height:.24in;border-bottom:1px solid #94a3b8}
 .sheet-learn{margin-top:.1in}
 .sheet-foot{display:flex;justify-content:space-between;gap:.3in;margin-top:.1in;padding-top:.06in;border-top:1px solid #cbd5e1;color:#475569;font-size:10pt}
 .sheet-days{display:grid;grid-template-columns:repeat(5,1fr);gap:.08in;margin:.15in 0;padding:0;list-style:none}
@@ -43,7 +43,7 @@
   .sheet-foot{flex-direction:column;gap:.2rem}
   .sheet-plan th:nth-child(3),.sheet-plan td:nth-child(4){font-size:.8rem}
 }
-@page{size:letter;margin:.45in}
+@page{size:letter;margin:.4in}
 @media print{
   html,body{background:#fff!important}
   .grid-bg,.site-header,.site-footer,.sheet-screen,.site-quick-links{display:none!important}

@@ -23,7 +23,7 @@
 .move-card summary{color:var(--text);font-weight:600;cursor:pointer}
 .move-card details p{margin:.5rem 0 0}
 .move-card strong,.week-card strong,.exercise-habits strong{color:var(--text)}
-.fig-near,.fig-far,.fig-prop,.fig-ground,.fig-band,.fig-tape{fill:none;stroke-linecap:round;stroke-linejoin:round}
+.fig-near,.fig-far,.fig-prop,.fig-ground,.fig-band,.fig-tape,.fig-water{fill:none;stroke-linecap:round;stroke-linejoin:round}
 .fig-near{stroke:var(--accent-bright);stroke-width:7}
 .fig-far{stroke:color-mix(in srgb,var(--accent-bright) 48%,var(--bg-alt));stroke-width:6}
 .fig-head{fill:var(--accent-bright)}
@@ -66,3 +66,12 @@
 .pathway-actions{display:flex;flex-wrap:wrap;gap:.75rem}
 .hero .pathway-actions{justify-content:center;margin-top:1.5rem}
 [data-theme="light"] .exercise-spark a{color:#1d4ed8}
+.fig-water{stroke:var(--accent);stroke-width:2;fill:var(--accent-glow)}
+.move-card .move-benefit{margin-top:.65rem;margin-bottom:.4rem;padding-left:.75rem;border-left:3px solid var(--green)}
+.move-card .move-easier{margin-bottom:0}
+.more-moves{margin-top:1rem}
+.more-moves>summary{padding:1rem 1.1rem;border:1px solid var(--border-light);border-radius:var(--radius-sm);background:var(--surface);color:var(--text);font-weight:700;cursor:pointer}
+.more-moves>summary:hover{border-color:var(--accent-bright)}
+.more-moves>summary:focus-visible{outline:3px solid var(--accent-bright);outline-offset:2px}
+.more-moves>summary span{display:block;margin-top:.15rem;color:var(--text-muted);font-size:.85rem;font-weight:400}
+.more-moves>.pathway-grid{margin-top:1rem}
