@@ -27,3 +27,5 @@
 
 .credential-row a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
 #philly-events .section-header .btn { margin-top: 1rem; }
+
+#fresh-resources .section-header a { color: var(--accent-bright); text-decoration: underline; text-underline-offset: 3px; }
