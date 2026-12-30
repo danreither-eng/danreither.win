@@ -1,6 +1,13 @@
 {
-  "generatedAt": "2026-12-30T12:12:11.112Z",
+  "generatedAt": "2026-12-30T13:08:13.534Z",
   "updates": [
+    {
+      "title": "Best Lehigh Valley Restaurants | Beyond the Screen",
+      "url": "lehigh-valley-restaurants.html",
+      "date": "2026-12-30T08:07:53-05:00",
+      "description": "Add Breakfast & brunch section with 16 spots to Lehigh Valley restaurants",
+      "image": "img-restaurants-lehigh-valley/bolete.jpg"
+    },
     {
       "title": "Out-of-the-Area Restaurants | Beyond the Screen",
       "url": "out-of-area-restaurants.html",
@@ -13,14 +20,7 @@
       "url": "anniversary-restaurants.html",
       "date": "2026-12-30T07:11:52-05:00",
       "description": "Add The Highlawn (West Orange, NJ) to out-of-area and special event lists",
-      "image": "img-restaurants-lehigh-valley/bolete.jpg"
-    },
-    {
-      "title": "Best Lehigh Valley Restaurants | Beyond the Screen",
-      "url": "lehigh-valley-restaurants.html",
-      "date": "2026-12-30T06:59:05-05:00",
-      "description": "Remove \"On Dan's list\" labels and notes from restaurant pages",
-      "image": "img-restaurants-lehigh-valley/1741-on-the-terrace-the-tap-room.jpg"
+      "image": "img-restaurants-philadelphia/vetri-cucina.jpg"
     },
     {
       "title": "Best Philadelphia Restaurants | Beyond the Screen",
