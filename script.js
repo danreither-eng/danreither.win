@@ -4,52 +4,89 @@
   if (!header) return;
 
   const groups = [
-    ['Cybersecurity & technology', [
-      ['Main Hub', 'index.html'], ['Threat Actor Guide', 'threat-actors.html'],
-      ['Security Essentials', 'security-essentials.html'], ['Red Team & Penetration Testing', 'red-team-field-guide.html'],
-      ['Cybersecurity Leadership & Mentoring', 'cyber-leadership.html'], ['CISO Mind Map', 'ciso-mind-map.html'],
-      ['Cybersecurity Tabletop Exercises', 'cyber-tabletop.html'], ['AI Resources', 'ai-resources.html'],
-      ['Quantum Computing & Cybersecurity', 'quantum-computing.html'], ['Signal Boost', 'signal-boost.html'],
-      ['About Dan: Leadership & Writing', 'about-dan.html']
+    ['Start here', [
+      ['Main Hub', 'index.html'],
+      ['About Dan: Leadership & Writing', 'about-dan.html'],
+      ['Signal Boost', 'signal-boost.html'],
+      ['Beyond the Screen', 'beyond-the-screen.html']
+    ]],
+    ['Security topics & leadership', [
+      ['Security Essentials', 'security-essentials.html'],
+      ['Threat Actor Guide', 'threat-actors.html'],
+      ['AI Resources', 'ai-resources.html'],
+      ['Quantum Computing & Cybersecurity', 'quantum-computing.html'],
+      ['Cybersecurity Leadership & Mentoring', 'cyber-leadership.html'],
+      ['CISO Mind Map', 'ciso-mind-map.html']
     ]],
     ['Cyber defense', [
-      ['Digital Forensics & Response', 'digital-forensics.html'],
       ['Blue Team Field Guide', 'blue-team-field-guide.html'],
-      ['Ransomware Readiness & Recovery', 'ransomware-readiness.html'],
-      ['Healthcare Cybersecurity', 'healthcare-cybersecurity.html'],
+      ['Red Team & Penetration Testing', 'red-team-field-guide.html'],
       ['Vulnerability Management', 'vulnerability-management.html'],
-      ['Email Security & Payment Fraud', 'email-security.html'],
       ['SaaS & Identity Security', 'saas-identity-security.html'],
+      ['Email Security & Payment Fraud', 'email-security.html'],
+      ['Ransomware Readiness & Recovery', 'ransomware-readiness.html'],
+      ['Digital Forensics & Response', 'digital-forensics.html'],
+      ['Cybersecurity Tabletop Exercises', 'cyber-tabletop.html'],
+      ['Healthcare Cybersecurity', 'healthcare-cybersecurity.html'],
       ['2027 Security Deadlines', 'security-deadlines-2027.html']
     ]],
     ['Careers & learning', [
-      ['Career Launchpad', 'career-resources.html'], ['CyberPathways', 'cyberpathways.html'],
-      ['GRC Career Path', 'career-grc.html'], ['Identity & Access Career Path', 'career-iam.html'],
-      ['Networking & Network Security Path', 'career-network-security.html'], ['Cyber Events Calendar', 'cyber-events.html'],
-      ['Certification Career Pathways', 'certification-pathways.html'], ['Students Start Here', 'students-start-here.html']
+      ['Students Start Here', 'students-start-here.html'],
+      ['Career Launchpad', 'career-resources.html'],
+      ['CyberPathways', 'cyberpathways.html'],
+      ['Certification Career Pathways', 'certification-pathways.html'],
+      ['GRC Career Path', 'career-grc.html'],
+      ['Identity & Access Career Path', 'career-iam.html'],
+      ['Networking & Network Security Path', 'career-network-security.html'],
+      ['Cyber Events Calendar', 'cyber-events.html']
     ]],
     ['Home technology', [
-      ['Everyday Tech Safety', 'home-cyber-command.html'], ['Computer & Internet Flashback', 'home-cyber-command.html#flashback'],
-      ['Family Tech Safety Guide', 'household-cyber-handbook.html'], ['Digital Privacy', 'digital-privacy.html'],
-      ['Homelab', 'homelab.html'], ['Resilient Homelab & Backups', 'homelab-resilience.html']
+      ['Everyday Tech Safety', 'home-cyber-command.html'],
+      ['Family Tech Safety Guide', 'household-cyber-handbook.html'],
+      ['Digital Privacy', 'digital-privacy.html'],
+      ['Homelab', 'homelab.html'],
+      ['Resilient Homelab & Backups', 'homelab-resilience.html'],
+      ['Computer & Internet Flashback', 'home-cyber-command.html#flashback']
     ]],
-    ['Beyond the screen', [
-      ['Beyond the Screen', 'beyond-the-screen.html'], ['My Garden', 'garden.html'],
-      ['Emergency Preparedness', 'emergency-preparedness.html'],
-      ['Exercise & Movement', 'exercise.html'], ['Printable Exercise Sheets', 'exercise-sheets.html'],
+    ['Restaurants, coffee & BBQ', [
+      ['Lehigh Valley Restaurants', 'lehigh-valley-restaurants.html'],
+      ['Lehigh Valley Breakfast & Brunch', 'lehigh-valley-restaurants.html#breakfast'],
+      ['Philadelphia Restaurants', 'philadelphia-restaurants.html'],
+      ['Out-of-the-Area Restaurants', 'out-of-area-restaurants.html'],
+      ['Special Event Restaurants', 'anniversary-restaurants.html'],
+      ['Coffee', 'coffee.html'],
+      ['BBQ & Outdoor Cooking', 'bbq.html']
+    ]],
+    ['The Reserve Shelf', [
+      ['The Reserve Shelf', 'reserve-shelf.html'],
+      ['Single Malt Scotch', 'single-malt-scotch.html'],
+      ['Best Bourbons', 'best-bourbons.html'],
+      ['Best Wines', 'best-wines.html'],
+      ['Wineries', 'wineries.html'],
+      ['Best Beers', 'best-beers.html'],
+      ['Reserve Shelf Image Credits', 'reserve-shelf-image-credits.html']
+    ]],
+    ['Garden & kitchen', [
+      ['My Garden', 'garden.html'],
       ['Growing Large Garlic', 'garden-garlic.html'],
-      ['Home Canning', 'garden-canning.html'], ['Hot Peppers', 'garden-hot-peppers.html'],
-      ['Garden-to-Table Recipes', 'garden-to-table.html'], ['BBQ & Outdoor Cooking', 'bbq.html'],
-      ['Philadelphia Restaurants', 'philadelphia-restaurants.html'], ['Lehigh Valley Restaurants', 'lehigh-valley-restaurants.html'],
-      ['Special Event Restaurants', 'anniversary-restaurants.html'], ['Out-of-the-Area Restaurants', 'out-of-area-restaurants.html'],
-      ['Coffee', 'coffee.html'], ['Everyday Carry', 'edc.html'],
-      ['Heritage Goods', 'heritage.html'], ['Heritage Goods Care & Repair', 'heritage-care.html'],
-      ['Lehigh Valley & Nearby Hiking', 'local-hiking.html'], ['Hiking Out West', 'hiking-out-west.html'],
-      ['Pennsylvania Weekend Itineraries', 'pa-weekend-trips.html'], ['Bed & Breakfast Getaways', 'bed-and-breakfasts.html'],
-      ['Motorcycles', 'motorcycles.html'], ['The Reserve Shelf', 'reserve-shelf.html'],
-      ['Single Malt Scotch', 'single-malt-scotch.html'], ['Best Bourbons', 'best-bourbons.html'],
-      ['Best Wines', 'best-wines.html'], ['Best Beers', 'best-beers.html'],
-      ['Wineries', 'wineries.html'], ['Reserve Shelf Image Credits', 'reserve-shelf-image-credits.html']
+      ['Hot Peppers', 'garden-hot-peppers.html'],
+      ['Garden-to-Table Recipes', 'garden-to-table.html'],
+      ['Home Canning', 'garden-canning.html']
+    ]],
+    ['Outdoors & travel', [
+      ['Lehigh Valley & Nearby Hiking', 'local-hiking.html'],
+      ['Hiking Out West', 'hiking-out-west.html'],
+      ['Pennsylvania Weekend Itineraries', 'pa-weekend-trips.html'],
+      ['Bed & Breakfast Getaways', 'bed-and-breakfasts.html'],
+      ['Motorcycles', 'motorcycles.html']
+    ]],
+    ['Fitness, gear & preparedness', [
+      ['Exercise & Movement', 'exercise.html'],
+      ['Printable Exercise Sheets', 'exercise-sheets.html'],
+      ['Emergency Preparedness', 'emergency-preparedness.html'],
+      ['Everyday Carry', 'edc.html'],
+      ['Heritage Goods', 'heritage.html'],
+      ['Heritage Goods Care & Repair', 'heritage-care.html']
     ]]
   ];
 
