@@ -1,6 +1,48 @@
 {
-  "generatedAt": "2026-12-29T21:15:42.234Z",
+  "generatedAt": "2026-12-30T03:22:39.329Z",
   "updates": [
+    {
+      "title": "Garden-to-Table Recipes",
+      "url": "garden-to-table.html",
+      "date": "2026-12-29T22:22:19-05:00",
+      "description": "Add zone 6 guide to growing large garlic",
+      "image": "img-cyberpathways-careers/022.jpg"
+    },
+    {
+      "title": "Growing Large Garlic in Zone 6 | My Garden",
+      "url": "garden-garlic.html",
+      "date": "2026-12-29T22:22:19-05:00",
+      "description": "Add zone 6 guide to growing large garlic",
+      "image": "img-cyberpathways-careers/038.jpg"
+    },
+    {
+      "title": "Home Canning | My Garden",
+      "url": "garden-canning.html",
+      "date": "2026-12-29T22:22:19-05:00",
+      "description": "Add zone 6 guide to growing large garlic",
+      "image": "img-garden/canning/canning-safety-jars.png"
+    },
+    {
+      "title": "Hot Peppers | My Garden",
+      "url": "garden-hot-peppers.html",
+      "date": "2026-12-29T22:22:19-05:00",
+      "description": "Add zone 6 guide to growing large garlic",
+      "image": "img-peppers/guide-heat-scale.jpg"
+    },
+    {
+      "title": "My Garden | Personal Growing Guide",
+      "url": "garden.html",
+      "date": "2026-12-29T22:22:19-05:00",
+      "description": "Add zone 6 guide to growing large garlic",
+      "image": "img-cyberpathways-expansion/040.jpg"
+    },
+    {
+      "title": "Site navigation and search",
+      "url": "index.html#update-radar",
+      "date": "2026-12-29T22:22:19-05:00",
+      "description": "Add zone 6 guide to growing large garlic",
+      "image": "img-cyberpathways-expansion/011.jpg"
+    },
     {
       "title": "Beyond the Screen",
       "url": "beyond-the-screen.html",
@@ -13,7 +55,7 @@
       "url": "security-deadlines-2027.html",
       "date": "2026-12-29T14:20:43-05:00",
       "description": "Add 2027 security deadlines guide, fix garbled icons, refresh CISA and HIPAA content (#6)",
-      "image": "img-cyberpathways-careers/022.jpg"
+      "image": "img-cyberpathways-expansion/119.jpg"
     },
     {
       "title": "CISO Mind Map 2025 & 2026",
@@ -51,13 +93,6 @@
       "image": "img-cyber-defense/healthcare-cybersecurity-01.jpg"
     },
     {
-      "title": "Site navigation and search",
-      "url": "index.html#update-radar",
-      "date": "2026-12-29T14:20:43-05:00",
-      "description": "Add 2027 security deadlines guide, fix garbled icons, refresh CISA and HIPAA content (#6)",
-      "image": "img-cyberpathways-expansion/011.jpg"
-    },
-    {
       "title": "Vulnerability Management",
       "url": "vulnerability-management.html",
       "date": "2026-12-29T14:20:43-05:00",
@@ -76,7 +111,7 @@
       "url": "exercise-sheets.html",
       "date": "2026-12-28T20:46:51-05:00",
       "description": "Add Atholl Brose guide and remove yoga content",
-      "image": "img-cyberpathways-careers/038.jpg"
+      "image": "img-cyberpathways-expansion/188.jpg"
     },
     {
       "title": "Identity & Access Management Career Path",
@@ -152,8 +187,7 @@
       "title": "Dan Reither: Leadership & Writing",
       "url": "about-dan.html",
       "date": "2026-12-28T18:42:53-05:00",
-      "description": "Remove location from About page",
-      "image": "img-cyberpathways-expansion/040.jpg"
+      "description": "Remove location from About page"
     },
     {
       "title": "AI Resources",
@@ -173,15 +207,13 @@
       "title": "Quantum Computing & Cybersecurity",
       "url": "quantum-computing.html",
       "date": "2026-12-28T18:39:30-05:00",
-      "description": "Site refresh: fix outdated listings, add guides and metadata (#3)",
-      "image": "img-cyberpathways-expansion/119.jpg"
+      "description": "Site refresh: fix outdated listings, add guides and metadata (#3)"
     },
     {
       "title": "SaaS & Identity Security",
       "url": "saas-identity-security.html",
       "date": "2026-12-28T18:39:30-05:00",
-      "description": "Site refresh: fix outdated listings, add guides and metadata (#3)",
-      "image": "img-cyberpathways-expansion/188.jpg"
+      "description": "Site refresh: fix outdated listings, add guides and metadata (#3)"
     },
     {
       "title": "Students Start Here",
