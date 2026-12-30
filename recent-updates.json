@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-30T22:11:51.585Z",
+  "generatedAt": "2026-12-30T22:18:03.953Z",
   "updates": [
+    {
+      "title": "Best Lehigh Valley Restaurants | Beyond the Screen",
+      "url": "lehigh-valley-restaurants.html",
+      "date": "2026-12-30T17:17:47-05:00",
+      "description": "Add Gambino's (Easton) to Lehigh Valley restaurants",
+      "image": "img-restaurants-lehigh-valley/1741-on-the-terrace-the-tap-room.jpg"
+    },
     {
       "title": "Site navigation and search",
       "url": "index.html#update-radar",
       "date": "2026-12-30T17:11:32-05:00",
       "description": "Nest personal sections under Beyond the screen in the Guide menu",
       "image": "img-cyberpathways-expansion/011.jpg"
-    },
-    {
-      "title": "Best Lehigh Valley Restaurants | Beyond the Screen",
-      "url": "lehigh-valley-restaurants.html",
-      "date": "2026-12-30T17:08:38-05:00",
-      "description": "Use owner-supplied photo for Kingfish restaurant card",
-      "image": "img-restaurants-lehigh-valley/1741-on-the-terrace-the-tap-room.jpg"
     },
     {
       "title": "Special Event-Worthy Restaurants | Beyond the Screen",
