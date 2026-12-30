@@ -1,6 +1,13 @@
 {
-  "generatedAt": "2026-12-30T13:08:13.534Z",
+  "generatedAt": "2026-12-30T13:45:18.589Z",
   "updates": [
+    {
+      "title": "Site navigation and search",
+      "url": "index.html#update-radar",
+      "date": "2026-12-30T08:44:41-05:00",
+      "description": "Reorganize Guide menu into logical sections and add Lehigh Valley breakfast link",
+      "image": "img-cyberpathways-expansion/011.jpg"
+    },
     {
       "title": "Best Lehigh Valley Restaurants | Beyond the Screen",
       "url": "lehigh-valley-restaurants.html",
@@ -35,13 +42,6 @@
       "date": "2026-12-30T06:50:15-05:00",
       "description": "Keep Cyber Update Radar on cybersecurity; list personal pages in a separate note",
       "image": "img-home-refresh/around-the-hub.jpg"
-    },
-    {
-      "title": "Site navigation and search",
-      "url": "index.html#update-radar",
-      "date": "2026-12-30T06:50:15-05:00",
-      "description": "Keep Cyber Update Radar on cybersecurity; list personal pages in a separate note",
-      "image": "img-cyberpathways-expansion/011.jpg"
     },
     {
       "title": "Beyond the Screen",
