@@ -23,3 +23,6 @@
 .restaurant-plan{max-width:820px;padding-left:1.4rem;color:var(--text-muted);line-height:1.7}
 .restaurant-plan li{margin:.5rem 0}
 .restaurant-plan strong{color:var(--text)}
+.restaurant-photo a{display:block}
+.restaurant-grid .restaurant-card>.look-inside{align-self:flex-start;margin:0 0 .9rem;padding:.45rem 1rem;border:1px solid var(--accent-bright);border-radius:999px;font-size:.85rem;font-weight:600;letter-spacing:.03em;color:var(--accent-bright);text-decoration:none}
+.restaurant-grid .restaurant-card>.look-inside:hover,.restaurant-grid .restaurant-card>.look-inside:focus-visible{background:var(--accent-bright);color:var(--bg)}
