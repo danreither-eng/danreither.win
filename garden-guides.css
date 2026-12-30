@@ -68,3 +68,6 @@
   body.print-pepper-chart .pepper-chart th:nth-child(3){width:16%}
   body.print-pepper-chart .pepper-chart tr{break-inside:avoid}
 }
+.pepper-chart.garlic-table tbody tr{color:var(--text)}
+.garlic-table tbody th{width:24%}
+.canning-photo.garlic-diagram svg{display:block;width:100%;height:auto}

@@ -37,6 +37,7 @@
       ['Beyond the Screen', 'beyond-the-screen.html'], ['My Garden', 'garden.html'],
       ['Emergency Preparedness', 'emergency-preparedness.html'],
       ['Exercise & Movement', 'exercise.html'], ['Printable Exercise Sheets', 'exercise-sheets.html'],
+      ['Growing Large Garlic', 'garden-garlic.html'],
       ['Home Canning', 'garden-canning.html'], ['Hot Peppers', 'garden-hot-peppers.html'],
       ['Garden-to-Table Recipes', 'garden-to-table.html'], ['BBQ & Outdoor Cooking', 'bbq.html'],
       ['Coffee', 'coffee.html'], ['Everyday Carry', 'edc.html'],
