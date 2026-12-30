@@ -1,18 +1,39 @@
 {
-  "generatedAt": "2026-12-30T19:39:32.795Z",
+  "generatedAt": "2026-12-30T19:50:32.357Z",
   "updates": [
     {
       "title": "Best Lehigh Valley Restaurants | Beyond the Screen",
       "url": "lehigh-valley-restaurants.html",
-      "date": "2026-12-30T14:39:07-05:00",
-      "description": "Use supplied photos for 11 Lehigh Valley restaurants",
+      "date": "2026-12-30T14:46:56-05:00",
+      "description": "Add 22 restaurants to the Lehigh Valley and out-of-area pages",
       "image": "img-restaurants-lehigh-valley/1741-on-the-terrace-the-tap-room.jpg"
+    },
+    {
+      "title": "Best Philadelphia Restaurants | Beyond the Screen",
+      "url": "philadelphia-restaurants.html",
+      "date": "2026-12-30T14:46:56-05:00",
+      "description": "Add 22 restaurants to the Lehigh Valley and out-of-area pages",
+      "image": "img-restaurants-philadelphia/zahav.jpg"
+    },
+    {
+      "title": "Beyond the Screen",
+      "url": "beyond-the-screen.html",
+      "date": "2026-12-30T14:46:56-05:00",
+      "description": "Add 22 restaurants to the Lehigh Valley and out-of-area pages",
+      "image": "img-beyond/garden.jpg"
+    },
+    {
+      "title": "Out-of-the-Area Restaurants | Beyond the Screen",
+      "url": "out-of-area-restaurants.html",
+      "date": "2026-12-30T14:46:56-05:00",
+      "description": "Add 22 restaurants to the Lehigh Valley and out-of-area pages",
+      "image": "img-restaurants-away/the-whip-tavern.jpg"
     },
     {
       "title": "Special Event-Worthy Restaurants | Beyond the Screen",
       "url": "anniversary-restaurants.html",
-      "date": "2026-12-30T14:39:07-05:00",
-      "description": "Use supplied photos for 11 Lehigh Valley restaurants",
+      "date": "2026-12-30T14:46:56-05:00",
+      "description": "Add 22 restaurants to the Lehigh Valley and out-of-area pages",
       "image": "img-restaurants-philadelphia/vetri-cucina.jpg"
     },
     {
@@ -23,32 +44,11 @@
       "image": "img-cyberpathways-expansion/011.jpg"
     },
     {
-      "title": "Out-of-the-Area Restaurants | Beyond the Screen",
-      "url": "out-of-area-restaurants.html",
-      "date": "2026-12-30T07:11:52-05:00",
-      "description": "Add The Highlawn (West Orange, NJ) to out-of-area and special event lists",
-      "image": "img-restaurants-away/the-highlawn.jpg"
-    },
-    {
-      "title": "Best Philadelphia Restaurants | Beyond the Screen",
-      "url": "philadelphia-restaurants.html",
-      "date": "2026-12-30T06:59:05-05:00",
-      "description": "Remove \"On Dan's list\" labels and notes from restaurant pages",
-      "image": "img-restaurants-philadelphia/zahav.jpg"
-    },
-    {
       "title": "CyberPro Hub | Seasoned Practitioner Resources",
       "url": "index.html",
       "date": "2026-12-30T06:50:15-05:00",
       "description": "Keep Cyber Update Radar on cybersecurity; list personal pages in a separate note",
       "image": "img-home-refresh/around-the-hub.jpg"
-    },
-    {
-      "title": "Beyond the Screen",
-      "url": "beyond-the-screen.html",
-      "date": "2026-12-30T06:46:04-05:00",
-      "description": "Broaden anniversary restaurant guide to special events; refresh look-inside styling",
-      "image": "img-beyond/garden.jpg"
     },
     {
       "title": "Garden-to-Table Recipes",
