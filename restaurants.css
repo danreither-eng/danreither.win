@@ -27,3 +27,5 @@
 .restaurant-grid .restaurant-card>.look-inside:hover,.restaurant-grid .restaurant-card>.look-inside:focus-visible{background:var(--accent-bright);color:var(--bg)}
 
 .restaurant-note+.restaurant-grid{margin-top:1.2rem}
+
+.restaurant-address a{color:var(--accent-bright);white-space:nowrap}
