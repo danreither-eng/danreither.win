@@ -41,7 +41,7 @@
       ['Home Canning', 'garden-canning.html'], ['Hot Peppers', 'garden-hot-peppers.html'],
       ['Garden-to-Table Recipes', 'garden-to-table.html'], ['BBQ & Outdoor Cooking', 'bbq.html'],
       ['Philadelphia Restaurants', 'philadelphia-restaurants.html'], ['Lehigh Valley Restaurants', 'lehigh-valley-restaurants.html'],
-      ['Anniversary Restaurants', 'anniversary-restaurants.html'],
+      ['Anniversary Restaurants', 'anniversary-restaurants.html'], ['Out-of-the-Area Restaurants', 'out-of-area-restaurants.html'],
       ['Coffee', 'coffee.html'], ['Everyday Carry', 'edc.html'],
       ['Heritage Goods', 'heritage.html'], ['Heritage Goods Care & Repair', 'heritage-care.html'],
       ['Lehigh Valley & Nearby Hiking', 'local-hiking.html'], ['Hiking Out West', 'hiking-out-west.html'],
