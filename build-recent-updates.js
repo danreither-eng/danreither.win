@@ -50,6 +50,8 @@ const git = (...args) => execFileSync('git', args, { cwd: root, encoding: 'utf8'
 const validPath = value => /^[a-zA-Z0-9][a-zA-Z0-9._/-]*$/.test(value) && !value.split('/').includes('..');
 const normalizeHtml = html => html.replace(/\r\n/g, '\n')
   .replace(/(styles\.css|script\.js|career-pathways\.css)\?v=[^"'\s>]+/g, '$1')
+  // The automatic revision date is not a content change.
+  .replace(/<time class="revision-date"[^>]*>[^<]*<\/time>/g, '')
   // Link-preview tags are not visible content, so they do not count as page updates.
   .replace(/\s*<(?:meta (?:property="og:|name="twitter:)|link rel="canonical")[^>]*>/g, '');
 

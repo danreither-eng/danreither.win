@@ -29,13 +29,15 @@ jobs:
         if: github.event_name != 'push'
         run: node update-cyber-events.js
         continue-on-error: true
+      - name: Update homepage revision date
+        run: node update-revision-date.js
       - name: Build recent updates
         run: node build-recent-updates.js
       - name: Commit maintenance data
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add cyber-events.json recent-updates.json
+          git add cyber-events.json recent-updates.json index.html
           if ! git diff --cached --quiet; then
             git commit -m "Refresh site maintenance data"
             git push
