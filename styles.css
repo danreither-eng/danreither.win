@@ -195,6 +195,7 @@ body {
   font-size: .9rem;
   font-weight: 700;
 }
+.site-nav-subgroup { margin-left: .9rem; }
 .site-nav-links { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 10rem), 1fr)); gap: .1rem .75rem; padding: 0 0 .6rem; }
 .site-nav-links a { display: block; padding: .4rem .3rem; color: var(--accent-bright); font-size: .875rem; line-height: 1.35; text-decoration: none; }
 .site-nav-links a:hover { text-decoration: underline; }

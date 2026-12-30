@@ -7,8 +7,7 @@
     ['Start here', [
       ['Main Hub', 'index.html'],
       ['About Dan: Leadership & Writing', 'about-dan.html'],
-      ['Signal Boost', 'signal-boost.html'],
-      ['Beyond the Screen', 'beyond-the-screen.html']
+      ['Signal Boost', 'signal-boost.html']
     ]],
     ['Security topics & leadership', [
       ['Security Essentials', 'security-essentials.html'],
@@ -48,45 +47,49 @@
       ['Resilient Homelab & Backups', 'homelab-resilience.html'],
       ['Computer & Internet Flashback', 'home-cyber-command.html#flashback']
     ]],
-    ['Restaurants, coffee & BBQ', [
-      ['Lehigh Valley Restaurants', 'lehigh-valley-restaurants.html'],
-      ['Lehigh Valley Breakfast & Brunch', 'lehigh-valley-restaurants.html#breakfast'],
-      ['Philadelphia Restaurants', 'philadelphia-restaurants.html'],
-      ['Out-of-the-Area Restaurants', 'out-of-area-restaurants.html'],
-      ['Special Event Restaurants', 'anniversary-restaurants.html'],
-      ['Coffee', 'coffee.html'],
-      ['BBQ & Outdoor Cooking', 'bbq.html']
-    ]],
-    ['The Reserve Shelf', [
-      ['The Reserve Shelf', 'reserve-shelf.html'],
-      ['Single Malt Scotch', 'single-malt-scotch.html'],
-      ['Best Bourbons', 'best-bourbons.html'],
-      ['Best Wines', 'best-wines.html'],
-      ['Wineries', 'wineries.html'],
-      ['Best Beers', 'best-beers.html'],
-      ['Reserve Shelf Image Credits', 'reserve-shelf-image-credits.html']
-    ]],
-    ['Garden & kitchen', [
-      ['My Garden', 'garden.html'],
-      ['Growing Large Garlic', 'garden-garlic.html'],
-      ['Hot Peppers', 'garden-hot-peppers.html'],
-      ['Garden-to-Table Recipes', 'garden-to-table.html'],
-      ['Home Canning', 'garden-canning.html']
-    ]],
-    ['Outdoors & travel', [
-      ['Lehigh Valley & Nearby Hiking', 'local-hiking.html'],
-      ['Hiking Out West', 'hiking-out-west.html'],
-      ['Pennsylvania Weekend Itineraries', 'pa-weekend-trips.html'],
-      ['Bed & Breakfast Getaways', 'bed-and-breakfasts.html'],
-      ['Motorcycles', 'motorcycles.html']
-    ]],
-    ['Fitness, gear & preparedness', [
-      ['Exercise & Movement', 'exercise.html'],
-      ['Printable Exercise Sheets', 'exercise-sheets.html'],
-      ['Emergency Preparedness', 'emergency-preparedness.html'],
-      ['Everyday Carry', 'edc.html'],
-      ['Heritage Goods', 'heritage.html'],
-      ['Heritage Goods Care & Repair', 'heritage-care.html']
+    ['Beyond the screen', [
+      ['Beyond the Screen', 'beyond-the-screen.html']
+    ], [
+      ['Restaurants, coffee & BBQ', [
+        ['Lehigh Valley Restaurants', 'lehigh-valley-restaurants.html'],
+        ['Lehigh Valley Breakfast & Brunch', 'lehigh-valley-restaurants.html#breakfast'],
+        ['Philadelphia Restaurants', 'philadelphia-restaurants.html'],
+        ['Out-of-the-Area Restaurants', 'out-of-area-restaurants.html'],
+        ['Special Event Restaurants', 'anniversary-restaurants.html'],
+        ['Coffee', 'coffee.html'],
+        ['BBQ & Outdoor Cooking', 'bbq.html']
+      ]],
+      ['The Reserve Shelf', [
+        ['The Reserve Shelf', 'reserve-shelf.html'],
+        ['Single Malt Scotch', 'single-malt-scotch.html'],
+        ['Best Bourbons', 'best-bourbons.html'],
+        ['Best Wines', 'best-wines.html'],
+        ['Wineries', 'wineries.html'],
+        ['Best Beers', 'best-beers.html'],
+        ['Reserve Shelf Image Credits', 'reserve-shelf-image-credits.html']
+      ]],
+      ['Garden & kitchen', [
+        ['My Garden', 'garden.html'],
+        ['Growing Large Garlic', 'garden-garlic.html'],
+        ['Hot Peppers', 'garden-hot-peppers.html'],
+        ['Garden-to-Table Recipes', 'garden-to-table.html'],
+        ['Home Canning', 'garden-canning.html']
+      ]],
+      ['Outdoors & travel', [
+        ['Lehigh Valley & Nearby Hiking', 'local-hiking.html'],
+        ['Hiking Out West', 'hiking-out-west.html'],
+        ['Pennsylvania Weekend Itineraries', 'pa-weekend-trips.html'],
+        ['Bed & Breakfast Getaways', 'bed-and-breakfasts.html'],
+        ['Motorcycles', 'motorcycles.html']
+      ]],
+      ['Fitness, gear & preparedness', [
+        ['Exercise & Movement', 'exercise.html'],
+        ['Printable Exercise Sheets', 'exercise-sheets.html'],
+        ['Emergency Preparedness', 'emergency-preparedness.html'],
+        ['Everyday Carry', 'edc.html'],
+        ['Heritage Goods', 'heritage.html'],
+        ['Heritage Goods Care & Repair', 'heritage-care.html']
+      ]]
     ]]
   ];
 
@@ -124,7 +127,7 @@
   directoryHeading.textContent = 'All pages';
   panel.appendChild(directoryHeading);
   const currentPage = location.pathname.split('/').pop() || 'index.html';
-  groups.forEach(([label, links]) => {
+  function buildGroup([label, links, subgroups = []]) {
     const group = document.createElement('details');
     group.className = 'site-nav-group';
     const groupSummary = document.createElement('summary');
@@ -142,8 +145,14 @@
       list.appendChild(link);
     });
     group.append(groupSummary, list);
-    panel.appendChild(group);
-  });
+    subgroups.forEach(subgroup => {
+      const nested = buildGroup(subgroup);
+      nested.classList.add('site-nav-subgroup');
+      group.appendChild(nested);
+    });
+    return group;
+  }
+  groups.forEach(entry => panel.appendChild(buildGroup(entry)));
   menu.append(summary, panel);
   const themeToggle = header.querySelector('.theme-toggle');
   if (themeToggle) {
