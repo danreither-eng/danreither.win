@@ -2,6 +2,7 @@
 .restaurant-photo .personal-card-photo{height:auto;margin-bottom:.35rem}
 .restaurant-photo figcaption{font-size:.75rem;line-height:1.4;color:var(--text-muted)}
 .restaurant-grid .restaurant-card{display:flex;flex-direction:column;justify-content:flex-start;align-items:stretch;scroll-margin-top:7rem}
+.restaurant-grid .restaurant-card>p{flex:0 0 auto}
 .restaurant-card .restaurant-facts{flex:1 0 auto}
 .restaurant-address{font-size:.88rem;color:var(--text-muted)}
 .restaurant-facts{margin:.9rem 0}
