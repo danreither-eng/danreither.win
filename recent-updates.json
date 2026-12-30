@@ -1,6 +1,20 @@
 {
-  "generatedAt": "2026-12-30T17:45:15.153Z",
+  "generatedAt": "2026-12-30T18:03:51.085Z",
   "updates": [
+    {
+      "title": "Best Lehigh Valley Restaurants | Beyond the Screen",
+      "url": "lehigh-valley-restaurants.html",
+      "date": "2026-12-30T13:03:26-05:00",
+      "description": "Use photos of the actual restaurants for five Lehigh Valley listings",
+      "image": "img-restaurants-lehigh-valley/1741-on-the-terrace-the-tap-room.jpg"
+    },
+    {
+      "title": "Special Event-Worthy Restaurants | Beyond the Screen",
+      "url": "anniversary-restaurants.html",
+      "date": "2026-12-30T13:03:26-05:00",
+      "description": "Use photos of the actual restaurants for five Lehigh Valley listings",
+      "image": "img-restaurants-philadelphia/vetri-cucina.jpg"
+    },
     {
       "title": "Site navigation and search",
       "url": "index.html#update-radar",
@@ -9,25 +23,11 @@
       "image": "img-cyberpathways-expansion/011.jpg"
     },
     {
-      "title": "Best Lehigh Valley Restaurants | Beyond the Screen",
-      "url": "lehigh-valley-restaurants.html",
-      "date": "2026-12-30T08:07:53-05:00",
-      "description": "Add Breakfast & brunch section with 16 spots to Lehigh Valley restaurants",
-      "image": "img-restaurants-lehigh-valley/bolete.jpg"
-    },
-    {
       "title": "Out-of-the-Area Restaurants | Beyond the Screen",
       "url": "out-of-area-restaurants.html",
       "date": "2026-12-30T07:11:52-05:00",
       "description": "Add The Highlawn (West Orange, NJ) to out-of-area and special event lists",
       "image": "img-restaurants-away/the-highlawn.jpg"
-    },
-    {
-      "title": "Special Event-Worthy Restaurants | Beyond the Screen",
-      "url": "anniversary-restaurants.html",
-      "date": "2026-12-30T07:11:52-05:00",
-      "description": "Add The Highlawn (West Orange, NJ) to out-of-area and special event lists",
-      "image": "img-restaurants-philadelphia/vetri-cucina.jpg"
     },
     {
       "title": "Best Philadelphia Restaurants | Beyond the Screen",
