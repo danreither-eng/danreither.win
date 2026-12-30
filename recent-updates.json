@@ -1,6 +1,20 @@
 {
-  "generatedAt": "2026-12-30T11:50:32.099Z",
+  "generatedAt": "2026-12-30T11:56:07.778Z",
   "updates": [
+    {
+      "title": "Best Lehigh Valley Restaurants | Beyond the Screen",
+      "url": "lehigh-valley-restaurants.html",
+      "date": "2026-12-30T06:55:51-05:00",
+      "description": "Rename \"hole-in-the-wall\" sections to \"Low-key legends\"",
+      "image": "img-restaurants-lehigh-valley/bolete.jpg"
+    },
+    {
+      "title": "Best Philadelphia Restaurants | Beyond the Screen",
+      "url": "philadelphia-restaurants.html",
+      "date": "2026-12-30T06:55:51-05:00",
+      "description": "Rename \"hole-in-the-wall\" sections to \"Low-key legends\"",
+      "image": "img-restaurants-philadelphia/zahav.jpg"
+    },
     {
       "title": "CyberPro Hub | Seasoned Practitioner Resources",
       "url": "index.html",
@@ -14,20 +28,6 @@
       "date": "2026-12-30T06:50:15-05:00",
       "description": "Keep Cyber Update Radar on cybersecurity; list personal pages in a separate note",
       "image": "img-cyberpathways-expansion/011.jpg"
-    },
-    {
-      "title": "Best Lehigh Valley Restaurants | Beyond the Screen",
-      "url": "lehigh-valley-restaurants.html",
-      "date": "2026-12-30T06:46:04-05:00",
-      "description": "Broaden anniversary restaurant guide to special events; refresh look-inside styling",
-      "image": "img-restaurants-lehigh-valley/bolete.jpg"
-    },
-    {
-      "title": "Best Philadelphia Restaurants | Beyond the Screen",
-      "url": "philadelphia-restaurants.html",
-      "date": "2026-12-30T06:46:04-05:00",
-      "description": "Broaden anniversary restaurant guide to special events; refresh look-inside styling",
-      "image": "img-restaurants-philadelphia/zahav.jpg"
     },
     {
       "title": "Beyond the Screen",
