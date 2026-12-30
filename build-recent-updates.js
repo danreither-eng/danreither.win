@@ -3,7 +3,7 @@ const fs = require('fs');
 const path = require('path');
 const crypto = require('crypto');
 const { execFileSync } = require('child_process');
-const { isShelfUpdate } = require('./recent-update-policy');
+const { isShelfUpdate, isOffScreenUpdate } = require('./recent-update-policy');
 
 const root = __dirname;
 const output = path.join(root, 'recent-updates.json');
@@ -155,16 +155,18 @@ function changeFor(commit) {
   return { ...commit, files, before: parent };
 }
 
-// Used only when the seven-day feed is empty, so the radar always has something to show.
+const isCyber = item => !item.url.startsWith('cert-') && !isOffScreenUpdate(item.url, item.title);
+
+// Used only when the seven-day feed has no cybersecurity pages, so the radar always has something to show.
 function latestUpdates(now) {
   const found = new Map();
   for (const commit of commitsFrom('-n', '300')) {
     const timestamp = Date.parse(commit.date);
     if (!Number.isFinite(timestamp) || timestamp > now + 60000) continue;
     collect(changeFor(commit), found);
-    if ([...found.values()].filter(item => !item.url.startsWith('cert-')).length >= fallbackCount) break;
+    if ([...found.values()].filter(isCyber).length >= fallbackCount) break;
   }
-  return sortUpdates([...found.values()].filter(item => !item.url.startsWith('cert-'))).slice(0, fallbackCount);
+  return sortUpdates([...found.values()].filter(isCyber)).slice(0, fallbackCount);
 }
 
 function build() {
@@ -188,7 +190,7 @@ function build() {
   const updates = sortUpdates([...found.values()]);
   addImages(updates);
   const feed = { generatedAt: new Date(now).toISOString(), updates };
-  if (!updates.length) {
+  if (!updates.some(item => !isOffScreenUpdate(item.url, item.title))) {
     feed.latest = latestUpdates(now);
     addImages(feed.latest);
   }

@@ -2,6 +2,8 @@
   const list = document.getElementById('recent-updates-list');
   const status = document.getElementById('recent-updates-status');
   const more = document.getElementById('recent-updates-more');
+  const offScreen = document.getElementById('recent-updates-offscreen');
+  const offScreenLinks = document.getElementById('recent-updates-offscreen-links');
   const visibleCount = 6;
   const safeImage = value => typeof value === 'string' &&
     /^[a-z0-9][a-z0-9._/-]*\.(?:jpg|jpeg|png|webp)$/i.test(value) && !value.split('/').includes('..');
@@ -30,10 +32,14 @@
       };
       const newestFirst = (a, b) => Date.parse(b.date) - Date.parse(a.date) ||
         Number(a.url.startsWith('cert-')) - Number(b.url.startsWith('cert-')) || a.title.localeCompare(b.title);
-      const dated = data.updates.filter(usable).sort(newestFirst);
-      const thisWeek = dated.filter(item => Date.parse(item.date) >= now - 7 * 24 * 60 * 60 * 1000);
+      const isOffScreen = item => window.recentUpdatePolicy.isOffScreenUpdate(item.url, item.title);
+      const inLastWeek = item => Date.parse(item.date) >= now - 7 * 24 * 60 * 60 * 1000;
+      const all = data.updates.filter(usable).sort(newestFirst);
+      // Cybersecurity pages get the cards; personal pages go in the short note below them.
+      const dated = all.filter(item => !isOffScreen(item));
+      const thisWeek = dated.filter(inLastWeek);
       // In a quiet week, show the most recent older updates instead of an empty section.
-      const older = [...dated, ...(Array.isArray(data.latest) ? data.latest.filter(usable) : [])]
+      const older = [...dated, ...(Array.isArray(data.latest) ? data.latest.filter(usable).filter(item => !isOffScreen(item)) : [])]
         .sort(newestFirst).slice(0, visibleCount);
       const recent = thisWeek.length ? thisWeek : older;
       const guides = recent.filter(item => item.url.startsWith('cert-'));
@@ -119,9 +125,21 @@
         more.textContent = expanded ? 'Show more updates' : 'Show fewer updates';
       };
       more.textContent = 'Show more updates';
+      const personal = all.filter(item => isOffScreen(item) && inLastWeek(item) && item.url !== 'beyond-the-screen.html')
+        .slice(0, visibleCount);
+      offScreenLinks.replaceChildren();
+      for (const item of personal) {
+        const li = document.createElement('li');
+        const link = document.createElement('a');
+        link.href = item.url;
+        link.textContent = item.title.replace(/ \| .*$/, '');
+        li.appendChild(link);
+        offScreenLinks.appendChild(li);
+      }
+      offScreen.hidden = !personal.length;
       const stale = now - Date.parse(data.generatedAt) > 48 * 60 * 60 * 1000;
-      status.textContent = (thisWeek.length ? `${thisWeek.length} ${thisWeek.length === 1 ? 'page' : 'pages'} updated in the last seven days.` :
-        recent.length ? 'Nothing new in the last seven days. Here are the most recent updates.' : 'No recent updates. Please check back soon.') +
+      status.textContent = (thisWeek.length ? `${thisWeek.length} ${thisWeek.length === 1 ? 'cybersecurity page' : 'cybersecurity pages'} updated in the last seven days.` :
+        recent.length ? 'No new cybersecurity updates in the last seven days. Here are the most recent updates.' : 'No recent updates. Please check back soon.') +
         (stale ? ' Update information may be stale; the automatic refresh needs attention.' : '');
     })
     .catch(error => {

@@ -3,7 +3,7 @@ const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const vm = require('node:vm');
 const { isMeaningful, routesFor, imageCandidates } = require('./build-recent-updates');
-const { isShelfUpdate } = require('./recent-update-policy');
+const { isShelfUpdate, isOffScreenUpdate } = require('./recent-update-policy');
 
 test('ignores cache-version-only HTML changes but keeps content changes', () => {
   const old = '<link href="styles.css?v=old"><script src="script.js?v=old"></script><h1>Old</h1>';
@@ -60,23 +60,29 @@ test('radar hides shelf entries from an older feed and updates its count', async
   const list = element();
   const status = element();
   const more = element();
-  const elements = { 'recent-updates-list': list, 'recent-updates-status': status, 'recent-updates-more': more };
+  const offScreen = element();
+  const offScreenLinks = element();
+  const elements = { 'recent-updates-list': list, 'recent-updates-status': status, 'recent-updates-more': more,
+    'recent-updates-offscreen': offScreen, 'recent-updates-offscreen-links': offScreenLinks };
   const date = new Date().toISOString();
   const updates = [
     { url: 'best-beers.html', title: 'Beer', description: 'Updated', date },
     { url: 'new.html', title: 'Collection | The Reserve Shelf', description: 'Updated', date },
-    { url: 'garden.html', title: 'My Garden', description: 'Updated', date }
+    { url: 'garden.html', title: 'My Garden', description: 'Updated', date },
+    { url: 'ransomware-readiness.html', title: 'Ransomware', description: 'Updated', date }
   ];
   vm.runInNewContext(fs.readFileSync('recent-updates.js', 'utf8'), {
     document: { getElementById: id => elements[id], createElement: element },
-    window: { recentUpdatePolicy: { isShelfUpdate } },
+    window: { recentUpdatePolicy: { isShelfUpdate, isOffScreenUpdate } },
     fetch: async () => ({ ok: true, json: async () => ({ generatedAt: date, updates }) }),
     Date
   });
   await new Promise(resolve => setImmediate(resolve));
   assert.equal(list.children.length, 1);
-  assert.equal(list.children[0].children[0].href, 'garden.html');
-  assert.equal(status.textContent, '1 page updated in the last seven days.');
+  assert.equal(list.children[0].children[0].href, 'ransomware-readiness.html');
+  assert.deepEqual(offScreenLinks.children.map(item => item.children[0].href), ['garden.html']);
+  assert.equal(offScreen.hidden, false);
+  assert.equal(status.textContent, '1 cybersecurity page updated in the last seven days.');
   assert.equal(more.hidden, true);
 });
 
@@ -89,7 +95,8 @@ test('radar shows the most recent older updates in a quiet week', async () => {
     setAttribute(name, value) { this.attributes[name] = value; },
     getAttribute(name) { return this.attributes[name]; }
   });
-  const elements = { 'recent-updates-list': element(), 'recent-updates-status': element(), 'recent-updates-more': element() };
+  const elements = { 'recent-updates-list': element(), 'recent-updates-status': element(), 'recent-updates-more': element(),
+    'recent-updates-offscreen': element(), 'recent-updates-offscreen-links': element() };
   const daysAgo = days => new Date(Date.now() - days * 24 * 60 * 60 * 1000).toISOString();
   const latest = [
     { url: 'garden.html', title: 'My Garden', description: 'Updated', date: daysAgo(20) },
@@ -98,13 +105,14 @@ test('radar shows the most recent older updates in a quiet week', async () => {
   ];
   vm.runInNewContext(fs.readFileSync('recent-updates.js', 'utf8'), {
     document: { getElementById: id => elements[id], createElement: element },
-    window: { recentUpdatePolicy: { isShelfUpdate } },
+    window: { recentUpdatePolicy: { isShelfUpdate, isOffScreenUpdate } },
     fetch: async () => ({ ok: true, json: async () => ({ generatedAt: daysAgo(0), updates: [], latest }) }),
     Date
   });
   await new Promise(resolve => setImmediate(resolve));
   const list = elements['recent-updates-list'];
-  assert.deepEqual(list.children.map(item => item.children[0].href), ['cyber-events.html', 'garden.html']);
+  assert.deepEqual(list.children.map(item => item.children[0].href), ['cyber-events.html']);
+  assert.equal(elements['recent-updates-offscreen'].hidden, true);
   assert.match(elements['recent-updates-status'].textContent, /most recent updates/);
 });
 
@@ -114,4 +122,10 @@ test('link-preview tag changes and the 404 page do not count as page updates', (
   assert.equal(isMeaningful('sample.html', old, tagged), false);
   assert.equal(isMeaningful('sample.html', old, tagged.replace('Same', 'New')), true);
   assert.deepEqual(routesFor('404.html'), []);
+});
+
+test('separates personal pages from cybersecurity pages', () => {
+  for (const url of ['garden-garlic.html', 'coffee.html', 'philadelphia-restaurants.html', 'beyond-the-screen.html']) assert.equal(isOffScreenUpdate(url, ''), true, url);
+  assert.equal(isOffScreenUpdate('new.html', 'New guide | Beyond the Screen'), true);
+  for (const url of ['index.html', 'cyber-events.html', 'household-cyber-handbook.html', 'career-iam.html']) assert.equal(isOffScreenUpdate(url, 'Guide'), false, url);
 });

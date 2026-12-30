@@ -1966,6 +1966,16 @@ section[id] {
 .radar-guide-list a { color: #f7e5d1; text-decoration: underline; }
 .update-radar-more { margin-top: 1rem; padding: .65rem 1rem; border: 1px solid #f6bd86; border-radius: 999px; background: transparent; color: #fff2e4; font: inherit; font-size: .85rem; font-weight: 700; cursor: pointer; }
 .update-radar-more:hover, .update-radar-more:focus-visible { background: #f6bd86; color: #20232c; outline: 2px solid #fff; outline-offset: 2px; }
+.radar-offscreen { margin-top: 1.5rem; padding-top: 1rem; border-top: 1px solid #584842; font-size: .85rem; }
+.radar-offscreen h3 { margin: 0; color: #f6bd86; font-size: .9rem; }
+.radar-offscreen p { margin: .25rem 0 .5rem; color: #d3c9c1; }
+.radar-offscreen ul { display: flex; flex-wrap: wrap; gap: .35rem 1.1rem; margin: 0 0 .6rem; padding: 0; list-style: none; }
+.radar-offscreen a { display: inline-block; padding: .2rem 0; color: #f7e5d1; text-decoration: underline; }
+.radar-offscreen .radar-offscreen-all { color: #f6bd86; font-weight: 700; text-decoration: none; }
+[data-theme="light"] .radar-offscreen { border-color: #ead9ca; }
+[data-theme="light"] .radar-offscreen h3, [data-theme="light"] .radar-offscreen .radar-offscreen-all { color: #9a4c18; }
+[data-theme="light"] .radar-offscreen p { color: #665449; }
+[data-theme="light"] .radar-offscreen a { color: #704020; }
 [data-theme="light"] .update-radar { border-color: #e5cab4; background: radial-gradient(circle at 95% 0%, #ffe0bb, transparent 38%), linear-gradient(135deg, #fff8ee, #f8f2f0); color: #342921; box-shadow: 0 18px 45px rgba(113,72,41,.1); }
 [data-theme="light"] .radar-eyebrow, [data-theme="light"] .radar-card-eyebrow, [data-theme="light"] .radar-card-meta, [data-theme="light"] .radar-guide-list { color: #9a4c18; }
 [data-theme="light"] .update-radar h2, [data-theme="light"] .radar-card-content > strong { color: #302821; }
