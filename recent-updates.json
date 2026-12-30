@@ -1,6 +1,20 @@
 {
-  "generatedAt": "2026-12-30T11:48:35.777Z",
+  "generatedAt": "2026-12-30T11:50:32.099Z",
   "updates": [
+    {
+      "title": "CyberPro Hub | Seasoned Practitioner Resources",
+      "url": "index.html",
+      "date": "2026-12-30T06:50:15-05:00",
+      "description": "Keep Cyber Update Radar on cybersecurity; list personal pages in a separate note",
+      "image": "img-home-refresh/around-the-hub.jpg"
+    },
+    {
+      "title": "Site navigation and search",
+      "url": "index.html#update-radar",
+      "date": "2026-12-30T06:50:15-05:00",
+      "description": "Keep Cyber Update Radar on cybersecurity; list personal pages in a separate note",
+      "image": "img-cyberpathways-expansion/011.jpg"
+    },
     {
       "title": "Best Lehigh Valley Restaurants | Beyond the Screen",
       "url": "lehigh-valley-restaurants.html",
@@ -28,13 +42,6 @@
       "date": "2026-12-30T06:46:04-05:00",
       "description": "Broaden anniversary restaurant guide to special events; refresh look-inside styling",
       "image": "img-restaurants-away/olive-branch.jpg"
-    },
-    {
-      "title": "Site navigation and search",
-      "url": "index.html#update-radar",
-      "date": "2026-12-30T06:46:04-05:00",
-      "description": "Broaden anniversary restaurant guide to special events; refresh look-inside styling",
-      "image": "img-cyberpathways-expansion/011.jpg"
     },
     {
       "title": "Special Event-Worthy Restaurants | Beyond the Screen",
@@ -91,13 +98,6 @@
       "date": "2026-12-29T14:20:43-05:00",
       "description": "Add 2027 security deadlines guide, fix garbled icons, refresh CISA and HIPAA content (#6)",
       "image": "img-ciso-mind-map/001.jpg"
-    },
-    {
-      "title": "CyberPro Hub | Seasoned Practitioner Resources",
-      "url": "index.html",
-      "date": "2026-12-29T14:20:43-05:00",
-      "description": "Add 2027 security deadlines guide, fix garbled icons, refresh CISA and HIPAA content (#6)",
-      "image": "img-home-refresh/around-the-hub.jpg"
     },
     {
       "title": "Everyday Tech Safety",
