@@ -1,12 +1,19 @@
 {
-  "generatedAt": "2026-12-30T19:50:32.357Z",
+  "generatedAt": "2026-12-30T22:08:55.926Z",
   "updates": [
     {
       "title": "Best Lehigh Valley Restaurants | Beyond the Screen",
       "url": "lehigh-valley-restaurants.html",
-      "date": "2026-12-30T14:46:56-05:00",
-      "description": "Add 22 restaurants to the Lehigh Valley and out-of-area pages",
+      "date": "2026-12-30T17:08:38-05:00",
+      "description": "Use owner-supplied photo for Kingfish restaurant card",
       "image": "img-restaurants-lehigh-valley/1741-on-the-terrace-the-tap-room.jpg"
+    },
+    {
+      "title": "Special Event-Worthy Restaurants | Beyond the Screen",
+      "url": "anniversary-restaurants.html",
+      "date": "2026-12-30T17:08:38-05:00",
+      "description": "Use owner-supplied photo for Kingfish restaurant card",
+      "image": "img-restaurants-philadelphia/vetri-cucina.jpg"
     },
     {
       "title": "Best Philadelphia Restaurants | Beyond the Screen",
@@ -28,13 +35,6 @@
       "date": "2026-12-30T14:46:56-05:00",
       "description": "Add 22 restaurants to the Lehigh Valley and out-of-area pages",
       "image": "img-restaurants-away/the-whip-tavern.jpg"
-    },
-    {
-      "title": "Special Event-Worthy Restaurants | Beyond the Screen",
-      "url": "anniversary-restaurants.html",
-      "date": "2026-12-30T14:46:56-05:00",
-      "description": "Add 22 restaurants to the Lehigh Valley and out-of-area pages",
-      "image": "img-restaurants-philadelphia/vetri-cucina.jpg"
     },
     {
       "title": "Site navigation and search",
