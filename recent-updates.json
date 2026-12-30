@@ -1,12 +1,26 @@
 {
-  "generatedAt": "2026-12-30T11:59:23.947Z",
+  "generatedAt": "2026-12-30T12:12:11.112Z",
   "updates": [
+    {
+      "title": "Out-of-the-Area Restaurants | Beyond the Screen",
+      "url": "out-of-area-restaurants.html",
+      "date": "2026-12-30T07:11:52-05:00",
+      "description": "Add The Highlawn (West Orange, NJ) to out-of-area and special event lists",
+      "image": "img-restaurants-away/the-highlawn.jpg"
+    },
+    {
+      "title": "Special Event-Worthy Restaurants | Beyond the Screen",
+      "url": "anniversary-restaurants.html",
+      "date": "2026-12-30T07:11:52-05:00",
+      "description": "Add The Highlawn (West Orange, NJ) to out-of-area and special event lists",
+      "image": "img-restaurants-lehigh-valley/bolete.jpg"
+    },
     {
       "title": "Best Lehigh Valley Restaurants | Beyond the Screen",
       "url": "lehigh-valley-restaurants.html",
       "date": "2026-12-30T06:59:05-05:00",
       "description": "Remove \"On Dan's list\" labels and notes from restaurant pages",
-      "image": "img-restaurants-lehigh-valley/bolete.jpg"
+      "image": "img-restaurants-lehigh-valley/1741-on-the-terrace-the-tap-room.jpg"
     },
     {
       "title": "Best Philadelphia Restaurants | Beyond the Screen",
@@ -14,20 +28,6 @@
       "date": "2026-12-30T06:59:05-05:00",
       "description": "Remove \"On Dan's list\" labels and notes from restaurant pages",
       "image": "img-restaurants-philadelphia/zahav.jpg"
-    },
-    {
-      "title": "Out-of-the-Area Restaurants | Beyond the Screen",
-      "url": "out-of-area-restaurants.html",
-      "date": "2026-12-30T06:59:05-05:00",
-      "description": "Remove \"On Dan's list\" labels and notes from restaurant pages",
-      "image": "img-restaurants-away/olive-branch.jpg"
-    },
-    {
-      "title": "Special Event-Worthy Restaurants | Beyond the Screen",
-      "url": "anniversary-restaurants.html",
-      "date": "2026-12-30T06:59:05-05:00",
-      "description": "Remove \"On Dan's list\" labels and notes from restaurant pages",
-      "image": "img-restaurants-philadelphia/vetri-cucina.jpg"
     },
     {
       "title": "CyberPro Hub | Seasoned Practitioner Resources",
