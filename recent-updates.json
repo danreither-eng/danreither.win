@@ -1,6 +1,13 @@
 {
-  "generatedAt": "2026-12-30T22:08:55.926Z",
+  "generatedAt": "2026-12-30T22:11:51.585Z",
   "updates": [
+    {
+      "title": "Site navigation and search",
+      "url": "index.html#update-radar",
+      "date": "2026-12-30T17:11:32-05:00",
+      "description": "Nest personal sections under Beyond the screen in the Guide menu",
+      "image": "img-cyberpathways-expansion/011.jpg"
+    },
     {
       "title": "Best Lehigh Valley Restaurants | Beyond the Screen",
       "url": "lehigh-valley-restaurants.html",
@@ -35,13 +42,6 @@
       "date": "2026-12-30T14:46:56-05:00",
       "description": "Add 22 restaurants to the Lehigh Valley and out-of-area pages",
       "image": "img-restaurants-away/the-whip-tavern.jpg"
-    },
-    {
-      "title": "Site navigation and search",
-      "url": "index.html#update-radar",
-      "date": "2026-12-30T08:44:41-05:00",
-      "description": "Reorganize Guide menu into logical sections and add Lehigh Valley breakfast link",
-      "image": "img-cyberpathways-expansion/011.jpg"
     },
     {
       "title": "CyberPro Hub | Seasoned Practitioner Resources",
