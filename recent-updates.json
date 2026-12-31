@@ -1,19 +1,33 @@
 {
-  "generatedAt": "2026-12-30T23:28:00.741Z",
+  "generatedAt": "2026-12-31T11:18:31.242Z",
   "updates": [
+    {
+      "title": "Beyond the Screen",
+      "url": "beyond-the-screen.html",
+      "date": "2026-12-31T06:18:11-05:00",
+      "description": "Add theft checklists for wallet, car and home",
+      "image": "img-beyond/garden.jpg"
+    },
+    {
+      "title": "Site navigation and search",
+      "url": "index.html#update-radar",
+      "date": "2026-12-31T06:18:11-05:00",
+      "description": "Add theft checklists for wallet, car and home",
+      "image": "img-cyberpathways-expansion/011.jpg"
+    },
+    {
+      "title": "Theft Checklists: Wallet, Car & Home | Beyond the Screen",
+      "url": "theft-checklists.html",
+      "date": "2026-12-31T06:18:11-05:00",
+      "description": "Add theft checklists for wallet, car and home",
+      "image": "img-theft-checklists/wallet.jpg"
+    },
     {
       "title": "Best Lehigh Valley Restaurants | Beyond the Screen",
       "url": "lehigh-valley-restaurants.html",
       "date": "2026-12-30T18:27:42-05:00",
       "description": "Add Limon (Hellertown) to Lehigh Valley restaurants",
       "image": "img-restaurants-lehigh-valley/1741-on-the-terrace-the-tap-room.jpg"
-    },
-    {
-      "title": "Site navigation and search",
-      "url": "index.html#update-radar",
-      "date": "2026-12-30T17:11:32-05:00",
-      "description": "Nest personal sections under Beyond the screen in the Guide menu",
-      "image": "img-cyberpathways-expansion/011.jpg"
     },
     {
       "title": "Special Event-Worthy Restaurants | Beyond the Screen",
@@ -28,13 +42,6 @@
       "date": "2026-12-30T14:46:56-05:00",
       "description": "Add 22 restaurants to the Lehigh Valley and out-of-area pages",
       "image": "img-restaurants-philadelphia/zahav.jpg"
-    },
-    {
-      "title": "Beyond the Screen",
-      "url": "beyond-the-screen.html",
-      "date": "2026-12-30T14:46:56-05:00",
-      "description": "Add 22 restaurants to the Lehigh Valley and out-of-area pages",
-      "image": "img-beyond/garden.jpg"
     },
     {
       "title": "Out-of-the-Area Restaurants | Beyond the Screen",
