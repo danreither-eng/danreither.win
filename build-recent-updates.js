@@ -17,6 +17,8 @@ const assets = {
   'img-ciso-mind-map/': 'ciso-mind-map.html',
   'img-cert-mindmap/': 'certification-pathways.html',
   'img-career-resources/': 'career-resources.html',
+  // Must come before the general folder entry below: the first match wins.
+  'img-guide-cards/amazon-finds.': 'amazon-finds.html',
   'img-guide-cards/': 'index.html',
   'img-ai-resources/': 'ai-resources.html'
 };
