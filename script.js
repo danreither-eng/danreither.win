@@ -91,7 +91,7 @@
         ['Emergency Preparedness', 'emergency-preparedness.html'],
         ['Theft Checklists', 'theft-checklists.html'],
         ['Everyday Carry', 'edc.html'],
-        ['Amazon Finds', 'amazon-finds.html'],
+        ['The Worthy Edit', 'amazon-finds.html'],
         ['Heritage Goods', 'heritage.html'],
         ['Heritage Goods Care & Repair', 'heritage-care.html']
       ]]
