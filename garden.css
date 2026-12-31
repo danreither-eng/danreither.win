@@ -40,6 +40,9 @@
 .spec th .ic{margin-right:.35rem}
 .spec tr:nth-child(even){background:rgba(255,255,255,.025)}
 .spec td{color:var(--text-muted);line-height:1.5}
+.plant-health{margin:.2rem 0 .9rem;padding:.75rem .9rem;border:1px solid var(--border-light);border-left:4px solid #3f8f55;border-radius:var(--radius-sm)}
+.plant-health h4{margin:0 0 .3rem;font-size:.95rem;color:var(--text)}
+.plant-health p{margin:0;font-size:.88rem;line-height:1.5;color:var(--text-muted)}
 .credit{font-size:.7rem;color:var(--text-dim);margin:.7rem 0 0}
 .credit a{color:var(--text-dim);text-decoration:underline}
 @media(max-width:480px){.garden-grid{grid-template-columns:1fr}.spec th{white-space:normal}}
