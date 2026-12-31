@@ -1,0 +1,77 @@
+.carry-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: .75rem; margin-top: 1.5rem; }
+.carry-actions .btn { font-family: inherit; cursor: pointer; }
+.carry-actions .btn:focus-visible, .carry-item a:focus-visible, .carry-item input:focus-visible { outline: 2px solid var(--accent-bright); outline-offset: 3px; }
+.carry-print-title { display: none; }
+.carry-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); gap: 1.25rem; }
+.carry-item { display: flex; flex-direction: column; overflow: hidden; border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); scroll-margin-top: 85px; }
+.carry-picture { display: block; width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; }
+.carry-body { display: flex; flex: 1; flex-direction: column; gap: .7rem; padding: 1.1rem 1.25rem 1.25rem; }
+.carry-body h3 { margin: 0; font-size: 1.1rem; line-height: 1.35; }
+.carry-body label { display: flex; align-items: flex-start; gap: .6rem; cursor: pointer; }
+.carry-body input { flex: 0 0 auto; width: 1.15rem; height: 1.15rem; margin: .15rem 0 0; accent-color: var(--accent); }
+.carry-body p { margin: 0; font-size: .9rem; line-height: 1.55; }
+.carry-body .carry-spec { margin-top: -.5rem; padding-left: 1.75rem; color: var(--text-muted); font-size: .82rem; }
+.carry-details { margin: 0; padding-left: 1.1rem; color: var(--text-muted); font-size: .86rem; line-height: 1.5; }
+.carry-details li + li { margin-top: .35rem; }
+.carry-products { margin-top: auto; padding-top: .8rem; border-top: 1px solid var(--border); }
+.carry-products h4 { margin: 0 0 .4rem; font-size: .82rem; }
+.carry-products ul { margin: 0; padding: 0; list-style: none; }
+.carry-products li { padding: .3rem 0; font-size: .86rem; line-height: 1.4; }
+.carry-products a { color: var(--accent-bright); font-weight: 600; }
+[data-theme="light"] .carry-products a { color: #1d4ed8; }
+.carry-products span { display: block; color: var(--text-muted); font-size: .8rem; }
+.carry-note { max-width: 800px; margin-top: 2.5rem; padding-top: 1.5rem; border-top: 1px solid var(--border); }
+.carry-note h2 { margin-bottom: .6rem; font-size: 1.25rem; }
+.carry-note p { margin-bottom: .7rem; color: var(--text-muted); font-size: .92rem; }
+.carry-credits { color: var(--text-muted); font-size: .82rem; }
+.carry-credits summary { cursor: pointer; }
+.carry-credits ul { margin: .6rem 0 0; padding-left: 1.1rem; }
+.carry-credits li + li { margin-top: .3rem; }
+.carry-credits a { color: var(--accent-bright); }
+[data-theme="light"] .carry-credits a { color: #1d4ed8; }
+
+@media print {
+  @page { margin: 11mm; }
+  html, body { background: #fff !important; color: #000 !important; font: 9pt/1.35 Arial, sans-serif; }
+  .grid-bg, .site-header, .site-footer, .carry-page .hero, .carry-page .section-tag { display: none !important; }
+  .carry-page .section, .carry-page .container { width: auto; max-width: none; margin: 0; padding: 0; background: #fff !important; }
+  .carry-print-title { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 3mm; padding-bottom: 2mm; border-bottom: 1.5pt solid #000; font-size: 9pt; }
+  .carry-print-title strong { font-size: 16pt; }
+  .carry-page .section-header { max-width: none; margin: 0 0 2.5mm; break-after: avoid; }
+  .carry-page .section-header h2 { margin: 0; font-size: 13pt; color: #000; }
+  .carry-page .section-header p { font-size: 9pt; color: #333; }
+  #optional { break-before: page; }
+  .carry-print-checklist #optional { break-before: auto; padding-top: 4mm; }
+  .carry-grid { display: block; columns: 2; column-gap: 6mm; }
+  .carry-item { display: block; margin: 0 0 3.5mm; padding: 0 0 2.5mm; border: 0; border-bottom: .5pt solid #999; border-radius: 0; background: #fff; break-inside: avoid; }
+  .carry-picture { float: right; width: 27mm; margin: 0 0 1.5mm 2.5mm; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+  .carry-body { display: block; padding: 0; }
+  .carry-body h3 { font-size: 10.5pt; color: #000; }
+  .carry-body label { gap: 2mm; }
+  .carry-body input { appearance: none; -webkit-appearance: none; width: 10pt; height: 10pt; margin: 1pt 0 0; border: 1pt solid #000; border-radius: 0; background: #fff; }
+  .carry-body input:checked::after { content: "\2713"; display: block; color: #000; font-size: 10pt; line-height: 8pt; }
+  .carry-body p, .carry-body .carry-spec, .carry-details, .carry-products li { margin: 0 0 1mm; color: #000; font-size: 8.5pt; line-height: 1.35; }
+  .carry-body .carry-spec { padding-left: 5.5mm; color: #333; }
+  .carry-details { padding-left: 4mm; }
+  .carry-details li + li { margin-top: .5mm; }
+  .carry-products { margin: 1mm 0 0; padding: 0; border: 0; }
+  .carry-products h4 { margin: 0; font-size: 8.5pt; }
+  .carry-products li { padding: 0; }
+  .carry-products a, [data-theme="light"] .carry-products a { color: #000; text-decoration: none; }
+  .carry-products span { display: inline; color: #333; font-size: 8pt; }
+  .carry-products span::before { content: " - "; }
+  .carry-products a::after { content: " (" attr(href) ")"; font-size: 7pt; font-weight: 400; }
+  .carry-note { max-width: none; margin-top: 1mm; padding-top: 1.5mm; border-color: #999; }
+  .carry-note h2 { margin: 0 0 1mm; font-size: 11pt; color: #000; }
+  .carry-note p { margin: 0 0 .7mm; color: #000; font-size: 8pt; }
+  .carry-credits, .carry-credits a, [data-theme="light"] .carry-credits a { color: #000; font-size: 6pt; line-height: 1.2; text-decoration: none; }
+  .carry-credits p { margin: 0; font-size: 6pt; }
+  .carry-credits summary { display: none; }
+  .carry-credits ul { margin: 0; padding: 0; }
+  .carry-credits li { display: inline; }
+  .carry-credits li + li { margin-top: 0; }
+
+  .carry-print-checklist .carry-picture, .carry-print-checklist .carry-why, .carry-print-checklist .carry-details,
+  .carry-print-checklist .carry-products, .carry-print-checklist .carry-note { display: none; }
+  .carry-print-checklist .carry-item { margin: 0 0 2mm; padding: 0 0 1.5mm; border-bottom-color: #ccc; }
+}
