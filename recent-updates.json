@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-31T21:15:21.210Z",
+  "generatedAt": "2026-12-31T21:27:45.704Z",
   "updates": [
     {
       "title": "Beyond the Screen",
       "url": "beyond-the-screen.html",
-      "date": "2026-12-31T16:15:07-05:00",
-      "description": "Introduce Worth Bringing Home",
+      "date": "2026-12-31T16:27:27-05:00",
+      "description": "Refresh Worth Bringing Home card",
       "image": "img-beyond/garden.jpg"
     },
     {
@@ -21,13 +21,6 @@
       "date": "2026-12-31T16:15:07-05:00",
       "description": "Introduce Worth Bringing Home",
       "image": "img-cyberpathways-careers/022.jpg"
-    },
-    {
-      "title": "CyberPro Hub | Seasoned Practitioner Resources",
-      "url": "index.html",
-      "date": "2026-12-31T15:44:16-05:00",
-      "description": "Add Amazon Finds pictures",
-      "image": "img-home-refresh/around-the-hub.jpg"
     },
     {
       "title": "Life Hacks: Home, Work, Money & Every Age | Beyond the Screen",
@@ -119,6 +112,13 @@
       "date": "2026-12-30T14:46:56-05:00",
       "description": "Add 22 restaurants to the Lehigh Valley and out-of-area pages",
       "image": "img-restaurants-away/the-whip-tavern.jpg"
+    },
+    {
+      "title": "CyberPro Hub | Seasoned Practitioner Resources",
+      "url": "index.html",
+      "date": "2026-12-30T06:50:15-05:00",
+      "description": "Keep Cyber Update Radar on cybersecurity; list personal pages in a separate note",
+      "image": "img-home-refresh/around-the-hub.jpg"
     },
     {
       "title": "Garden-to-Table Recipes",
