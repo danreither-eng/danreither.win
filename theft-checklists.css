@@ -2,7 +2,8 @@
 .theft-unit h3.theft-now { padding-left: .65rem; border-left: 3px solid #e26464; }
 .theft-unit h3[id], .theft-unit[id] { scroll-margin-top: 6rem; }
 .theft-unit .prep-checklist { margin-top: .6rem; }
-.theft-urgent { align-items: center; }
+.theft-urgent, .theft-brands { align-items: center; }
+.theft-brands { justify-content: flex-start; margin: .75rem 0; }
 .theft-urgent a { border-color: #e26464; }
 .theft-unit .prep-illustration { height: auto; }
 .pathway-hero .theft-urgent { margin-bottom: 1.25rem; }
@@ -14,5 +15,8 @@
   .theft-unit h3.theft-now { padding-left: 0; border-left: 0; }
   .theft-unit .prep-checklist { margin-top: 0; }
   .theft-unit + .theft-unit { break-before: page; }
+  .theft-brands { display: none; }
+  .theft-unit + .theft-brand { break-before: auto; break-inside: avoid; }
+  #iphone { break-before: page; }
   body.prep-print-selected .theft-unit { break-before: auto; }
 }
