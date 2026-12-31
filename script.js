@@ -71,6 +71,7 @@
       ['Garden & kitchen', [
         ['My Garden', 'garden.html'],
         ['Growing Large Garlic', 'garden-garlic.html'],
+        ['Drip Irrigation', 'garden-drip-irrigation.html'],
         ['Hot Peppers', 'garden-hot-peppers.html'],
         ['Garden-to-Table Recipes', 'garden-to-table.html'],
         ['Home Canning', 'garden-canning.html']
