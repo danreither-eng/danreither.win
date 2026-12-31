@@ -11,9 +11,9 @@
 
   // Personal, non-cybersecurity pages. The radar lists them in a separate note below the cyber cards.
   const offScreenPages = new Set([
-    'beyond-the-screen.html', 'amazon-picks.html', 'anniversary-restaurants.html', 'bbq.html', 'bed-and-breakfasts.html', 'coffee.html',
+    'beyond-the-screen.html', 'my-picks.html', 'anniversary-restaurants.html', 'bbq.html', 'bed-and-breakfasts.html', 'coffee.html',
     'edc.html', 'emergency-preparedness.html', 'exercise.html', 'exercise-sheets.html', 'heritage.html',
-    'heritage-care.html', 'hiking-out-west.html', 'lehigh-valley-restaurants.html', 'local-hiking.html',
+    'heritage-care.html', 'hiking-out-west.html', 'lehigh-valley-restaurants.html', 'life-hacks.html', 'local-hiking.html',
     'motorcycles.html', 'out-of-area-restaurants.html', 'pa-weekend-trips.html', 'philadelphia-restaurants.html',
     'theft-checklists.html'
   ]);

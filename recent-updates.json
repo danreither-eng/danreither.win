@@ -1,12 +1,75 @@
 {
-  "generatedAt": "2026-12-31T11:51:20.926Z",
+  "generatedAt": "2026-12-31T19:34:18.067Z",
   "updates": [
+    {
+      "title": "Beyond the Screen",
+      "url": "beyond-the-screen.html",
+      "date": "2026-12-31T14:34:02-05:00",
+      "description": "Tidy life hacks tips",
+      "image": "img-beyond/garden.jpg"
+    },
+    {
+      "title": "Life Hacks: Home, Work, Money & Every Age | Beyond the Screen",
+      "url": "life-hacks.html",
+      "date": "2026-12-31T14:34:02-05:00",
+      "description": "Tidy life hacks tips",
+      "image": "img-cyberpathways-careers/022.jpg"
+    },
+    {
+      "title": "Motorcycle Carry List | Beyond the Screen",
+      "url": "motorcycle-carry-list.html",
+      "date": "2026-12-31T14:33:25-05:00",
+      "description": "Add printable motorcycle carry list",
+      "image": "img-motorcycle-carry/tool-kit.jpg"
+    },
+    {
+      "title": "Motorcycles | Beyond the Screen",
+      "url": "motorcycles.html",
+      "date": "2026-12-31T14:33:25-05:00",
+      "description": "Add printable motorcycle carry list",
+      "image": "img-motorcycles/yellow-883-1.jpg"
+    },
+    {
+      "title": "Site navigation and search",
+      "url": "index.html#update-radar",
+      "date": "2026-12-31T14:33:25-05:00",
+      "description": "Add printable motorcycle carry list",
+      "image": "img-cyberpathways-expansion/011.jpg"
+    },
+    {
+      "title": "Drip Irrigation for the Home Garden | My Garden",
+      "url": "garden-drip-irrigation.html",
+      "date": "2026-12-31T10:30:59-05:00",
+      "description": "Add Bluetooth and Wi-Fi smart timers to drip guide",
+      "image": "img-drip-irrigation/why.jpg"
+    },
     {
       "title": "My Garden | Personal Growing Guide",
       "url": "garden.html",
-      "date": "2026-12-31T06:51:02-05:00",
-      "description": "Add section photos and a printable seed starting calendar",
+      "date": "2026-12-31T07:28:16-05:00",
+      "description": "Add ground cherry and cape gooseberry cards and health benefits to garden",
       "image": "img-seed-starting/setup.jpg"
+    },
+    {
+      "title": "Growing Large Garlic in Zone 6 | My Garden",
+      "url": "garden-garlic.html",
+      "date": "2026-12-31T07:06:05-05:00",
+      "description": "Add drip irrigation guide with calculator and printable lists",
+      "image": "img-cyberpathways-careers/038.jpg"
+    },
+    {
+      "title": "Home Canning | My Garden",
+      "url": "garden-canning.html",
+      "date": "2026-12-31T07:06:05-05:00",
+      "description": "Add drip irrigation guide with calculator and printable lists",
+      "image": "img-garden/canning/canning-safety-jars.png"
+    },
+    {
+      "title": "Hot Peppers | My Garden",
+      "url": "garden-hot-peppers.html",
+      "date": "2026-12-31T07:06:05-05:00",
+      "description": "Add drip irrigation guide with calculator and printable lists",
+      "image": "img-peppers/guide-heat-scale.jpg"
     },
     {
       "title": "Theft Checklists: Wallet, Phone, Car & Home | Beyond the Screen",
@@ -14,20 +77,6 @@
       "date": "2026-12-31T06:51:02-05:00",
       "description": "Add section photos and a printable seed starting calendar",
       "image": "img-theft-checklists/wallet.jpg"
-    },
-    {
-      "title": "Beyond the Screen",
-      "url": "beyond-the-screen.html",
-      "date": "2026-12-31T06:27:02-05:00",
-      "description": "Add stolen phone checklists by brand",
-      "image": "img-beyond/garden.jpg"
-    },
-    {
-      "title": "Site navigation and search",
-      "url": "index.html#update-radar",
-      "date": "2026-12-31T06:18:11-05:00",
-      "description": "Add theft checklists for wallet, car and home",
-      "image": "img-cyberpathways-expansion/011.jpg"
     },
     {
       "title": "Best Lehigh Valley Restaurants | Beyond the Screen",
@@ -69,35 +118,14 @@
       "url": "garden-to-table.html",
       "date": "2026-12-29T22:22:19-05:00",
       "description": "Add zone 6 guide to growing large garlic",
-      "image": "img-cyberpathways-careers/022.jpg"
-    },
-    {
-      "title": "Growing Large Garlic in Zone 6 | My Garden",
-      "url": "garden-garlic.html",
-      "date": "2026-12-29T22:22:19-05:00",
-      "description": "Add zone 6 guide to growing large garlic",
-      "image": "img-cyberpathways-careers/038.jpg"
-    },
-    {
-      "title": "Home Canning | My Garden",
-      "url": "garden-canning.html",
-      "date": "2026-12-29T22:22:19-05:00",
-      "description": "Add zone 6 guide to growing large garlic",
-      "image": "img-garden/canning/canning-safety-jars.png"
-    },
-    {
-      "title": "Hot Peppers | My Garden",
-      "url": "garden-hot-peppers.html",
-      "date": "2026-12-29T22:22:19-05:00",
-      "description": "Add zone 6 guide to growing large garlic",
-      "image": "img-peppers/guide-heat-scale.jpg"
+      "image": "img-cyberpathways-expansion/040.jpg"
     },
     {
       "title": "2027 Security Deadlines",
       "url": "security-deadlines-2027.html",
       "date": "2026-12-29T14:20:43-05:00",
       "description": "Add 2027 security deadlines guide, fix garbled icons, refresh CISA and HIPAA content (#6)",
-      "image": "img-cyberpathways-expansion/040.jpg"
+      "image": "img-cyberpathways-expansion/119.jpg"
     },
     {
       "title": "CISO Mind Map 2025 & 2026",
@@ -146,7 +174,7 @@
       "url": "exercise-sheets.html",
       "date": "2026-12-28T20:46:51-05:00",
       "description": "Add Atholl Brose guide and remove yoga content",
-      "image": "img-cyberpathways-expansion/119.jpg"
+      "image": "img-cyberpathways-expansion/188.jpg"
     },
     {
       "title": "Identity & Access Management Career Path",
@@ -222,8 +250,7 @@
       "title": "Dan Reither: Leadership & Writing",
       "url": "about-dan.html",
       "date": "2026-12-28T18:42:53-05:00",
-      "description": "Remove location from About page",
-      "image": "img-cyberpathways-expansion/188.jpg"
+      "description": "Remove location from About page"
     },
     {
       "title": "AI Resources",

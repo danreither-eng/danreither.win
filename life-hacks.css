@@ -1,0 +1,50 @@
+.hack-unit { min-width: 0; scroll-margin-top: 7rem; }
+.hack-unit .prep-illustration { height: auto; }
+.hack-unit .prep-heading h3 { margin: 0; color: var(--text); font-size: 1.3rem; }
+.hack-unit .prep-item-copy strong { display: block; }
+.hack-unit .prep-item-copy > span { color: var(--text-muted); font-size: .92rem; }
+.hack-unit .prep-checklist a { text-decoration: underline; }
+.hack-unit .prep-checklist li[hidden], .hack-unit[hidden], .hack-group[hidden] { display: none; }
+.hack-how { margin: .4rem 0 0 1.65rem; color: var(--text-muted); font-size: .9rem; }
+.hack-how summary { cursor: pointer; color: var(--accent-bright); font-weight: 600; }
+.hack-how ol { margin: .4rem 0 0; padding-left: 1.3rem; }
+.hack-how li { margin: .2rem 0; }
+.hack-find { display: grid; gap: .4rem; max-width: 34rem; margin: 1.25rem auto; text-align: left; }
+.hack-find label { color: var(--text); font-weight: 600; }
+.hack-find input { width: 100%; padding: .7rem .8rem; border: 1px solid var(--border-light); border-radius: var(--radius-sm); background: var(--bg-alt); color: var(--text); font: inherit; }
+.hack-find input:focus-visible { outline: 2px solid var(--accent-bright); outline-offset: 2px; }
+.hack-find p { min-height: 1.5em; margin: 0; color: var(--text-muted); font-size: .9rem; }
+.hack-group-tools { margin-bottom: 1.4rem; }
+.hack-scroll { overflow-x: auto; }
+.hack-table { width: 100%; border-collapse: collapse; font-size: .9rem; }
+.hack-table th, .hack-table td { padding: .55rem .6rem; border: 1px solid var(--border-light); color: var(--text); text-align: left; vertical-align: top; }
+.hack-table thead th { background: var(--bg-alt); }
+.hack-habits { min-width: 34rem; }
+.hack-habits td { height: 2.3rem; }
+.hack-sources { padding-left: 1.3rem; line-height: 1.8; }
+.hack-sources a { color: var(--accent-bright); text-decoration: underline; }
+.hack-saved { display: flex; flex-wrap: wrap; gap: .75rem; align-items: center; justify-content: center; margin: .8rem 0; color: var(--text-muted); }
+.hack-sites-title { margin: 1.8rem 0 .9rem; color: var(--text); font-size: 1.2rem; }
+.hack-site h4 { margin: 0 0 .5rem; color: var(--text); font-size: 1.1rem; }
+.hack-site .hack-best { color: var(--text); font-size: .9rem; font-weight: 600; }
+@media print {
+  .hack-find, .hack-group-tools, .hack-how, .section-header, .hack-saved, #websites, #sources { display: none !important; }
+  body:not(.prep-print-selected) .hack-unit + .hack-unit, body:not(.prep-print-selected) .hack-group + .hack-group, .hack-unit.hack-break { break-before: page; }
+  .hack-unit .prep-heading { margin-bottom: .2rem; }
+  .hack-unit .prep-heading h3 { color: black !important; font-size: 15pt; }
+  .hack-unit > p { margin: .1rem 0 .5rem; }
+  .hack-unit .prep-checklist li { margin: .42rem 0; }
+  .hack-unit .prep-checklist label { line-height: 1.3; }
+  .hack-unit .prep-item-copy > span, .hack-unit .prep-write { color: black !important; }
+  .hack-unit .prep-checklist a { text-decoration: none; }
+  .hack-unit .prep-checklist a::after { content: none; }
+  .hack-scroll { overflow: visible; }
+  .hack-table { font-size: 9.5pt; }
+  .hack-table th, .hack-table td { padding: 4pt 5pt; border-color: #777; background: white !important; color: black !important; }
+  .hack-table tr { break-inside: avoid; }
+  .hack-habits { min-width: 0; }
+}
+@media screen {
+  .hack-find + .pathway-index + p { max-width: 44rem; margin: 1.1rem auto; color: var(--text-muted); }
+  .hack-group-tools .prep-print { margin-top: .9rem; }
+}

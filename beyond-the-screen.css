@@ -20,3 +20,7 @@
 .picks-pending{color:var(--text-muted)}
 .picks-back{margin-top:1.5rem}
 .picks-back a{color:var(--accent-bright)}
+.picks-products{list-style:none;padding:0;margin:.25rem 0 1rem}
+.picks-products li{margin:.45rem 0;line-height:1.4}
+.picks-products a{color:var(--accent-bright);font-weight:600}
+.picks-products span{display:block;color:var(--text-muted);font-size:.85rem}

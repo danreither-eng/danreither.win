@@ -71,6 +71,7 @@
       ['Garden & kitchen', [
         ['My Garden', 'garden.html'],
         ['Growing Large Garlic', 'garden-garlic.html'],
+        ['Drip Irrigation', 'garden-drip-irrigation.html'],
         ['Hot Peppers', 'garden-hot-peppers.html'],
         ['Garden-to-Table Recipes', 'garden-to-table.html'],
         ['Home Canning', 'garden-canning.html']
@@ -80,11 +81,13 @@
         ['Hiking Out West', 'hiking-out-west.html'],
         ['Pennsylvania Weekend Itineraries', 'pa-weekend-trips.html'],
         ['Bed & Breakfast Getaways', 'bed-and-breakfasts.html'],
-        ['Motorcycles', 'motorcycles.html']
+        ['Motorcycles', 'motorcycles.html'],
+          ['Motorcycle Carry List', 'motorcycle-carry-list.html']
       ]],
       ['Fitness, gear & preparedness', [
         ['Exercise & Movement', 'exercise.html'],
         ['Printable Exercise Sheets', 'exercise-sheets.html'],
+        ['Life Hacks', 'life-hacks.html'],
         ['Emergency Preparedness', 'emergency-preparedness.html'],
         ['Theft Checklists', 'theft-checklists.html'],
         ['Everyday Carry', 'edc.html'],

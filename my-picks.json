@@ -1,0 +1,858 @@
+{
+  "_howTo": "Edit this file, then run: node build-my-picks.js. A pick appears on the public page only when its status is \"live\", trackingId is set, and at least one of its products has an ASIN. Use \"suggested\" for picks you have not confirmed and \"retired\" for picks you have dropped. source records where a pick came from: motorcycle-carry-list (already on that page), orders (found in your Amazon order mail) or suggestion. Your expected tracking ID is danreither-20; enter it once Amazon confirms it. taggedPages lists other pages whose Amazon links get your tracking ID, a (paid link) label and the disclosure when you build.",
+  "trackingId": "",
+  "lastReviewed": "",
+  "taggedPages": [
+    "motorcycle-carry-list.html"
+  ],
+  "categories": [
+    {
+      "id": "security-at-home",
+      "title": "Security at home",
+      "blurb": "Simple upgrades that make everyday accounts much harder to take over.",
+      "items": [
+        {
+          "name": "Yubico YubiKey 5 NFC",
+          "why": "A physical security key is the most reliable defense I know against phishing. It works over USB or a tap on your phone, and registering a spare means you are never locked out.",
+          "note": "",
+          "status": "suggested",
+          "source": "suggestion",
+          "context": "",
+          "lastChecked": "",
+          "products": [
+            {
+              "label": "Yubico YubiKey 5 NFC",
+              "asin": "",
+              "desc": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "study-and-career",
+      "title": "Certification study",
+      "blurb": "The references I reach for when preparing for an exam or helping others prepare.",
+      "items": [
+        {
+          "name": "ISC2 CISSP Official Study Guide (Sybex)",
+          "why": "The most complete single reference for all eight CISSP domains. It anchors the study sessions I lead with our ISC2 chapter, and it rewards a steady chapter-by-chapter pace.",
+          "note": "",
+          "status": "suggested",
+          "source": "suggestion",
+          "context": "",
+          "lastChecked": "",
+          "products": [
+            {
+              "label": "ISC2 CISSP Official Study Guide (Sybex)",
+              "asin": "",
+              "desc": ""
+            }
+          ]
+        },
+        {
+          "name": "ISC2 CISSP Official Practice Tests (Sybex)",
+          "why": "Domain-by-domain question sets that reveal exactly where to focus next. Pairing them with the study guide turns reading into real exam readiness.",
+          "note": "",
+          "status": "suggested",
+          "source": "suggestion",
+          "context": "",
+          "lastChecked": "",
+          "products": [
+            {
+              "label": "ISC2 CISSP Official Practice Tests (Sybex)",
+              "asin": "",
+              "desc": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "home-office",
+      "title": "Home office",
+      "blurb": "Small upgrades that make long days of calls easier.",
+      "items": [
+        {
+          "name": "Sarevile wireless headset with noise-canceling microphone",
+          "why": "A comfortable, lightweight headset with a microphone that keeps background noise out of the call, and a mute button right where your hand expects it.",
+          "note": "",
+          "status": "suggested",
+          "source": "orders",
+          "context": "",
+          "lastChecked": "",
+          "products": [
+            {
+              "label": "Sarevile wireless headset with noise-canceling microphone",
+              "asin": "",
+              "desc": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "power-and-resilience",
+      "title": "Power & resilience",
+      "blurb": "Keeping the essentials running when the grid does not.",
+      "items": [
+        {
+          "name": "BLUETTI Apex 300 home battery",
+          "why": "A serious home battery that can carry the boiler, refrigerator and freezer through an outage. Have a licensed electrician plan and install any connection to your home's wiring.",
+          "note": "Confirm you bought it and that it's sold on Amazon.",
+          "status": "suggested",
+          "source": "suggestion",
+          "context": "",
+          "lastChecked": "",
+          "products": [
+            {
+              "label": "BLUETTI Apex 300 home battery",
+              "asin": "",
+              "desc": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "garden-and-yard",
+      "title": "Garden & yard",
+      "blurb": "Gear that has earned its place in my garden.",
+      "items": [
+        {
+          "name": "Rain Bird Easy Fit drip faucet connection kit (FCKIT-1PK)",
+          "why": "The easiest way to start drip irrigation. The built-in pressure regulator and filter take the guesswork out of the first connection, and the beds stay evenly watered all summer.",
+          "note": "",
+          "status": "suggested",
+          "source": "orders",
+          "context": "",
+          "lastChecked": "",
+          "products": [
+            {
+              "label": "Rain Bird Easy Fit drip faucet connection kit (FCKIT-1PK)",
+              "asin": "",
+              "desc": ""
+            }
+          ]
+        },
+        {
+          "name": "Rain Bird 6-port free-flow manifold (MANIFRE6S)",
+          "why": "One spigot becomes six separate drip lines, so each bed gets exactly the water it needs.",
+          "note": "",
+          "status": "suggested",
+          "source": "orders",
+          "context": "",
+          "lastChecked": "",
+          "products": [
+            {
+              "label": "Rain Bird 6-port free-flow manifold (MANIFRE6S)",
+              "asin": "",
+              "desc": ""
+            }
+          ]
+        },
+        {
+          "name": "Fiberglass garden stakes, 3 ft (15-pack)",
+          "why": "Strong, light and rot-proof, these stakes keep tomatoes and young trees standing tall through summer storms, season after season.",
+          "note": "",
+          "status": "suggested",
+          "source": "orders",
+          "context": "",
+          "lastChecked": "",
+          "products": [
+            {
+              "label": "Fiberglass garden stakes, 3 ft (15-pack)",
+              "asin": "",
+              "desc": ""
+            }
+          ]
+        },
+        {
+          "name": "Maygrove 53-gallon dual-chamber compost tumbler",
+          "why": "Two chambers let one batch finish while the next one fills, and turning it takes seconds. It is a satisfying way to turn kitchen scraps into garden gold.",
+          "note": "",
+          "status": "suggested",
+          "source": "orders",
+          "context": "",
+          "lastChecked": "",
+          "products": [
+            {
+              "label": "Maygrove 53-gallon dual-chamber compost tumbler",
+              "asin": "",
+              "desc": ""
+            }
+          ]
+        },
+        {
+          "name": "LIANGLOME solar fence lights (8-pack)",
+          "why": "Warm, dusk-to-dawn light along the fence and deck with no wiring at all, and three color settings to match the mood.",
+          "note": "",
+          "status": "suggested",
+          "source": "orders",
+          "context": "",
+          "lastChecked": "",
+          "products": [
+            {
+              "label": "LIANGLOME solar fence lights (8-pack)",
+              "asin": "",
+              "desc": ""
+            }
+          ]
+        },
+        {
+          "name": "GYDZ solar lamp post light with pier mount",
+          "why": "A handsome, classic post light that charges itself by day and lights the path every evening, with no trenching or wiring.",
+          "note": "",
+          "status": "suggested",
+          "source": "orders",
+          "context": "",
+          "lastChecked": "",
+          "products": [
+            {
+              "label": "GYDZ solar lamp post light with pier mount",
+              "asin": "",
+              "desc": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "blurb": "Small things that keep our cats happy and healthy.",
+      "items": [
+        {
+          "name": "Stainless steel cat water fountain (108 oz)",
+          "why": "Stainless steel is easy to clean, the large reservoir means fewer refills, and it runs quietly. Our cats drink noticeably more from moving water.",
+          "note": "",
+          "status": "suggested",
+          "source": "orders",
+          "context": "",
+          "lastChecked": "",
+          "products": [
+            {
+              "label": "Stainless steel cat water fountain (108 oz)",
+              "asin": "",
+              "desc": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kitchen-and-grill",
+      "title": "Kitchen, coffee & grill",
+      "blurb": "Dependable tools behind a great morning cup and a well-cooked dinner.",
+      "items": [
+        {
+          "name": "AeroPress coffee maker",
+          "why": "Forgiving, fast and nearly unbreakable. It brews a rich, clean cup at home or on the road and cleans up in seconds.",
+          "note": "",
+          "status": "suggested",
+          "source": "suggestion",
+          "context": "",
+          "lastChecked": "",
+          "products": [
+            {
+              "label": "AeroPress coffee maker",
+              "asin": "",
+              "desc": ""
+            }
+          ]
+        },
+        {
+          "name": "ThermoWorks instant-read thermometer",
+          "why": "Fast, accurate readings are the single biggest step toward consistently great barbecue, and this is the thermometer I trust.",
+          "note": "Confirm which ThermoWorks model you use before adding the ASIN.",
+          "status": "suggested",
+          "source": "suggestion",
+          "context": "",
+          "lastChecked": "",
+          "products": [
+            {
+              "label": "ThermoWorks instant-read thermometer",
+              "asin": "",
+              "desc": ""
+            }
+          ]
+        },
+        {
+          "name": "Double-sided cutting board",
+          "why": "A sturdy, reversible board that gives you a fresh surface for produce and another for meat, which makes prep faster and cleaner.",
+          "note": "Your Nov 2024 order email shows only the start of its name, so confirm which board it is.",
+          "status": "suggested",
+          "source": "orders",
+          "context": "",
+          "lastChecked": "",
+          "products": [
+            {
+              "label": "Double-sided cutting board",
+              "asin": "",
+              "desc": ""
+            }
+          ]
+        },
+        {
+          "name": "FYY extra-large food warming mat",
+          "why": "Keeps a whole spread warm for gatherings and holiday meals, rolls up for storage, and has a timer so nothing overheats.",
+          "note": "You ordered two warming mats in June 2026; keep the one you kept.",
+          "status": "suggested",
+          "source": "orders",
+          "context": "",
+          "lastChecked": "",
+          "products": [
+            {
+              "label": "FYY extra-large food warming mat",
+              "asin": "",
+              "desc": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "riding-every-trip",
+      "title": "Motorcycle: every ride",
+      "blurb": "From my motorcycle carry list: enough to handle a flat, a dead battery, bad weather or an injury.",
+      "items": [
+        {
+          "name": "Bike-specific tool kit",
+          "why": "Most roadside problems are a loose fastener, lever or battery terminal, and each is a five-minute fix when the right size is in your saddlebag.",
+          "note": "",
+          "status": "live",
+          "source": "motorcycle-carry-list",
+          "context": "motorcycle-carry-list.html#tool-kit",
+          "lastChecked": "",
+          "products": [
+            {
+              "label": "CruzTOOLS RoadTech H3",
+              "asin": "B000WK3SWK",
+              "desc": "Fuller Harley-Davidson kit"
+            },
+            {
+              "label": "CruzTOOLS EconoKIT H2",
+              "asin": "B008K56C36",
+              "desc": "Smaller Harley-Davidson kit"
+            }
+          ]
+        },
+        {
+          "name": "Tire plug kit",
+          "why": "A nail in a tubeless tire can often be plugged with the wheel still on the bike, which turns a tow into a short stop.",
+          "note": "",
+          "status": "live",
+          "source": "motorcycle-carry-list",
+          "context": "motorcycle-carry-list.html#tire-plug-kit",
+          "lastChecked": "",
+          "products": [
+            {
+              "label": "Dynaplug Carbon Ultralite",
+              "asin": "B00UQPUZUE",
+              "desc": "Very small motorcycle plug tool"
+            },
+            {
+              "label": "Stop & Go 1075A Tire Plugger",
+              "asin": "B0BY9QPQYF",
+              "desc": "Mushroom-style plugs, 25 included"
+            }
+          ]
+        },
+        {
+          "name": "Portable tire inflator",
+          "why": "A plug is only half the repair. A compact inflator gets you back to proper pressure and safely on your way.",
+          "note": "",
+          "status": "live",
+          "source": "motorcycle-carry-list",
+          "context": "motorcycle-carry-list.html#tire-inflator",
+          "lastChecked": "",
+          "products": [
+            {
+              "label": "Fanttik X8",
+              "asin": "B0BGBZXRMY",
+              "desc": "Cordless, with digital display"
+            },
+            {
+              "label": "Airmoto Tire Inflator",
+              "asin": "B0D6Y1JZ11",
+              "desc": "Cordless, with digital gauge"
+            },
+            {
+              "label": "Slime 40001 Motorcycle Inflator",
+              "asin": "B000ET9SB4",
+              "desc": "12-volt, runs from the bike"
+            }
+          ]
+        },
+        {
+          "name": "Tire pressure gauge",
+          "why": "Correct pressure shapes how the bike handles, brakes and wears its tires, and a quick check before every ride is the easiest safety habit there is.",
+          "note": "",
+          "status": "live",
+          "source": "motorcycle-carry-list",
+          "context": "motorcycle-carry-list.html#tire-gauge",
+          "lastChecked": "",
+          "products": [
+            {
+              "label": "Accu-Gage S60XA",
+              "asin": "B0006O2SAK",
+              "desc": "Compact, with swivel angle chuck"
+            },
+            {
+              "label": "Accu-Gage RA60X",
+              "asin": "B002MQOXGW",
+              "desc": "Right-angle chuck on a hose"
+            }
+          ]
+        },
+        {
+          "name": "First aid and bleeding control",
+          "why": "If you or another rider is hurt, the first few minutes matter most. A compact trauma kit means you can help right away.",
+          "note": "",
+          "status": "live",
+          "source": "motorcycle-carry-list",
+          "context": "motorcycle-carry-list.html#trauma-first-aid",
+          "lastChecked": "",
+          "products": [
+            {
+              "label": "Adventure Medical Trauma Pak Pro",
+              "asin": "B0BQTHTPZS",
+              "desc": "Includes QuikClot and a tourniquet"
+            },
+            {
+              "label": "Adventure Medical Trauma Pak",
+              "asin": "B0CYF3R7N9",
+              "desc": "Smaller; no tourniquet"
+            },
+            {
+              "label": "North American Rescue C-A-T Gen 7",
+              "asin": "B0HLWRDDQ3",
+              "desc": "Tourniquet; check the seller, as fakes exist"
+            }
+          ]
+        },
+        {
+          "name": "Compact jump starter",
+          "why": "A dead battery far from home is a common way to lose a ride. A pocket-size jump starter gets you running again without waiting on anyone.",
+          "note": "",
+          "status": "live",
+          "source": "motorcycle-carry-list",
+          "context": "motorcycle-carry-list.html#jump-starter",
+          "lastChecked": "",
+          "products": [
+            {
+              "label": "NOCO Boost GB20",
+              "asin": "B015TKPT1A",
+              "desc": "500 A; the easier one to pack"
+            },
+            {
+              "label": "NOCO Boost GB40",
+              "asin": "B015TKUPIC",
+              "desc": "1000 A; larger, with more reserve"
+            }
+          ]
+        },
+        {
+          "name": "Headlamp",
+          "why": "Roadside repairs rarely happen in good light, and a headlamp leaves both hands free for the work.",
+          "note": "",
+          "status": "live",
+          "source": "motorcycle-carry-list",
+          "context": "motorcycle-carry-list.html#headlamp",
+          "lastChecked": "",
+          "products": [
+            {
+              "label": "Black Diamond Spot 400",
+              "asin": "B09NQK2581",
+              "desc": "Runs on AAA batteries"
+            },
+            {
+              "label": "Petzl Tikka",
+              "asin": "B0FDLSGR92",
+              "desc": "Light and simple"
+            }
+          ]
+        },
+        {
+          "name": "Fuses and wire connectors",
+          "why": "A blown fuse or loose connection can kill your lights or ignition. A few spares and reusable connectors usually put you back in business.",
+          "note": "",
+          "status": "live",
+          "source": "motorcycle-carry-list",
+          "context": "motorcycle-carry-list.html#electrical-repair",
+          "lastChecked": "",
+          "products": [
+            {
+              "label": "Posi-Tap Connector Kit",
+              "asin": "B009RPDOAM",
+              "desc": "Reusable connectors, no crimping"
+            },
+            {
+              "label": "Bussmann ATC Fuse Assortment",
+              "asin": "B004AHC322",
+              "desc": "42 fuses, 5 to 30 A"
+            }
+          ]
+        },
+        {
+          "name": "Tape, zip ties and threadlocker",
+          "why": "Tape, zip ties and threadlocker hold a surprising number of things together until you reach a proper repair.",
+          "note": "",
+          "status": "live",
+          "source": "motorcycle-carry-list",
+          "context": "motorcycle-carry-list.html#tape-ties-threadlocker",
+          "lastChecked": "",
+          "products": [
+            {
+              "label": "Rescue Tape",
+              "asin": "B004NCJ9NA",
+              "desc": "Self-fusing silicone, 1 in. x 12 ft"
+            },
+            {
+              "label": "Gardner Bender 4 in. Cable Ties",
+              "asin": "B000T9SDVU",
+              "desc": "UV-resistant black, 100-pack"
+            },
+            {
+              "label": "Loctite Threadlocker Blue 242",
+              "asin": "B000I1RSNS",
+              "desc": "6 ml removable formula"
+            }
+          ]
+        },
+        {
+          "name": "Rain suit",
+          "why": "Staying dry keeps you warm and focused, and that makes a long day in the saddle safer and far more enjoyable.",
+          "note": "",
+          "status": "live",
+          "source": "motorcycle-carry-list",
+          "context": "motorcycle-carry-list.html#rain-suit",
+          "lastChecked": "",
+          "products": [
+            {
+              "label": "Nelson-Rigg Stormrider",
+              "asin": "B0068ERNNE",
+              "desc": "Two-piece riding suit; choose your size"
+            },
+            {
+              "label": "FROGG TOGGS All-Sport",
+              "asin": "B0DGQKW3SV",
+              "desc": "Light general-purpose suit; choose your size"
+            }
+          ]
+        },
+        {
+          "name": "Documents and emergency card",
+          "why": "Registration, insurance and an emergency contact card belong with the bike, dry and easy to reach when you need them.",
+          "note": "",
+          "status": "live",
+          "source": "motorcycle-carry-list",
+          "context": "motorcycle-carry-list.html#document-pouch",
+          "lastChecked": "",
+          "products": [
+            {
+              "label": "aLOKSAK Waterproof Bags",
+              "asin": "B000BT80VG",
+              "desc": "Resealable, four assorted sizes"
+            },
+            {
+              "label": "Motorcycle Registration Tube",
+              "asin": "B0FKMF3HH5",
+              "desc": "Mounts on the bike for paper copies"
+            }
+          ]
+        },
+        {
+          "name": "Power bank and cable",
+          "why": "Your phone is your map, your light and your lifeline, so a charged spare is cheap insurance on every ride.",
+          "note": "",
+          "status": "live",
+          "source": "motorcycle-carry-list",
+          "context": "motorcycle-carry-list.html#power-bank",
+          "lastChecked": "",
+          "products": [
+            {
+              "label": "Anker Nano 10,000 mAh",
+              "asin": "B0C9CPK4GL",
+              "desc": "Built-in USB-C cable"
+            },
+            {
+              "label": "Anker Nano 5,000 mAh",
+              "asin": "B0C6XK77HJ",
+              "desc": "Pocket size, plugs straight in"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "riding-when-needed",
+      "title": "Motorcycle: when the ride calls for it",
+      "blurb": "From my motorcycle carry list: the extras worth adding for long trips, cold weather or remote roads.",
+      "items": [
+        {
+          "name": "Multi-tool",
+          "why": "One well-made multi-tool covers a surprising range of small fixes, from a loose mirror to a stubborn strap.",
+          "note": "",
+          "status": "live",
+          "source": "motorcycle-carry-list",
+          "context": "motorcycle-carry-list.html#multitool",
+          "lastChecked": "",
+          "products": [
+            {
+              "label": "Leatherman Wave+",
+              "asin": "B079MJBP21",
+              "desc": "18 tools"
+            },
+            {
+              "label": "Leatherman Sidekick",
+              "asin": "B005DI2QTC",
+              "desc": "Simpler, with spring-action pliers"
+            },
+            {
+              "label": "Gerber Suspension",
+              "asin": "B00Y5071Q2",
+              "desc": "Another full-size choice"
+            }
+          ]
+        },
+        {
+          "name": "High-visibility vest",
+          "why": "Being seen is half of staying safe, especially at dusk, in fog or when you are stopped on the shoulder.",
+          "note": "",
+          "status": "live",
+          "source": "motorcycle-carry-list",
+          "context": "motorcycle-carry-list.html#hi-vis-vest",
+          "lastChecked": "",
+          "products": [
+            {
+              "label": "MEKBOK Reflective Vest",
+              "asin": "B00GXNI9TM",
+              "desc": "Class 2, zip and pocket; choose your size"
+            },
+            {
+              "label": "A-SAFETY 7-Pocket Vest",
+              "asin": "B07ZQ59CXK",
+              "desc": "Zip front; check the size chart"
+            }
+          ]
+        },
+        {
+          "name": "Water or hydration pack",
+          "why": "Steady hydration keeps you sharp on long, warm rides, and a slim pack makes it effortless.",
+          "note": "",
+          "status": "live",
+          "source": "motorcycle-carry-list",
+          "context": "motorcycle-carry-list.html#hydration-pack",
+          "lastChecked": "",
+          "products": [
+            {
+              "label": "CamelBak Rogue",
+              "asin": "B0CSTXKY5J",
+              "desc": "85 oz, slim pack"
+            },
+            {
+              "label": "CamelBak Classic",
+              "asin": "B01N0TGRUK",
+              "desc": "Simple hydration pack"
+            }
+          ]
+        },
+        {
+          "name": "Disc lock with reminder cable",
+          "why": "A disc lock is a simple, strong theft deterrent, and the reminder cable keeps you from riding off with it still in place.",
+          "note": "",
+          "status": "live",
+          "source": "motorcycle-carry-list",
+          "context": "motorcycle-carry-list.html#disc-lock",
+          "lastChecked": "",
+          "products": [
+            {
+              "label": "Kryptonite Keeper 5-S2 (chrome)",
+              "asin": "B008GBRAVC",
+              "desc": "Small lock; confirm cable is included"
+            },
+            {
+              "label": "Kryptonite Keeper 5-S2 with cable",
+              "asin": "B0HMTTRGQ2",
+              "desc": "Reminder cable listed in the set"
+            }
+          ]
+        },
+        {
+          "name": "Ear plugs",
+          "why": "Wind noise wears you down and damages hearing over time. Good filtered plugs make every mile calmer.",
+          "note": "",
+          "status": "live",
+          "source": "motorcycle-carry-list",
+          "context": "motorcycle-carry-list.html#ear-plugs",
+          "lastChecked": "",
+          "products": [
+            {
+              "label": "Alpine MotoSafe Duo",
+              "asin": "B06Y29FZ1M",
+              "desc": "Two pairs with different filters"
+            },
+            {
+              "label": "Alpine MotoSafe Sport",
+              "asin": "B0GMQFG8BV",
+              "desc": "Single motorcycle set"
+            }
+          ]
+        },
+        {
+          "name": "Cargo straps or net",
+          "why": "Secure straps or a net keep a jacket, helmet or grocery run firmly on the bike instead of on the road.",
+          "note": "",
+          "status": "live",
+          "source": "motorcycle-carry-list",
+          "context": "motorcycle-carry-list.html#cargo-straps",
+          "lastChecked": "",
+          "products": [
+            {
+              "label": "ROK Straps, 42 in.",
+              "asin": "B0895ZZQGX",
+              "desc": "Adjustable stretch straps"
+            },
+            {
+              "label": "15 in. Cargo Net, 2-pack",
+              "asin": "B07DNF6THH",
+              "desc": "Six hooks; good for a helmet or jacket"
+            }
+          ]
+        },
+        {
+          "name": "Visor cleaner and cloth",
+          "why": "A clear visor is clear vision. A small cleaning kit removes bugs and haze in seconds.",
+          "note": "",
+          "status": "live",
+          "source": "motorcycle-carry-list",
+          "context": "motorcycle-carry-list.html#visor-care",
+          "lastChecked": "",
+          "products": [
+            {
+              "label": "Molecule Helmet Care Kit",
+              "asin": "B01LXGAWDQ",
+              "desc": "Cleaner, anti-fog and towels"
+            },
+            {
+              "label": "Liqui Moly Visor Cleaner",
+              "asin": "B07DG3B7YR",
+              "desc": "Travel-size spray"
+            }
+          ]
+        },
+        {
+          "name": "Kickstand puck",
+          "why": "Soft ground and hot asphalt can swallow a kickstand. A puck keeps the bike upright wherever you park.",
+          "note": "",
+          "status": "live",
+          "source": "motorcycle-carry-list",
+          "context": "motorcycle-carry-list.html#kickstand-puck",
+          "lastChecked": "",
+          "products": [
+            {
+              "label": "Badass Moto Kickstand Pad",
+              "asin": "B00KVO4RZY",
+              "desc": "Black, made in the USA"
+            },
+            {
+              "label": "Badass Moto Kickstand Pad, orange",
+              "asin": "B00Q5JRD00",
+              "desc": "Easier to spot in grass"
+            }
+          ]
+        },
+        {
+          "name": "Phone mount",
+          "why": "A secure mount keeps navigation in view without fumbling, and a damper protects your phone's camera from vibration.",
+          "note": "",
+          "status": "live",
+          "source": "motorcycle-carry-list",
+          "context": "motorcycle-carry-list.html#phone-mount",
+          "lastChecked": "",
+          "products": [
+            {
+              "label": "Quad Lock Handlebar Kit",
+              "asin": "B0D9XVJMNY",
+              "desc": "Damper and universal adaptor included"
+            },
+            {
+              "label": "Quad Lock Vibration Dampener",
+              "asin": "B08JGGDQSK",
+              "desc": "Add-on for Quad Lock mounts"
+            },
+            {
+              "label": "RAM X-Grip Handlebar Mount",
+              "asin": "B01N2Y6THT",
+              "desc": "Fits many phones; no damper listed"
+            }
+          ]
+        },
+        {
+          "name": "Neck gaiter",
+          "why": "A gaiter blocks sun, wind and cold, and it packs down to almost nothing.",
+          "note": "",
+          "status": "live",
+          "source": "motorcycle-carry-list",
+          "context": "motorcycle-carry-list.html#neck-gaiter",
+          "lastChecked": "",
+          "products": [
+            {
+              "label": "BUFF Original EcoStretch",
+              "asin": "B0CBQM96SX",
+              "desc": "Light, UPF 50 sun protection"
+            },
+            {
+              "label": "mjmoto Winter Neck Scarf",
+              "asin": "B0DG5G9YJ9",
+              "desc": "Longer cold-weather coverage"
+            }
+          ]
+        },
+        {
+          "name": "Heated gloves",
+          "why": "Warm hands are responsive hands. Heated gloves stretch the riding season well into the cold months.",
+          "note": "",
+          "status": "live",
+          "source": "motorcycle-carry-list",
+          "context": "motorcycle-carry-list.html#heated-gloves",
+          "lastChecked": "",
+          "products": [
+            {
+              "label": "Gerbing G4 Heated Gloves",
+              "asin": "B07V9PZ5NR",
+              "desc": "12-volt; choose your size"
+            },
+            {
+              "label": "Gerbing Hero Heated Gloves",
+              "asin": "B0CKV7FXNR",
+              "desc": "12-volt, knuckle protection; choose your size"
+            }
+          ]
+        },
+        {
+          "name": "Satellite messenger",
+          "why": "Where there is no cell signal, a satellite messenger can still call for help and let family follow your route.",
+          "note": "",
+          "status": "live",
+          "source": "motorcycle-carry-list",
+          "context": "motorcycle-carry-list.html#satellite-messenger",
+          "lastChecked": "",
+          "products": [
+            {
+              "label": "Garmin inReach Mini 2",
+              "asin": "B09PSKG7C3",
+              "desc": "Tiny, with SOS and tracking"
+            },
+            {
+              "label": "Garmin inReach Messenger",
+              "asin": "B0C4G7DVWY",
+              "desc": "Built around phone messaging"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

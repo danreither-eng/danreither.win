@@ -41,12 +41,48 @@ baseCrops.push(
   ['Comfrey','comfrey-leaves.jpg','https://commons.wikimedia.org/wiki/File:Starr-140518-0543-Symphytum_officinale-leaves-Hamana_Pl_Haiku-Maui_%2825149468781%29.jpg','CC BY 3.0 US','Forest & Kim Starr','https://creativecommons.org/licenses/by/3.0/us/'],
   ['Chamomile','chamomile-flowers.jpg','https://commons.wikimedia.org/wiki/File:Matricaria_recutita_0.1_R.jpg','Public domain','Rob Hille','']
 ].forEach(([name, img, page, lic, author, licenseUrl]) => Object.assign(baseCrops.find(c => c.n === name), {img: 'img-garden/' + img, page, lic, author, licenseUrl}));
+baseCrops.push(
+  {n:'Pineapple ground cherry',type:'Annual fruit',cat:'annual',season:'summer',desc:'Heirloom Physalis pruinosa with small golden fruit in papery husks and a sweet, pineapple-like flavor. Low, sprawling and well suited to our season.',plant:'Start seeds indoors in mid–late March. Harden off and transplant mid–late May, once frost danger has passed and the soil is warm.',harvest:'Gather fruit from the ground when the husk is dry and tan and the berry inside is golden, usually August until frost. Leave green fruit alone.',feed:'Compost and a soil test are usually enough. Too much nitrogen gives big plants and late fruit.',sun:'Full sun, warm, well-drained soil and about 1 in of water a week.',with:'Basil, parsley or other low herbs can share the bed edge if air can move around the plants.',avoid:'Do not eat unripe fruit, husks, leaves or stems; they contain nightshade toxins. Rotate away from tomatoes, peppers, eggplant and potatoes.',care:'Mulch with straw to keep dropped fruit clean and easy to find. Watch for hornworms, cutworms and potato beetles. Pick up all fallen fruit, because it self-seeds freely.',mature:'About 65–80 days from transplant',space:'18–24 in apart; more if left to sprawl',family:'Nightshade family',pm:[5],hm:[8,9,10],img:'img-garden/pineapple-ground-cherry.jpg',page:'https://commons.wikimedia.org/wiki/File:Kluse_-_Physalis_pruinosa_-_Ananaskirsche_05_ies.jpg',lic:'CC BY-SA 3.0',author:'Frank Vincentz',photoNote:'Shown with green, unripe husks.'},
+  {n:'Cape gooseberry',type:'Annual fruit',cat:'annual',season:'summer',desc:'Physalis peruviana, also called goldenberry: tangy, tropical orange fruit in a papery husk. A frost-tender perennial grown as an annual here. It needs a long season, so an early start matters.',plant:'Start seeds indoors from late February to early March. Harden off and transplant mid–late May, after frost, into the warmest spot you have.',harvest:'Pick when the husk is dry and the fruit is deep golden orange, from about late August or September until frost. Some fruit may not ripen in a short Pennsylvania season.',feed:'Go easy. Rutgers advises no fertilizer before or at planting, because feeding greatly reduces fruiting.',sun:'Full sun in a warm, wind-sheltered spot with well-drained soil. Keep moisture steady; plants stall in drought.',with:'Low herbs such as basil or parsley can grow at the bed edge, well clear of its wide spread.',avoid:'Do not eat unripe fruit, husks, leaves or stems; they contain nightshade toxins. Rotate away from tomatoes, peppers, eggplant and potatoes.',care:'Stake, cage or tie to a wire 3–4 ft high. Hand-pick potato beetles and hornworms. A large pot can be moved indoors ahead of frost to finish ripening.',mature:'About 90–120 days from transplant',space:'4–5 ft apart',family:'Nightshade family',pm:[5],hm:[9,10],img:'img-garden/cape-gooseberry.jpg',page:'https://commons.wikimedia.org/wiki/File:Golden_berries_-_Physalis_peruviana.jpg',lic:'CC BY-SA 4.0',author:'Ph0705'}
+);
+// Health notes shown on each crop card. Food facts, not medical claims; sources are linked in garden.html.
+const healthNotes = {
+  'Pineapple ground cherry': 'Provides niacin, vitamin C and some vitamin A. USDA lists ground cherries and cape gooseberries together: a cup of raw fruit has about 74 calories, 15 mg of vitamin C and 4 mg of niacin. Eat only fully ripe fruit.',
+  'Cape gooseberry': 'Provides niacin, vitamin C and orange carotenoids that the body turns into vitamin A. A cup of raw fruit has about 74 calories. It is often sold as a superfruit, but most research beyond basic nutrition is in labs and animals. Eat only fully ripe fruit.',
+  'Jersey asparagus': 'Low in calories, with vitamin K, folate and fiber.',
+  'Strawberries': 'A cup supplies most of a day’s vitamin C, plus fiber and manganese.',
+  'Blueberries': 'Provide fiber, vitamin K and anthocyanins, the blue pigments being studied for heart and blood vessel health.',
+  'San Marzano tomatoes': 'Provide lycopene, potassium and vitamin C. Cooking them into sauce with a little oil makes the lycopene easier to absorb.',
+  'Grape tomatoes': 'A low-calorie snack with vitamin C, potassium and lycopene.',
+  'Slicing tomatoes (Big Boy and others)': 'Provide vitamin C, potassium and lycopene, with few calories and plenty of water.',
+  'Pickling cucumbers': 'Mostly water and very low in calories, with a little vitamin K in the skin. Pickles can be high in sodium.',
+  'Brussels sprouts': 'Rich in vitamins K and C, with a good amount of fiber.',
+  'Broccoli': 'Rich in vitamins C and K, with folate and fiber. Light steaming keeps more vitamin C than boiling.',
+  'Cauliflower': 'Low in calories and a good source of vitamin C, with some vitamin K, folate and fiber.',
+  'Onions': 'Provide quercetin, a plant antioxidant, and prebiotic fiber that feeds gut bacteria.',
+  'Garlic': 'Adds flavor without salt. Studies of garlic supplements suggest small improvements in cholesterol and blood pressure. Large amounts may raise bleeding risk, especially with blood thinners.',
+  'Basil': 'Fresh leaves add vitamin K and flavor without salt.',
+  'Parsley': 'Very rich in vitamin K, with vitamins C and A. A few tablespoons make a real contribution.',
+  'Dill': 'Adds flavor without salt, plus small amounts of vitamins A and C.',
+  'Thyme': 'Adds flavor without salt. Cooking amounts supply only small amounts of nutrients.',
+  'Oregano': 'Adds flavor without salt and contains antioxidant plant compounds. Cooking amounts are small.',
+  'Rosemary': 'Adds flavor without salt and contains antioxidants such as rosmarinic acid. Cooking amounts are small.',
+  'Chives': 'Provide vitamin K, with small amounts of vitamins A and C.',
+  'Sage': 'Adds flavor without salt, plus some vitamin K. Keep to cooking amounts; concentrated sage oil can be toxic.',
+  'Eggplant': 'Low in calories, with fiber. The purple skin contains anthocyanins. It soaks up oil, so roast or grill it for a lighter dish.',
+  'Radishes': 'Very low in calories, with some vitamin C.',
+  'Red beets': 'Provide folate, fiber and natural nitrates, which may modestly lower blood pressure. They are high in oxalates, which matters if you form kidney stones, and can turn urine pink.',
+  'Comfrey': 'None as a food. Do not eat it or drink it as tea; it can seriously damage the liver. Grow it for mulch and pollinators.',
+  'Chamomile': 'A caffeine-free tea many people find relaxing, though evidence for health benefits is limited. It can interact with warfarin and other medicines, and may trigger ragweed allergies.'
+};
+baseCrops.forEach(c => { c.health = healthNotes[c.n]; });
 // Seed-starting details per crop. Dates assume a May 5 last frost; keep them in step with each crop's `plant` text.
 // how: 'in' start indoors, 'out' sow in the garden, 'no' better from plants, crowns or cloves. o: sort order (month.day).
 const seedGuide = {
   'Onions': {how:'in',o:2.10,sow:'Feb 10–24 (10–12 weeks before last frost)',depth:'¼ in',temp:'65–75°F',days:'7–14',out:'Late March–April',tip:'Pick long-day varieties for Pennsylvania. Trim tops to 4–5 in if they flop. Buy fresh seed every year.'},
   'Rosemary': {how:'in',o:2.11,sow:'Feb 10–24 (10–12 weeks)',depth:'Surface; barely cover, needs light',temp:'65–70°F',days:'14–21 or more',out:'Mid–late May',tip:'Slow, with low germination, so sow extra. A nursery plant or cutting is much easier.'},
   'Eggplant': {how:'in',o:2.24,sow:'Feb 24–Mar 10 (8–10 weeks)',depth:'¼ in',temp:'80–85°F',days:'7–14',out:'Late May–early June',tip:'Use a heat mat. Pot up once so growth never stalls.'},
+  'Cape gooseberry': {how:'in',o:2.245,sow:'Feb 24–Mar 10 (8–10 weeks)',depth:'⅛–¼ in',temp:'75–85°F',days:'14–21',out:'Mid–late May',tip:'Use a heat mat and be patient. The packet gives 6–8 weeks for most crops, but this one is slow, so start early.'},
   'Parsley': {how:'in',o:2.25,sow:'Feb 24–Mar 10 (8–10 weeks)',depth:'¼ in',temp:'about 70°F',days:'14–28',out:'April, once hardened off',tip:'Soak seed overnight and be patient. You can also sow outdoors in March–April.'},
   'Thyme': {how:'in',o:2.26,sow:'Feb 24–Mar 10 (8–10 weeks)',depth:'Surface; needs light',temp:'about 70°F',days:'14–21',out:'Mid-May',tip:'Seed is tiny. Sow a pinch per cell and water from below.'},
   'Oregano': {how:'in',o:2.27,sow:'Feb 24–Mar 10 (8–10 weeks)',depth:'Surface; needs light',temp:'60–70°F',days:'7–14',out:'Mid-May',tip:'Flavor varies from seed. Buy or divide a plant you have tasted if flavor matters most.'},
@@ -55,6 +91,7 @@ const seedGuide = {
   'San Marzano tomatoes': {how:'in',o:3.10,sow:'Mar 10–24 (6–8 weeks)',depth:'¼ in',temp:'70–80°F',days:'5–10',out:'Mid–late May',tip:'Pot up when true leaves appear and bury the stem deeper each time. Starting earlier gives leggy plants.'},
   'Grape tomatoes': {how:'in',o:3.11,sow:'Mar 10–24 (6–8 weeks)',depth:'¼ in',temp:'70–80°F',days:'5–10',out:'Mid–late May',tip:'Very productive, so 2–3 plants are plenty for most homes. Pot up deep.'},
   'Slicing tomatoes (Big Boy and others)': {how:'in',o:3.12,sow:'Mar 10–24 (6–8 weeks)',depth:'¼ in',temp:'70–80°F',days:'5–10',out:'Mid–late May',tip:'Label every cell. Big Boy is a hybrid, so buy seed rather than saving it; Brandywine can be saved.'},
+  'Pineapple ground cherry': {how:'in',o:3.17,sow:'Mar 17–31 (5–7 weeks)',depth:'⅛–¼ in',temp:'75–85°F',days:'7–21',out:'Mid–late May, once soil is warm',tip:'Use a heat mat. Four to six plants are plenty to start with, so save the rest of the packet.'},
   'Broccoli': {how:'in',o:3.13,sow:'Spring: Mar 10–24. Fall: June–July',depth:'¼–½ in',temp:'65–75°F',days:'4–10',out:'Spring: April. Fall: July–August',tip:'Grow seedlings cool and bright. Set them out while young, at 4–6 weeks.'},
   'Basil': {how:'in',o:3.24,sow:'Mar 24–Apr 7 (4–6 weeks)',depth:'⅛–¼ in',temp:'70–75°F',days:'5–10',out:'Mid–late May',tip:'Pinch above the second set of leaves. Hates cold, so do not rush it outside.'},
   'Hot peppers': {how:'in',o:3.20,sow:'Mid–late March (about 8 weeks before planting out)',depth:'¼ in',temp:'80–85°F',days:'7–21; superhots can take longer',out:'Mid–late May, nights above 50°F',tip:'Use a heat mat. Start superhots 2–4 weeks sooner.',guide:'garden-hot-peppers.html'},
@@ -87,7 +124,7 @@ const seedMonths = {
   'Onions': {i:[2],t:[3,4]}, 'Rosemary': {i:[2],t:[5]}, 'Eggplant': {i:[2,3],t:[5,6]}, 'Parsley': {i:[2,3],d:[3,4],t:[4]},
   'Thyme': {i:[2,3],t:[5]}, 'Oregano': {i:[2,3],t:[5]}, 'Chives': {i:[2,3],t:[4]}, 'Sage': {i:[2,3],t:[5]},
   'San Marzano tomatoes': {i:[3],t:[5]}, 'Grape tomatoes': {i:[3],t:[5]}, 'Slicing tomatoes (Big Boy and others)': {i:[3],t:[5]},
-  'Broccoli': {i:[3,6,7],t:[4,7,8]}, 'Hot peppers': {i:[3],t:[5]}, 'Basil': {i:[3,4],d:[5,6],t:[5]},
+  'Broccoli': {i:[3,6,7],t:[4,7,8]}, 'Hot peppers': {i:[3],t:[5]}, 'Cape gooseberry': {i:[2,3],t:[5]}, 'Pineapple ground cherry': {i:[3],t:[5]}, 'Basil': {i:[3,4],d:[5,6],t:[5]},
   'Brussels sprouts': {i:[5,6],t:[6,7]}, 'Cauliflower': {i:[5,6],t:[7,8]},
   'Radishes': {d:[3,4,8,9]}, 'Red beets': {d:[4,5,7,8]}, 'Dill': {d:[4,5,6]}, 'Chamomile': {i:[3],d:[4,5],t:[5]},
   'Pickling cucumbers': {i:[5],d:[5,6],t:[5,6]},
@@ -110,7 +147,7 @@ function renderSeedChart() {
     Object.entries(seedGuide).filter(([, s]) => s.how === how).sort((a, b) => a[1].o - b[1].o).map(([name, s]) =>
       `<tr><th scope="row">${s.guide ? `<a href="${esc(s.guide)}">${esc(name)}</a>` : esc(name)}</th>${[s.sow, s.depth, s.temp, s.days, s.out, s.tip].map(v => `<td>${esc(v)}</td>`).join('')}</tr>`).join('')).join('');
 }
-const typeLabel = c => c.cat === 'perennial' ? 'Permanent planting' : c.cat === 'herb' ? 'Herb' : 'Annual vegetable';
+const typeLabel = c => c.type ? c.type : c.cat === 'perennial' ? 'Permanent planting' : c.cat === 'herb' ? 'Herb' : 'Annual vegetable';
 const seasonLabel = c => c.season === 'spring' ? 'Spring planting' : c.season === 'fall' ? 'Fall planting' : 'Warm-season planting';
 const MN = ['J','F','M','A','M','J','J','A','S','O','N','D'];
 const row = (icon, label, v) => v ? `<tr><th scope="row"><span class="ic">${icon}</span>${label}</th><td>${esc(v)}</td></tr>` : '';
@@ -126,6 +163,7 @@ ${cal(c)}
 <table class="spec"><tbody>
 ${row('&#x1F331;', 'When to plant', c.plant)}${row('&#x1FAB4;', 'From seed', seedText(c))}${row('&#x1F9FA;', 'When to harvest', c.harvest)}${row('&#x1F9EA;', 'Best fertilizer', c.feed)}${row('&#x2600;&#xFE0F;', 'Site and soil', c.sun)}${row('&#x1F91D;', 'Good partners', c.with)}${row('&#x26D4;', 'Keep away / avoid', c.avoid)}${row('&#x1F527;', 'Ongoing care', c.care)}${row('&#x1F9EC;', 'Plant family', c.family)}
 </tbody></table>
+${c.health ? `<section class="plant-health"><h4><span aria-hidden="true">&#x1F49A;</span> Health benefits</h4><p>${esc(c.health)}</p></section>` : ''}
 ${c.guide ? `<p><a class="btn btn-secondary" href="${esc(c.guide)}">${esc(c.guideText)}</a></p>` : ''}
 <details><summary>My notes for this crop</summary><textarea class="crop-note" data-key="${esc(c.n)}" placeholder="Variety, bed location, planting date, fertilizer used, yield, pests, what to change next year"></textarea></details>${credit}</div></article>`;
 }
