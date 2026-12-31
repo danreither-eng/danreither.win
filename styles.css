@@ -2000,9 +2000,7 @@ section[id] {
 .site-nav-ready .logo-text { position: static; width: auto; height: auto; overflow: visible; clip-path: none; white-space: nowrap; }
 .site-nav-ready .site-nav-menu > summary, .site-nav-ready .site-search > summary { font-size: .875rem; gap: .4rem; padding: .45rem .7rem; }
 .site-nav-local { display: block; margin-bottom: .6rem; }
-.site-quick-links { display: flex; align-items: center; justify-content: safe center; gap: .35rem; overflow-x: auto; padding: .35rem 0 0; border-top: 1px solid var(--border); scrollbar-width: thin; scrollbar-color: var(--border-light) transparent; }
-.site-quick-links::-webkit-scrollbar { height: 3px; }
-.site-quick-links::-webkit-scrollbar-thumb { border-radius: 3px; background: var(--border-light); }
+.site-quick-links { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: .1rem .35rem; padding: .35rem 0 0; border-top: 1px solid var(--border); }
 .site-quick-links a { flex: 0 0 auto; padding: .3rem .6rem; border-radius: .45rem; color: var(--text-muted); font-size: .8rem; font-weight: 600; text-decoration: none; white-space: nowrap; }
 .site-quick-links a:hover, .site-quick-links a[aria-current="page"] { background: var(--surface-hover); color: var(--accent-bright); }
 .site-quick-links a:focus-visible { outline: 2px solid var(--accent-bright); outline-offset: 2px; }
@@ -2013,5 +2011,14 @@ section[id] {
   .site-nav-ready .header-inner > .logo { font-size: .95rem; gap: .25rem; }
   .site-nav-ready .header-inner > .logo .logo-icon { font-size: 1.1rem; }
   .site-nav-ready .site-nav-menu > summary, .site-nav-ready .site-search > summary { gap: .25rem; padding: .45rem; font-size: .8rem; }
-  .site-quick-links { justify-content: flex-start; }
+}
+@media (max-width: 1100px) {
+  .site-quick-links { gap: .1rem .15rem; }
+  .site-quick-links a { padding: .3rem .4rem; }
+}
+@media (max-width: 960px) { html { scroll-padding-top: 1.5rem; } }
+@media (max-width: 600px) {
+  html { scroll-padding-top: 3.5rem; }
+  .site-quick-links { gap: 0 .1rem; padding-top: .25rem; }
+  .site-quick-links a { padding: .22rem .35rem; font-size: .75rem; }
 }
