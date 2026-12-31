@@ -1,6 +1,6 @@
 {
-  "_howTo": "Edit this file, then run: node build-my-picks.js. A pick appears on the public page only when its status is \"live\", trackingId is set, and at least one of its products has an ASIN. Use \"suggested\" for picks you have not confirmed and \"retired\" for picks you have dropped. source records where a pick came from: motorcycle-carry-list (already on that page), orders (found in your Amazon order mail) or suggestion. Your expected tracking ID is danreither-20; enter it once Amazon confirms it. Once trackingId is set, every amazon.com link on every page of the site gets your tracking ID, a (paid link) label and the Associates disclosure each time the build runs, including links added later.",
-  "trackingId": "",
+  "_howTo": "Edit this file, then run: node build-my-picks.js. A pick appears on the public page only when its status is \"live\", trackingId is set, and at least one of its products has an ASIN. Use \"suggested\" for picks you have not confirmed and \"retired\" for picks you have dropped. source records where a pick came from: motorcycle-carry-list (already on that page), orders (found in your Amazon order mail) or suggestion. Once trackingId is set, every amazon.com link on every page of the site gets your tracking ID, a (paid link) label and the Associates disclosure each time the build runs, including links added later. image is optional: use only photos you took or freely licensed photos, saved in the repository and credited in image.credit; Amazon's own product photos may only be shown through its Creators API and must not be saved.",
+  "trackingId": "danreither-20",
   "lastReviewed": "",
   "categories": [
     {
@@ -10,7 +10,7 @@
       "items": [
         {
           "name": "Yubico YubiKey 5 NFC",
-          "why": "A physical security key is the most reliable defense I know against phishing. It works over USB or a tap on your phone, and registering a spare means you are never locked out.",
+          "why": "A physical security key is the most reliable defense I know against phishing, because it simply will not sign in to a fake site. It works over USB or a tap on your phone, and registering a spare means you are never locked out.",
           "note": "",
           "status": "suggested",
           "source": "suggestion",
@@ -22,7 +22,8 @@
               "asin": "",
               "desc": ""
             }
-          ]
+          ],
+          "image": null
         }
       ]
     },
@@ -33,7 +34,7 @@
       "items": [
         {
           "name": "ISC2 CISSP Official Study Guide (Sybex)",
-          "why": "The most complete single reference for all eight CISSP domains. It anchors the study sessions I lead with our ISC2 chapter, and it rewards a steady chapter-by-chapter pace.",
+          "why": "The most complete single reference for all eight CISSP domains, and the backbone of the study sessions I lead with our ISC2 chapter. It rewards a steady, chapter-by-chapter pace.",
           "note": "",
           "status": "suggested",
           "source": "suggestion",
@@ -45,11 +46,12 @@
               "asin": "",
               "desc": ""
             }
-          ]
+          ],
+          "image": null
         },
         {
           "name": "ISC2 CISSP Official Practice Tests (Sybex)",
-          "why": "Domain-by-domain question sets that reveal exactly where to focus next. Pairing them with the study guide turns reading into real exam readiness.",
+          "why": "Domain-by-domain question sets that show exactly where to focus next. Paired with the study guide, they turn reading into genuine exam readiness.",
           "note": "",
           "status": "suggested",
           "source": "suggestion",
@@ -61,7 +63,8 @@
               "asin": "",
               "desc": ""
             }
-          ]
+          ],
+          "image": null
         }
       ]
     },
@@ -72,7 +75,7 @@
       "items": [
         {
           "name": "Sarevile wireless headset with noise-canceling microphone",
-          "why": "A comfortable, lightweight headset with a microphone that keeps background noise out of the call, and a mute button right where your hand expects it.",
+          "why": "A comfortable, lightweight headset with a microphone that keeps background noise out of the call. The mute button sits right where your hand expects it, which makes back-to-back meetings far easier.",
           "note": "",
           "status": "suggested",
           "source": "orders",
@@ -84,7 +87,8 @@
               "asin": "",
               "desc": ""
             }
-          ]
+          ],
+          "image": null
         }
       ]
     },
@@ -95,7 +99,7 @@
       "items": [
         {
           "name": "BLUETTI Apex 300 home battery",
-          "why": "A serious home battery that can carry the boiler, refrigerator and freezer through an outage. Have a licensed electrician plan and install any connection to your home's wiring.",
+          "why": "A serious home battery that can carry essentials like a boiler, refrigerator and freezer through an outage. Have a licensed electrician plan and install any connection to your home's wiring.",
           "note": "Confirm you bought it and that it's sold on Amazon.",
           "status": "suggested",
           "source": "suggestion",
@@ -107,7 +111,8 @@
               "asin": "",
               "desc": ""
             }
-          ]
+          ],
+          "image": null
         }
       ]
     },
@@ -118,7 +123,7 @@
       "items": [
         {
           "name": "Rain Bird Easy Fit drip faucet connection kit (FCKIT-1PK)",
-          "why": "The easiest way to start drip irrigation. The built-in pressure regulator and filter take the guesswork out of the first connection, and the beds stay evenly watered all summer.",
+          "why": "The easiest way to begin drip irrigation. The built-in pressure regulator and filter take the guesswork out of the first connection, and the beds stay evenly watered all summer.",
           "note": "",
           "status": "suggested",
           "source": "orders",
@@ -130,11 +135,12 @@
               "asin": "",
               "desc": ""
             }
-          ]
+          ],
+          "image": null
         },
         {
           "name": "Rain Bird 6-port free-flow manifold (MANIFRE6S)",
-          "why": "One spigot becomes six separate drip lines, so each bed gets exactly the water it needs.",
+          "why": "One spigot becomes six independent drip lines, so each bed receives exactly the water it needs. It is a tidy, reliable heart for a small irrigation system.",
           "note": "",
           "status": "suggested",
           "source": "orders",
@@ -146,11 +152,12 @@
               "asin": "",
               "desc": ""
             }
-          ]
+          ],
+          "image": null
         },
         {
           "name": "Fiberglass garden stakes, 3 ft (15-pack)",
-          "why": "Strong, light and rot-proof, these stakes keep tomatoes and young trees standing tall through summer storms, season after season.",
+          "why": "Strong, light and rot-proof, these stakes keep tomatoes and young trees standing tall through summer storms. Unlike wood, they last season after season.",
           "note": "",
           "status": "suggested",
           "source": "orders",
@@ -162,11 +169,12 @@
               "asin": "",
               "desc": ""
             }
-          ]
+          ],
+          "image": null
         },
         {
           "name": "Maygrove 53-gallon dual-chamber compost tumbler",
-          "why": "Two chambers let one batch finish while the next one fills, and turning it takes seconds. It is a satisfying way to turn kitchen scraps into garden gold.",
+          "why": "Two chambers let one batch finish while the next one fills, and a full turn takes only seconds. It is a satisfying way to turn kitchen scraps into rich garden compost.",
           "note": "",
           "status": "suggested",
           "source": "orders",
@@ -178,11 +186,12 @@
               "asin": "",
               "desc": ""
             }
-          ]
+          ],
+          "image": null
         },
         {
           "name": "LIANGLOME solar fence lights (8-pack)",
-          "why": "Warm, dusk-to-dawn light along the fence and deck with no wiring at all, and three color settings to match the mood.",
+          "why": "Warm, dusk-to-dawn light along the fence and deck with no wiring at all. Three color settings let you match the mood of the yard.",
           "note": "",
           "status": "suggested",
           "source": "orders",
@@ -194,11 +203,12 @@
               "asin": "",
               "desc": ""
             }
-          ]
+          ],
+          "image": null
         },
         {
           "name": "GYDZ solar lamp post light with pier mount",
-          "why": "A handsome, classic post light that charges itself by day and lights the path every evening, with no trenching or wiring.",
+          "why": "A handsome, classic post light that charges itself by day and lights the path every evening. The pier mount means no trenching and no wiring.",
           "note": "",
           "status": "suggested",
           "source": "orders",
@@ -210,7 +220,8 @@
               "asin": "",
               "desc": ""
             }
-          ]
+          ],
+          "image": null
         }
       ]
     },
@@ -221,7 +232,7 @@
       "items": [
         {
           "name": "Stainless steel cat water fountain (108 oz)",
-          "why": "Stainless steel is easy to clean, the large reservoir means fewer refills, and it runs quietly. Our cats drink noticeably more from moving water.",
+          "why": "Stainless steel is easy to keep clean, the large reservoir means fewer refills, and it runs quietly. Our cats drink noticeably more from moving water.",
           "note": "",
           "status": "suggested",
           "source": "orders",
@@ -233,7 +244,8 @@
               "asin": "",
               "desc": ""
             }
-          ]
+          ],
+          "image": null
         }
       ]
     },
@@ -244,7 +256,7 @@
       "items": [
         {
           "name": "AeroPress coffee maker",
-          "why": "Forgiving, fast and nearly unbreakable. It brews a rich, clean cup at home or on the road and cleans up in seconds.",
+          "why": "Forgiving, fast and nearly unbreakable, it brews a rich, clean cup at home or on the road. Cleanup takes seconds.",
           "note": "",
           "status": "suggested",
           "source": "suggestion",
@@ -256,11 +268,12 @@
               "asin": "",
               "desc": ""
             }
-          ]
+          ],
+          "image": null
         },
         {
           "name": "ThermoWorks instant-read thermometer",
-          "why": "Fast, accurate readings are the single biggest step toward consistently great barbecue, and this is the thermometer I trust.",
+          "why": "Fast, accurate readings are the single biggest step toward consistently great barbecue. This is the thermometer I trust to tell me exactly when dinner is ready.",
           "note": "Confirm which ThermoWorks model you use before adding the ASIN.",
           "status": "suggested",
           "source": "suggestion",
@@ -272,11 +285,12 @@
               "asin": "",
               "desc": ""
             }
-          ]
+          ],
+          "image": null
         },
         {
           "name": "Double-sided cutting board",
-          "why": "A sturdy, reversible board that gives you a fresh surface for produce and another for meat, which makes prep faster and cleaner.",
+          "why": "A sturdy, reversible board gives you one surface for produce and another for meat. Prep is faster, cleaner and more organized.",
           "note": "Your Nov 2024 order email shows only the start of its name, so confirm which board it is.",
           "status": "suggested",
           "source": "orders",
@@ -288,11 +302,12 @@
               "asin": "",
               "desc": ""
             }
-          ]
+          ],
+          "image": null
         },
         {
           "name": "FYY extra-large food warming mat",
-          "why": "Keeps a whole spread warm for gatherings and holiday meals, rolls up for storage, and has a timer so nothing overheats.",
+          "why": "It keeps an entire spread warm for gatherings and holiday meals, then rolls up for compact storage. The built-in timer means nothing overheats.",
           "note": "You ordered two warming mats in June 2026; keep the one you kept.",
           "status": "suggested",
           "source": "orders",
@@ -304,7 +319,8 @@
               "asin": "",
               "desc": ""
             }
-          ]
+          ],
+          "image": null
         }
       ]
     },
@@ -315,7 +331,7 @@
       "items": [
         {
           "name": "Bike-specific tool kit",
-          "why": "Most roadside problems are a loose fastener, lever or battery terminal, and each is a five-minute fix when the right size is in your saddlebag.",
+          "why": "Most roadside problems come down to a loose fastener, lever or battery terminal, and each becomes a five-minute fix when the right size is in your saddlebag. Choose a kit matched to your bike, then prove it by doing one basic service using nothing else.",
           "note": "",
           "status": "live",
           "source": "motorcycle-carry-list",
@@ -332,11 +348,23 @@
               "asin": "B008K56C36",
               "desc": "Smaller Harley-Davidson kit"
             }
-          ]
+          ],
+          "image": {
+            "src": "img-motorcycle-carry/tool-kit.jpg",
+            "alt": "Set of combination wrenches in an open tool drawer",
+            "kind": "photo",
+            "credit": {
+              "author": "cottonbro studio",
+              "site": "Pexels",
+              "url": "https://www.pexels.com/photo/photo-of-a-combination-wrench-set-7541355/",
+              "license": "Pexels License",
+              "licenseUrl": "https://www.pexels.com/license/"
+            }
+          }
         },
         {
           "name": "Tire plug kit",
-          "why": "A nail in a tubeless tire can often be plugged with the wheel still on the bike, which turns a tow into a short stop.",
+          "why": "A nail in a tubeless tire can often be plugged with the wheel still on the bike, turning a tow into a short roadside stop. Treat the plug as a temporary repair and replace the tire promptly.",
           "note": "",
           "status": "live",
           "source": "motorcycle-carry-list",
@@ -353,11 +381,23 @@
               "asin": "B0BY9QPQYF",
               "desc": "Mushroom-style plugs, 25 included"
             }
-          ]
+          ],
+          "image": {
+            "src": "img-motorcycle-carry/tire-plug-kit.jpg",
+            "alt": "Two packaged tubeless tire repair kits with rope plugs and a plug tool",
+            "kind": "photo",
+            "credit": {
+              "author": "Richard Masoner / Cyclelicious",
+              "site": "Wikimedia Commons",
+              "url": "https://commons.wikimedia.org/wiki/File:Tubeless_tire_plug_kit_from_Slime_-_02.jpg",
+              "license": "CC BY-SA 2.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+            }
+          }
         },
         {
           "name": "Portable tire inflator",
-          "why": "A plug is only half the repair. A compact inflator gets you back to proper pressure and safely on your way.",
+          "why": "A plug is only half the repair. A compact inflator restores proper pressure in minutes so you can ride on with confidence.",
           "note": "",
           "status": "live",
           "source": "motorcycle-carry-list",
@@ -379,11 +419,23 @@
               "asin": "B000ET9SB4",
               "desc": "12-volt, runs from the bike"
             }
-          ]
+          ],
+          "image": {
+            "src": "img-motorcycle-carry/tire-inflator.jpg",
+            "alt": "Portable air pump inflating a motorcycle tire",
+            "kind": "photo",
+            "credit": {
+              "author": "Srattha Nualsate",
+              "site": "Pexels",
+              "url": "https://www.pexels.com/photo/close-up-of-bike-tire-and-pump-12996982/",
+              "license": "Pexels License",
+              "licenseUrl": "https://www.pexels.com/license/"
+            }
+          }
         },
         {
           "name": "Tire pressure gauge",
-          "why": "Correct pressure shapes how the bike handles, brakes and wears its tires, and a quick check before every ride is the easiest safety habit there is.",
+          "why": "Correct pressure shapes how the bike handles, brakes and wears its tires. A quick check before each ride is the simplest safety habit I know, and an accurate gauge makes it effortless.",
           "note": "",
           "status": "live",
           "source": "motorcycle-carry-list",
@@ -400,11 +452,23 @@
               "asin": "B002MQOXGW",
               "desc": "Right-angle chuck on a hose"
             }
-          ]
+          ],
+          "image": {
+            "src": "img-motorcycle-carry/tire-gauge.svg",
+            "alt": "Round dial tire pressure gauge with an angled brass chuck",
+            "kind": "illustration",
+            "credit": {
+              "author": "Original illustration for this site",
+              "site": "",
+              "url": "",
+              "license": "",
+              "licenseUrl": ""
+            }
+          }
         },
         {
           "name": "First aid and bleeding control",
-          "why": "If you or another rider is hurt, the first few minutes matter most. A compact trauma kit means you can help right away.",
+          "why": "If you or another rider is hurt, the first few minutes matter most. A compact trauma kit, and the training to use it, lets you help immediately instead of waiting.",
           "note": "",
           "status": "live",
           "source": "motorcycle-carry-list",
@@ -426,11 +490,23 @@
               "asin": "B0HLWRDDQ3",
               "desc": "Tourniquet; check the seller, as fakes exist"
             }
-          ]
+          ],
+          "image": {
+            "src": "img-motorcycle-carry/trauma-first-aid.jpg",
+            "alt": "Red first aid bag beside a stethoscope",
+            "kind": "photo",
+            "credit": {
+              "author": "Roger Brown",
+              "site": "Pexels",
+              "url": "https://www.pexels.com/photo/first-aid-kit-on-white-background-5149759/",
+              "license": "Pexels License",
+              "licenseUrl": "https://www.pexels.com/license/"
+            }
+          }
         },
         {
           "name": "Compact jump starter",
-          "why": "A dead battery far from home is a common way to lose a ride. A pocket-size jump starter gets you running again without waiting on anyone.",
+          "why": "A dead battery far from home is one of the most common ways to lose a ride. A pocket-size jump starter brings the bike back to life without waiting on anyone.",
           "note": "",
           "status": "live",
           "source": "motorcycle-carry-list",
@@ -447,11 +523,23 @@
               "asin": "B015TKUPIC",
               "desc": "1000 A; larger, with more reserve"
             }
-          ]
+          ],
+          "image": {
+            "src": "img-motorcycle-carry/jump-starter.svg",
+            "alt": "Compact lithium jump starter with red and black clamps",
+            "kind": "illustration",
+            "credit": {
+              "author": "Original illustration for this site",
+              "site": "",
+              "url": "",
+              "license": "",
+              "licenseUrl": ""
+            }
+          }
         },
         {
           "name": "Headlamp",
-          "why": "Roadside repairs rarely happen in good light, and a headlamp leaves both hands free for the work.",
+          "why": "Roadside repairs rarely happen in good light. A headlamp puts the light exactly where you are looking and leaves both hands free for the work.",
           "note": "",
           "status": "live",
           "source": "motorcycle-carry-list",
@@ -468,11 +556,23 @@
               "asin": "B0FDLSGR92",
               "desc": "Light and simple"
             }
-          ]
+          ],
+          "image": {
+            "src": "img-motorcycle-carry/headlamp.jpg",
+            "alt": "Black Petzl headlamp with its light switched on",
+            "kind": "photo",
+            "credit": {
+              "author": "jd",
+              "site": "Wikimedia Commons",
+              "url": "https://commons.wikimedia.org/wiki/File:Petzl_Tikka.jpeg",
+              "license": "public domain",
+              "licenseUrl": ""
+            }
+          }
         },
         {
           "name": "Fuses and wire connectors",
-          "why": "A blown fuse or loose connection can kill your lights or ignition. A few spares and reusable connectors usually put you back in business.",
+          "why": "A blown fuse or a loose connection can take out your lights or ignition. A few spares and reusable connectors usually put you back on the road in minutes.",
           "note": "",
           "status": "live",
           "source": "motorcycle-carry-list",
@@ -489,11 +589,23 @@
               "asin": "B004AHC322",
               "desc": "42 fuses, 5 to 30 A"
             }
-          ]
+          ],
+          "image": {
+            "src": "img-motorcycle-carry/electrical-repair.jpg",
+            "alt": "Rows of blade fuses in many colors",
+            "kind": "photo",
+            "credit": {
+              "author": "Maxi Gagliano",
+              "site": "Pexels",
+              "url": "https://www.pexels.com/photo/rows-of-multicolored-car-electrical-fuses-4617591/",
+              "license": "Pexels License",
+              "licenseUrl": "https://www.pexels.com/license/"
+            }
+          }
         },
         {
           "name": "Tape, zip ties and threadlocker",
-          "why": "Tape, zip ties and threadlocker hold a surprising number of things together until you reach a proper repair.",
+          "why": "Self-fusing tape, zip ties and removable threadlocker hold a remarkable number of things together until you reach a proper repair. Keep them away from brakes, steering and fuel lines, which always call for a tow.",
           "note": "",
           "status": "live",
           "source": "motorcycle-carry-list",
@@ -515,11 +627,23 @@
               "asin": "B000I1RSNS",
               "desc": "6 ml removable formula"
             }
-          ]
+          ],
+          "image": {
+            "src": "img-motorcycle-carry/tape-ties-threadlocker.jpg",
+            "alt": "Black, green, blue and clear cable ties",
+            "kind": "photo",
+            "credit": {
+              "author": "Silverxxx",
+              "site": "Wikimedia Commons",
+              "url": "https://commons.wikimedia.org/wiki/File:Cable_ties.jpg",
+              "license": "CC BY-SA 3.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+            }
+          }
         },
         {
           "name": "Rain suit",
-          "why": "Staying dry keeps you warm and focused, and that makes a long day in the saddle safer and far more enjoyable.",
+          "why": "Staying dry keeps you warm, alert and comfortable, and that makes a long day in the saddle both safer and far more enjoyable. A good riding suit packs small and goes on quickly.",
           "note": "",
           "status": "live",
           "source": "motorcycle-carry-list",
@@ -536,11 +660,23 @@
               "asin": "B0DGQKW3SV",
               "desc": "Light general-purpose suit; choose your size"
             }
-          ]
+          ],
+          "image": {
+            "src": "img-motorcycle-carry/rain-suit.jpg",
+            "alt": "Motorcyclist in a yellow rain suit riding through heavy rain",
+            "kind": "photo",
+            "credit": {
+              "author": "Tomás Asurmendi",
+              "site": "Pexels",
+              "url": "https://www.pexels.com/photo/motorbike-rider-in-rain-in-cordoba-park-32110352/",
+              "license": "Pexels License",
+              "licenseUrl": "https://www.pexels.com/license/"
+            }
+          }
         },
         {
           "name": "Documents and emergency card",
-          "why": "Registration, insurance and an emergency contact card belong with the bike, dry and easy to reach when you need them.",
+          "why": "Registration, insurance and an emergency contact card belong with the bike, dry and easy to reach. A waterproof pouch keeps them readable when you need them most.",
           "note": "",
           "status": "live",
           "source": "motorcycle-carry-list",
@@ -557,11 +693,23 @@
               "asin": "B0FKMF3HH5",
               "desc": "Mounts on the bike for paper copies"
             }
-          ]
+          ],
+          "image": {
+            "src": "img-motorcycle-carry/document-pouch.jpg",
+            "alt": "Person checking cards in a brown leather wallet",
+            "kind": "photo",
+            "credit": {
+              "author": "Rann Vijay",
+              "site": "Pexels",
+              "url": "https://www.pexels.com/photo/close-up-shot-of-a-person-holding-a-brown-wallet-with-credit-cards-7742505/",
+              "license": "Pexels License",
+              "licenseUrl": "https://www.pexels.com/license/"
+            }
+          }
         },
         {
           "name": "Power bank and cable",
-          "why": "Your phone is your map, your light and your lifeline, so a charged spare is cheap insurance on every ride.",
+          "why": "Your phone is your map, your flashlight and your lifeline. A charged spare battery is inexpensive insurance on every ride.",
           "note": "",
           "status": "live",
           "source": "motorcycle-carry-list",
@@ -578,7 +726,19 @@
               "asin": "B0C6XK77HJ",
               "desc": "Pocket size, plugs straight in"
             }
-          ]
+          ],
+          "image": {
+            "src": "img-motorcycle-carry/power-bank.jpg",
+            "alt": "Power bank charging a phone with an orange cable",
+            "kind": "photo",
+            "credit": {
+              "author": "Eleonora Vokueva",
+              "site": "Pexels",
+              "url": "https://www.pexels.com/photo/smartphone-charging-with-power-bank-on-wooden-surface-37475662/",
+              "license": "Pexels License",
+              "licenseUrl": "https://www.pexels.com/license/"
+            }
+          }
         }
       ]
     },
@@ -589,7 +749,7 @@
       "items": [
         {
           "name": "Multi-tool",
-          "why": "One well-made multi-tool covers a surprising range of small fixes, from a loose mirror to a stubborn strap.",
+          "why": "One well-made multi-tool handles a surprising range of small fixes, from a loose mirror to a stubborn strap. It earns its place in the bag on the very first ride.",
           "note": "",
           "status": "live",
           "source": "motorcycle-carry-list",
@@ -611,11 +771,23 @@
               "asin": "B00Y5071Q2",
               "desc": "Another full-size choice"
             }
-          ]
+          ],
+          "image": {
+            "src": "img-motorcycle-carry/multitool.jpg",
+            "alt": "Hand holding a folding multi-tool with its pliers open",
+            "kind": "photo",
+            "credit": {
+              "author": "Dan Galvani Sommavilla",
+              "site": "Pexels",
+              "url": "https://www.pexels.com/photo/person-holding-a-pliers-6581495/",
+              "license": "Pexels License",
+              "licenseUrl": "https://www.pexels.com/license/"
+            }
+          }
         },
         {
           "name": "High-visibility vest",
-          "why": "Being seen is half of staying safe, especially at dusk, in fog or when you are stopped on the shoulder.",
+          "why": "Being seen is half of staying safe, especially at dusk, in fog or when you are stopped on the shoulder. A reflective vest folds flat and costs almost nothing in space.",
           "note": "",
           "status": "live",
           "source": "motorcycle-carry-list",
@@ -632,11 +804,23 @@
               "asin": "B07ZQ59CXK",
               "desc": "Zip front; check the size chart"
             }
-          ]
+          ],
+          "image": {
+            "src": "img-motorcycle-carry/hi-vis-vest.jpg",
+            "alt": "Two people wearing yellow high-visibility vests outdoors",
+            "kind": "photo",
+            "credit": {
+              "author": "Caleb Oquendo",
+              "site": "Pexels",
+              "url": "https://www.pexels.com/photo/two-men-in-high-visibility-vests-outdoors-40450346/",
+              "license": "Pexels License",
+              "licenseUrl": "https://www.pexels.com/license/"
+            }
+          }
         },
         {
           "name": "Water or hydration pack",
-          "why": "Steady hydration keeps you sharp on long, warm rides, and a slim pack makes it effortless.",
+          "why": "Steady hydration keeps you sharp on long, warm rides. A slim pack lets you drink without stopping, so you actually do it.",
           "note": "",
           "status": "live",
           "source": "motorcycle-carry-list",
@@ -653,11 +837,23 @@
               "asin": "B01N0TGRUK",
               "desc": "Simple hydration pack"
             }
-          ]
+          ],
+          "image": {
+            "src": "img-motorcycle-carry/hydration-pack.jpg",
+            "alt": "Cyclist drinking from the tube of a hydration pack",
+            "kind": "photo",
+            "credit": {
+              "author": "Joseph Ruwa",
+              "site": "Pexels",
+              "url": "https://www.pexels.com/photo/a-cyclist-drinking-from-a-hydration-pack-5185360/",
+              "license": "Pexels License",
+              "licenseUrl": "https://www.pexels.com/license/"
+            }
+          }
         },
         {
           "name": "Disc lock with reminder cable",
-          "why": "A disc lock is a simple, strong theft deterrent, and the reminder cable keeps you from riding off with it still in place.",
+          "why": "A disc lock is a simple, effective theft deterrent. The bright reminder cable keeps you from riding off with it still in place.",
           "note": "",
           "status": "live",
           "source": "motorcycle-carry-list",
@@ -674,11 +870,23 @@
               "asin": "B0HMTTRGQ2",
               "desc": "Reminder cable listed in the set"
             }
-          ]
+          ],
+          "image": {
+            "src": "img-motorcycle-carry/disc-lock.jpg",
+            "alt": "Lock with a yellow reminder cable on a motorcycle brake disc",
+            "kind": "photo",
+            "credit": {
+              "author": "MichaelFrey",
+              "site": "Wikimedia Commons",
+              "url": "https://commons.wikimedia.org/wiki/File:Motorcycle_Disc-lock.jpg",
+              "license": "CC BY-SA 4.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+            }
+          }
         },
         {
           "name": "Ear plugs",
-          "why": "Wind noise wears you down and damages hearing over time. Good filtered plugs make every mile calmer.",
+          "why": "Wind noise wears you down and damages hearing over time. Filtered riding plugs cut the roar while keeping traffic and your engine audible, and every mile feels calmer.",
           "note": "",
           "status": "live",
           "source": "motorcycle-carry-list",
@@ -695,11 +903,23 @@
               "asin": "B0GMQFG8BV",
               "desc": "Single motorcycle set"
             }
-          ]
+          ],
+          "image": {
+            "src": "img-motorcycle-carry/ear-plugs.jpg",
+            "alt": "Person in a hard hat fitting an orange foam ear plug",
+            "kind": "photo",
+            "credit": {
+              "author": "Kindel Media",
+              "site": "Pexels",
+              "url": "https://www.pexels.com/photo/close-up-photo-of-woman-putting-an-earplug-8488000/",
+              "license": "Pexels License",
+              "licenseUrl": "https://www.pexels.com/license/"
+            }
+          }
         },
         {
           "name": "Cargo straps or net",
-          "why": "Secure straps or a net keep a jacket, helmet or grocery run firmly on the bike instead of on the road.",
+          "why": "Reliable straps or a net keep a jacket, a helmet or a grocery run firmly on the bike instead of on the road. They take seconds to fit and remove.",
           "note": "",
           "status": "live",
           "source": "motorcycle-carry-list",
@@ -716,11 +936,23 @@
               "asin": "B07DNF6THH",
               "desc": "Six hooks; good for a helmet or jacket"
             }
-          ]
+          ],
+          "image": {
+            "src": "img-motorcycle-carry/cargo-straps.jpg",
+            "alt": "Motorcycle with a yellow and black duffel strapped behind the seat",
+            "kind": "photo",
+            "credit": {
+              "author": "Duong Nguyen",
+              "site": "Pexels",
+              "url": "https://www.pexels.com/photo/motorcycle-adventure-on-ha-giang-loop-37981415/",
+              "license": "Pexels License",
+              "licenseUrl": "https://www.pexels.com/license/"
+            }
+          }
         },
         {
           "name": "Visor cleaner and cloth",
-          "why": "A clear visor is clear vision. A small cleaning kit removes bugs and haze in seconds.",
+          "why": "A clear visor means clear vision. A small cleaning kit removes bugs and haze in seconds, and an anti-fog treatment helps on cool mornings.",
           "note": "",
           "status": "live",
           "source": "motorcycle-carry-list",
@@ -737,11 +969,23 @@
               "asin": "B07DG3B7YR",
               "desc": "Travel-size spray"
             }
-          ]
+          ],
+          "image": {
+            "src": "img-motorcycle-carry/visor-care.jpg",
+            "alt": "Close-up of a tinted, reflective helmet visor",
+            "kind": "photo",
+            "credit": {
+              "author": "Marius Gabriel",
+              "site": "Pexels",
+              "url": "https://www.pexels.com/photo/close-up-of-a-reflective-motorcycle-helmet-38482144/",
+              "license": "Pexels License",
+              "licenseUrl": "https://www.pexels.com/license/"
+            }
+          }
         },
         {
           "name": "Kickstand puck",
-          "why": "Soft ground and hot asphalt can swallow a kickstand. A puck keeps the bike upright wherever you park.",
+          "why": "Soft ground and hot asphalt can swallow a kickstand. A small puck spreads the load and keeps the bike upright wherever you park.",
           "note": "",
           "status": "live",
           "source": "motorcycle-carry-list",
@@ -758,11 +1002,23 @@
               "asin": "B00Q5JRD00",
               "desc": "Easier to spot in grass"
             }
-          ]
+          ],
+          "image": {
+            "src": "img-motorcycle-carry/kickstand-puck.svg",
+            "alt": "Kickstand resting on an orange puck on grass",
+            "kind": "illustration",
+            "credit": {
+              "author": "Original illustration for this site",
+              "site": "",
+              "url": "",
+              "license": "",
+              "licenseUrl": ""
+            }
+          }
         },
         {
           "name": "Phone mount",
-          "why": "A secure mount keeps navigation in view without fumbling, and a damper protects your phone's camera from vibration.",
+          "why": "A secure mount keeps navigation in view without fumbling at a light. A vibration damper is worth adding, because engine vibration can damage a phone's camera.",
           "note": "",
           "status": "live",
           "source": "motorcycle-carry-list",
@@ -784,11 +1040,23 @@
               "asin": "B01N2Y6THT",
               "desc": "Fits many phones; no damper listed"
             }
-          ]
+          ],
+          "image": {
+            "src": "img-motorcycle-carry/phone-mount.jpg",
+            "alt": "Phone showing a map, mounted on motorcycle handlebars",
+            "kind": "photo",
+            "credit": {
+              "author": "Suhas Hanjar",
+              "site": "Pexels",
+              "url": "https://www.pexels.com/photo/motorcycle-handlebar-with-smartphone-gps-navigation-30232170/",
+              "license": "Pexels License",
+              "licenseUrl": "https://www.pexels.com/license/"
+            }
+          }
         },
         {
           "name": "Neck gaiter",
-          "why": "A gaiter blocks sun, wind and cold, and it packs down to almost nothing.",
+          "why": "A neck gaiter blocks sun, wind and cold, and it packs down to almost nothing. It is the most versatile piece of gear I carry.",
           "note": "",
           "status": "live",
           "source": "motorcycle-carry-list",
@@ -805,11 +1073,23 @@
               "asin": "B0DG5G9YJ9",
               "desc": "Longer cold-weather coverage"
             }
-          ]
+          ],
+          "image": {
+            "src": "img-motorcycle-carry/neck-gaiter.jpg",
+            "alt": "Person outdoors in winter with a black neck gaiter pulled up",
+            "kind": "photo",
+            "credit": {
+              "author": "Imad Clicks",
+              "site": "Pexels",
+              "url": "https://www.pexels.com/photo/a-man-in-black-jacket-covering-his-face-with-a-snood-14363363/",
+              "license": "Pexels License",
+              "licenseUrl": "https://www.pexels.com/license/"
+            }
+          }
         },
         {
           "name": "Heated gloves",
-          "why": "Warm hands are responsive hands. Heated gloves stretch the riding season well into the cold months.",
+          "why": "Warm hands are responsive hands. Heated gloves extend the riding season well into the colder months and make every early start more comfortable.",
           "note": "",
           "status": "live",
           "source": "motorcycle-carry-list",
@@ -826,11 +1106,23 @@
               "asin": "B0CKV7FXNR",
               "desc": "12-volt, knuckle protection; choose your size"
             }
-          ]
+          ],
+          "image": {
+            "src": "img-motorcycle-carry/heated-gloves.svg",
+            "alt": "Dark motorcycle glove with orange heating lines and rising heat",
+            "kind": "illustration",
+            "credit": {
+              "author": "Original illustration for this site",
+              "site": "",
+              "url": "",
+              "license": "",
+              "licenseUrl": ""
+            }
+          }
         },
         {
           "name": "Satellite messenger",
-          "why": "Where there is no cell signal, a satellite messenger can still call for help and let family follow your route.",
+          "why": "Where there is no cell signal, a satellite messenger can still call for help and let family follow your route. For remote roads, it provides genuine peace of mind.",
           "note": "",
           "status": "live",
           "source": "motorcycle-carry-list",
@@ -847,7 +1139,19 @@
               "asin": "B0C4G7DVWY",
               "desc": "Built around phone messaging"
             }
-          ]
+          ],
+          "image": {
+            "src": "img-motorcycle-carry/satellite-messenger.jpg",
+            "alt": "Orange SPOT satellite messenger with an SOS button",
+            "kind": "photo",
+            "credit": {
+              "author": "The Marmot",
+              "site": "Wikimedia Commons",
+              "url": "https://commons.wikimedia.org/wiki/File:SPOT_Satellite_GPS_Messenger.jpg",
+              "license": "CC BY 2.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+            }
+          }
         }
       ]
     }

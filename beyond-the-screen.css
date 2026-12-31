@@ -24,3 +24,4 @@
 .picks-products li{margin:.45rem 0;line-height:1.4}
 .picks-products a{color:var(--accent-bright);font-weight:600}
 .picks-products span{display:block;color:var(--text-muted);font-size:.85rem}
+.picks-photo-needed{display:flex;align-items:center;justify-content:center;text-align:center;aspect-ratio:16/10;border:2px dashed var(--border, #33415580);border-radius:var(--radius-sm);margin-bottom:1rem;padding:1rem;color:var(--text-muted);font-size:.85rem}

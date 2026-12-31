@@ -31,6 +31,10 @@ function load(file = path.join(root, 'my-picks.json')) {
       }
       if (item.status === 'live' && !item.products.some(p => p.asin)) throw new Error(`"${item.name}" is live but no product has an ASIN.`);
       if (item.context && !/^[a-z0-9-]+\.html(#[a-z0-9-]+)?$/.test(item.context)) throw new Error(`"${item.name}" has an odd context link.`);
+      if (item.image) {
+        if (!/^img-[a-z0-9-]+\/[a-z0-9-]+\.(jpg|png|webp|svg)$/.test(item.image.src) || !fs.existsSync(path.join(root, item.image.src))) throw new Error(`"${item.name}" has a missing or odd image ${item.image.src}.`);
+        if (!item.image.alt || !item.image.credit || !item.image.credit.author) throw new Error(`"${item.name}" needs image alt text and a credit.`);
+      }
     }
   }
   return data;
@@ -60,12 +64,22 @@ function render(data, { preview = false } = {}) {
     const badge = preview ? `<span class="picks-badge">${esc(SOURCES[item.source])}${item.status === 'live' ? '' : ': confirm before it goes live'}</span>` : '';
     const note = preview && item.note ? `<p class="picks-note">Note: ${esc(item.note)}</p>` : '';
     const context = item.context ? `<a class="card-link" href="${esc(item.context)}">See it on my carry list &rarr;</a>` : '';
-    return `<div class="card pathway-card picks-card">${badge}<h3>${esc(item.name)}</h3><p>${esc(item.why)}</p>${note}<ul class="picks-products">${products}</ul>${context}</div>`;
+    const photo = item.image
+      ? `<img class="personal-card-photo" src="${esc(item.image.src)}" alt="${esc(item.image.alt)}" loading="lazy">`
+      : (preview ? '<div class="picks-photo-needed">Photo needed: send your own photo of it, or Amazon&#39;s image can appear once Creators API access opens.</div>' : '');
+    return `<div class="card pathway-card picks-card">${badge}${photo}<h3>${esc(item.name)}</h3><p>${esc(item.why)}</p>${note}<ul class="picks-products">${products}</ul>${context}</div>`;
   };
 
   const groups = categories.map(category => `<section class="pathway-group" id="${esc(category.id)}"><div class="pathway-group-heading"><h2>${esc(category.title)}</h2><p>${esc(category.blurb)}</p></div><div class="pathway-grid">${category.items.map(card).join('\n')}</div></section>`).join('\n');
   const index = categories.map(category => `<a href="#${esc(category.id)}">${esc(category.title)}</a>`).join('\n');
   const empty = '<div class="card"><p>New picks are on the way. Check back soon.</p></div>';
+  const credited = categories.flatMap(c => c.items).filter(i => i.image);
+  const creditLine = ({ name, image: { credit: c } }) => {
+    if (!c.url) return `<li>${esc(name)}: ${esc(c.author)}.</li>`;
+    const license = c.licenseUrl ? `<a href="${esc(c.licenseUrl)}" target="_blank" rel="noopener noreferrer">${esc(c.license)}</a>` : esc(c.license);
+    return `<li>${esc(name)}: ${esc(c.author)}, <a href="${esc(c.url)}" target="_blank" rel="noopener noreferrer">${esc(c.site)}</a>, ${license}.</li>`;
+  };
+  const credits = credited.length ? `<details class="personal-photo-credits"><summary>Photo credits</summary><p>Photos are resized and may be cropped. They show the kind of item and may not be the exact product linked.</p><ul>${[...new Map(credited.map(i => [i.image.src, i])).values()].map(creditLine).join('')}</ul></details>` : '';
   const reviewed = data.lastReviewed ? `<p class="picks-reviewed">Last reviewed ${esc(data.lastReviewed)}.</p>` : '';
   const banner = preview ? '<div class="card picks-preview-banner"><p><strong>Preview only.</strong> Every pick is shown with a label for where it came from. The public page lists only picks marked live, and only once your tracking ID is set.</p></div>' : '';
   const description = 'Products Dan Reither personally uses and recommends, each with a short note on why: security keys, certification study guides, home office, backup power, garden, pets, kitchen and motorcycle gear.';
@@ -83,7 +97,7 @@ function render(data, { preview = false } = {}) {
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet"><link rel="stylesheet" href="styles.css?v=guide-20261230"><link rel="stylesheet" href="beyond-the-screen.css?v=picks-20261231"></head>
 <body><div class="grid-bg"></div><header class="site-header"><div class="container header-inner"><a href="index.html" class="logo"><span class="logo-icon">🛡️</span><span class="logo-text">CyberPro<span class="accent">Hub</span></span></a><nav class="main-nav" aria-label="Main navigation"><a href="index.html">Main Hub</a><a href="beyond-the-screen.html">Beyond the Screen</a><a href="index.html#new-guides">All Guides</a></nav><button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">🌙</button></div></header>
 <main><section class="hero pathway-hero"><div class="container"><div class="hero-badge">My Picks</div><h1>Gear I genuinely <span class="gradient-text">recommend.</span></h1><p class="hero-sub">Products I personally use and recommend, from security keys and study guides to garden, kitchen and riding gear, each with a short note on why.</p>${index ? `<nav class="pathway-index" aria-label="My Picks categories">${index}</nav>` : ''}</div></section>
-<section class="section section-alt"><div class="container">${banner}<div class="card picks-disclosure" id="disclosure"><p><strong>${DISCLOSURE}</strong> If you buy through a link marked “paid link” on this page, I may earn a small commission at no extra cost to you. Every pick is my own choice and is not endorsed by my employer or by any organization I volunteer with. I never list prices here, so check the current price on Amazon. Amazon may set cookies when you follow a link; this site itself runs no trackers.</p></div>${reviewed}<div class="pathway-groups">${groups || empty}</div><p class="picks-back"><a href="beyond-the-screen.html">More from Beyond the Screen &rarr;</a></p></div></section></main>
+<section class="section section-alt"><div class="container">${banner}<div class="card picks-disclosure" id="disclosure"><p><strong>${DISCLOSURE}</strong> If you buy through a link marked “paid link” on this page, I may earn a small commission at no extra cost to you. Every pick is my own choice and is not endorsed by my employer or by any organization I volunteer with. I never list prices here, so check the current price on Amazon. Amazon may set cookies when you follow a link; this site itself runs no trackers.</p></div>${reviewed}<div class="pathway-groups">${groups || empty}</div>${credits}<p class="picks-back"><a href="beyond-the-screen.html">More from Beyond the Screen &rarr;</a></p></div></section></main>
 <footer class="site-footer"><div class="container footer-inner"><div class="footer-brand"><span class="logo-icon">🛡️</span><span>CyberPro Hub</span></div><a href="index.html#new-guides">Explore all guides</a><a href="index.html">Home</a></div></footer><script src="script.js?v=guide-20261230b"></script></body></html>
 `;
 }
