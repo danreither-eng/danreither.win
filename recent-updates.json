@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-31T22:03:28.865Z",
+  "generatedAt": "2026-12-31T22:08:29.382Z",
   "updates": [
     {
       "title": "Site navigation and search",
       "url": "index.html#update-radar",
-      "date": "2026-12-31T17:03:03-05:00",
-      "description": "Add Worth Bringing Home to the top bar",
+      "date": "2026-12-31T17:08:13-05:00",
+      "description": "Make the top bar fit every screen size",
       "image": "img-cyberpathways-expansion/011.jpg"
     },
     {
