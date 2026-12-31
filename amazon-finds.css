@@ -1,3 +1,4 @@
+.affiliate-note { max-width: 62ch; margin: .9rem auto 0; color: var(--text); font-size: .92rem; }
 .finds-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); gap: 1rem; }
 .finds-page .section { scroll-margin-top: 70px; }
 .finds-item { position: relative; display: flex; align-items: flex-start; gap: 1rem; padding: .8rem; border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); }

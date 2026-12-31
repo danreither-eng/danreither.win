@@ -1,3 +1,4 @@
+.affiliate-note { max-width: 62ch; margin: .9rem auto 0; color: var(--text); font-size: .92rem; }
 .carry-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: .75rem; margin-top: 1.5rem; }
 .carry-actions .btn { font-family: inherit; cursor: pointer; }
 .carry-actions .btn:focus-visible, .carry-item a:focus-visible, .carry-item input:focus-visible { outline: 2px solid var(--accent-bright); outline-offset: 3px; }
@@ -60,7 +61,7 @@
   .carry-products a, [data-theme="light"] .carry-products a { color: #000; text-decoration: none; }
   .carry-products span { display: inline; color: #333; font-size: 8pt; }
   .carry-products span::before { content: " - "; }
-  .carry-products a::after { content: " (" attr(href) ")"; font-size: 7pt; font-weight: 400; }
+  .carry-products a::after { content: " (" attr(data-url) ")"; font-size: 7pt; font-weight: 400; }
   .carry-note { max-width: none; margin-top: 1mm; padding-top: 1.5mm; border-color: #999; }
   .carry-note h2 { margin: 0 0 1mm; font-size: 11pt; color: #000; }
   .carry-note p { margin: 0 0 .7mm; color: #000; font-size: 8pt; }
