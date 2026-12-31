@@ -1,19 +1,26 @@
 {
-  "generatedAt": "2026-12-31T11:27:22.679Z",
+  "generatedAt": "2026-12-31T11:35:41.097Z",
   "updates": [
+    {
+      "title": "My Garden | Personal Growing Guide",
+      "url": "garden.html",
+      "date": "2026-12-31T06:35:23-05:00",
+      "description": "Add how-to links to theft checklists and a seed starting guide to My Garden",
+      "image": "img-cyberpathways-careers/022.jpg"
+    },
+    {
+      "title": "Theft Checklists: Wallet, Phone, Car & Home | Beyond the Screen",
+      "url": "theft-checklists.html",
+      "date": "2026-12-31T06:35:23-05:00",
+      "description": "Add how-to links to theft checklists and a seed starting guide to My Garden",
+      "image": "img-theft-checklists/wallet.jpg"
+    },
     {
       "title": "Beyond the Screen",
       "url": "beyond-the-screen.html",
       "date": "2026-12-31T06:27:02-05:00",
       "description": "Add stolen phone checklists by brand",
       "image": "img-beyond/garden.jpg"
-    },
-    {
-      "title": "Theft Checklists: Wallet, Phone, Car & Home | Beyond the Screen",
-      "url": "theft-checklists.html",
-      "date": "2026-12-31T06:27:02-05:00",
-      "description": "Add stolen phone checklists by brand",
-      "image": "img-theft-checklists/wallet.jpg"
     },
     {
       "title": "Site navigation and search",
@@ -62,14 +69,14 @@
       "url": "garden-to-table.html",
       "date": "2026-12-29T22:22:19-05:00",
       "description": "Add zone 6 guide to growing large garlic",
-      "image": "img-cyberpathways-careers/022.jpg"
+      "image": "img-cyberpathways-careers/038.jpg"
     },
     {
       "title": "Growing Large Garlic in Zone 6 | My Garden",
       "url": "garden-garlic.html",
       "date": "2026-12-29T22:22:19-05:00",
       "description": "Add zone 6 guide to growing large garlic",
-      "image": "img-cyberpathways-careers/038.jpg"
+      "image": "img-cyberpathways-expansion/040.jpg"
     },
     {
       "title": "Home Canning | My Garden",
@@ -84,13 +91,6 @@
       "date": "2026-12-29T22:22:19-05:00",
       "description": "Add zone 6 guide to growing large garlic",
       "image": "img-peppers/guide-heat-scale.jpg"
-    },
-    {
-      "title": "My Garden | Personal Growing Guide",
-      "url": "garden.html",
-      "date": "2026-12-29T22:22:19-05:00",
-      "description": "Add zone 6 guide to growing large garlic",
-      "image": "img-cyberpathways-expansion/040.jpg"
     },
     {
       "title": "2027 Security Deadlines",
