@@ -1,6 +1,13 @@
 {
-  "generatedAt": "2026-12-31T19:34:18.067Z",
+  "generatedAt": "2026-12-31T20:44:30.905Z",
   "updates": [
+    {
+      "title": "CyberPro Hub | Seasoned Practitioner Resources",
+      "url": "index.html",
+      "date": "2026-12-31T15:44:16-05:00",
+      "description": "Add Amazon Finds pictures",
+      "image": "img-home-refresh/around-the-hub.jpg"
+    },
     {
       "title": "Beyond the Screen",
       "url": "beyond-the-screen.html",
@@ -105,13 +112,6 @@
       "date": "2026-12-30T14:46:56-05:00",
       "description": "Add 22 restaurants to the Lehigh Valley and out-of-area pages",
       "image": "img-restaurants-away/the-whip-tavern.jpg"
-    },
-    {
-      "title": "CyberPro Hub | Seasoned Practitioner Resources",
-      "url": "index.html",
-      "date": "2026-12-30T06:50:15-05:00",
-      "description": "Keep Cyber Update Radar on cybersecurity; list personal pages in a separate note",
-      "image": "img-home-refresh/around-the-hub.jpg"
     },
     {
       "title": "Garden-to-Table Recipes",
