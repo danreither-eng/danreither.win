@@ -6,13 +6,14 @@
 .finds-picture { display: grid; flex: 0 0 112px; place-items: center; width: 112px; height: 112px; padding: 6px; border-radius: 8px; background: #fff; }
 .finds-sheet { width: 100%; height: 100%; background: url("img-guide-cards/amazon-finds.jpg?v=2") 0 0 / 900% 1400% no-repeat; }
 .finds-nopic { color: #334155; font-weight: 700; }
+.finds-symbol { font-size: 3rem; line-height: 1; }
 .finds-body { min-width: 0; }
 .finds-body h3 { margin: 0 0 .35rem; font-size: 1rem; line-height: 1.35; }
 .finds-body h3 a { color: var(--accent-bright); }
 .finds-body p { margin: 0; color: var(--text-muted); font-size: .87rem; line-height: 1.45; }
 .finds-body p a, .finds-page .section-header a { color: var(--accent-bright); text-decoration: underline; }
 .finds-body .finds-why { margin-top: .55rem; color: var(--text); }
-@media (max-width: 420px) { .finds-item { gap: .8rem; } .finds-picture { flex-basis: 84px; width: 84px; height: 84px; } }
+@media (max-width: 420px) { .finds-symbol { font-size: 2.3rem; } .finds-item { gap: .8rem; } .finds-picture { flex-basis: 84px; width: 84px; height: 84px; } }
 .finds-item a:focus-visible { outline: 2px solid var(--accent-bright); outline-offset: 3px; }
 [data-theme="light"] .finds-body a, [data-theme="light"] .finds-page .section-header a { color: #1d4ed8; }
 .finds-note h2 { margin-bottom: .6rem; font-size: 1.25rem; }
