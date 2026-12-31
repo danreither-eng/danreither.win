@@ -1,26 +1,26 @@
 {
-  "generatedAt": "2026-12-31T21:07:42.723Z",
+  "generatedAt": "2026-12-31T21:12:00.267Z",
   "updates": [
-    {
-      "title": "Amazon Finds | Beyond the Screen",
-      "url": "amazon-finds.html",
-      "date": "2026-12-31T16:07:24-05:00",
-      "description": "Remove blender from Amazon Finds",
-      "image": "img-cyberpathways-careers/022.jpg"
-    },
     {
       "title": "Beyond the Screen",
       "url": "beyond-the-screen.html",
-      "date": "2026-12-31T15:45:15-05:00",
-      "description": "Add Amazon Finds page",
+      "date": "2026-12-31T16:11:43-05:00",
+      "description": "Rename Amazon Finds to The Worthy Edit",
       "image": "img-beyond/garden.jpg"
     },
     {
       "title": "Site navigation and search",
       "url": "index.html#update-radar",
-      "date": "2026-12-31T15:45:15-05:00",
-      "description": "Add Amazon Finds page",
+      "date": "2026-12-31T16:11:43-05:00",
+      "description": "Rename Amazon Finds to The Worthy Edit",
       "image": "img-cyberpathways-expansion/011.jpg"
+    },
+    {
+      "title": "The Worthy Edit | Beyond the Screen",
+      "url": "amazon-finds.html",
+      "date": "2026-12-31T16:11:43-05:00",
+      "description": "Rename Amazon Finds to The Worthy Edit",
+      "image": "img-cyberpathways-careers/022.jpg"
     },
     {
       "title": "CyberPro Hub | Seasoned Practitioner Resources",
