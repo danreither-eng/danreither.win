@@ -1,6 +1,27 @@
 {
-  "generatedAt": "2026-12-31T20:44:30.905Z",
+  "generatedAt": "2026-12-31T20:45:35.653Z",
   "updates": [
+    {
+      "title": "Amazon Finds | Beyond the Screen",
+      "url": "amazon-finds.html",
+      "date": "2026-12-31T15:45:15-05:00",
+      "description": "Add Amazon Finds page",
+      "image": "img-cyberpathways-careers/022.jpg"
+    },
+    {
+      "title": "Beyond the Screen",
+      "url": "beyond-the-screen.html",
+      "date": "2026-12-31T15:45:15-05:00",
+      "description": "Add Amazon Finds page",
+      "image": "img-beyond/garden.jpg"
+    },
+    {
+      "title": "Site navigation and search",
+      "url": "index.html#update-radar",
+      "date": "2026-12-31T15:45:15-05:00",
+      "description": "Add Amazon Finds page",
+      "image": "img-cyberpathways-expansion/011.jpg"
+    },
     {
       "title": "CyberPro Hub | Seasoned Practitioner Resources",
       "url": "index.html",
@@ -9,18 +30,11 @@
       "image": "img-home-refresh/around-the-hub.jpg"
     },
     {
-      "title": "Beyond the Screen",
-      "url": "beyond-the-screen.html",
-      "date": "2026-12-31T14:34:02-05:00",
-      "description": "Tidy life hacks tips",
-      "image": "img-beyond/garden.jpg"
-    },
-    {
       "title": "Life Hacks: Home, Work, Money & Every Age | Beyond the Screen",
       "url": "life-hacks.html",
       "date": "2026-12-31T14:34:02-05:00",
       "description": "Tidy life hacks tips",
-      "image": "img-cyberpathways-careers/022.jpg"
+      "image": "img-cyberpathways-careers/038.jpg"
     },
     {
       "title": "Motorcycle Carry List | Beyond the Screen",
@@ -35,13 +49,6 @@
       "date": "2026-12-31T14:33:25-05:00",
       "description": "Add printable motorcycle carry list",
       "image": "img-motorcycles/yellow-883-1.jpg"
-    },
-    {
-      "title": "Site navigation and search",
-      "url": "index.html#update-radar",
-      "date": "2026-12-31T14:33:25-05:00",
-      "description": "Add printable motorcycle carry list",
-      "image": "img-cyberpathways-expansion/011.jpg"
     },
     {
       "title": "Drip Irrigation for the Home Garden | My Garden",
@@ -62,7 +69,7 @@
       "url": "garden-garlic.html",
       "date": "2026-12-31T07:06:05-05:00",
       "description": "Add drip irrigation guide with calculator and printable lists",
-      "image": "img-cyberpathways-careers/038.jpg"
+      "image": "img-cyberpathways-expansion/040.jpg"
     },
     {
       "title": "Home Canning | My Garden",
@@ -118,14 +125,14 @@
       "url": "garden-to-table.html",
       "date": "2026-12-29T22:22:19-05:00",
       "description": "Add zone 6 guide to growing large garlic",
-      "image": "img-cyberpathways-expansion/040.jpg"
+      "image": "img-cyberpathways-expansion/119.jpg"
     },
     {
       "title": "2027 Security Deadlines",
       "url": "security-deadlines-2027.html",
       "date": "2026-12-29T14:20:43-05:00",
       "description": "Add 2027 security deadlines guide, fix garbled icons, refresh CISA and HIPAA content (#6)",
-      "image": "img-cyberpathways-expansion/119.jpg"
+      "image": "img-cyberpathways-expansion/188.jpg"
     },
     {
       "title": "CISO Mind Map 2025 & 2026",
@@ -173,8 +180,7 @@
       "title": "Printable Exercise Sheets | Beyond the Screen",
       "url": "exercise-sheets.html",
       "date": "2026-12-28T20:46:51-05:00",
-      "description": "Add Atholl Brose guide and remove yoga content",
-      "image": "img-cyberpathways-expansion/188.jpg"
+      "description": "Add Atholl Brose guide and remove yoga content"
     },
     {
       "title": "Identity & Access Management Career Path",
