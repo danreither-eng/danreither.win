@@ -22,5 +22,41 @@
     "source": "https://www.pexels.com/photo/black-handled-key-on-key-hole-101808/",
     "photographer": "AS Photography",
     "file": "house.jpg"
+  },
+  {
+    "title": "iphone",
+    "source": "https://www.pexels.com/photo/close-up-of-an-iphone-15-pro-19060954/",
+    "photographer": "Ana Quirosa",
+    "file": "iphone.jpg"
+  },
+  {
+    "title": "galaxy",
+    "source": "https://www.pexels.com/photo/close-up-of-a-samsung-smartphone-in-hand-30466750/",
+    "photographer": "Imad Clicks",
+    "file": "galaxy.jpg"
+  },
+  {
+    "title": "pixel",
+    "source": "https://www.pexels.com/photo/google-pixel-7-pro-15802452/",
+    "photographer": "Elena Chioru",
+    "file": "pixel.jpg"
+  },
+  {
+    "title": "android",
+    "source": "https://www.pexels.com/photo/1092644/",
+    "photographer": "Pexels",
+    "file": "android.jpg"
+  },
+  {
+    "title": "records",
+    "source": "https://www.pexels.com/photo/a-person-writing-in-the-notebook-5951369/",
+    "photographer": "Arina Krasnikova",
+    "file": "records.jpg"
+  },
+  {
+    "title": "sources",
+    "source": "https://www.pexels.com/photo/887751/",
+    "photographer": "Pexels",
+    "file": "sources.jpg"
   }
 ]

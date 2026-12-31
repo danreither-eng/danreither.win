@@ -5,7 +5,8 @@
 .theft-urgent, .theft-brands { align-items: center; }
 .theft-brands { justify-content: flex-start; margin: .75rem 0; }
 .theft-urgent a { border-color: #e26464; }
-.theft-unit .prep-illustration { height: auto; }
+.theft-unit .prep-illustration, #sources .prep-illustration { height: auto; }
+#sources::after { content: ""; display: table; clear: both; }
 .pathway-hero .theft-urgent { margin-bottom: 1.25rem; }
 .theft-unit .howto { text-decoration: underline; text-underline-offset: .15em; }
 @media print {

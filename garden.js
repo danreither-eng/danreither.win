@@ -82,6 +82,28 @@ const seedText = c => {
   if (s.how === 'no') return `Better from plants, crowns or cloves. ${s.tip}`;
   return `${s.how === 'in' ? 'Start indoors' : 'Sow outdoors'}: ${s.sow}. Depth: ${s.depth}. Sprouts in ${s.days} days at ${s.temp.replace(/^Soil/, 'soil')}. ${s.tip}`;
 };
+// Calendar months per crop: i = start indoors, d = sow outdoors, t = transplant or set out. Keep in step with seedGuide.
+const seedMonths = {
+  'Onions': {i:[2],t:[3,4]}, 'Rosemary': {i:[2],t:[5]}, 'Eggplant': {i:[2,3],t:[5,6]}, 'Parsley': {i:[2,3],d:[3,4],t:[4]},
+  'Thyme': {i:[2,3],t:[5]}, 'Oregano': {i:[2,3],t:[5]}, 'Chives': {i:[2,3],t:[4]}, 'Sage': {i:[2,3],t:[5]},
+  'San Marzano tomatoes': {i:[3],t:[5]}, 'Grape tomatoes': {i:[3],t:[5]}, 'Slicing tomatoes (Big Boy and others)': {i:[3],t:[5]},
+  'Broccoli': {i:[3,6,7],t:[4,7,8]}, 'Hot peppers': {i:[3],t:[5]}, 'Basil': {i:[3,4],d:[5,6],t:[5]},
+  'Brussels sprouts': {i:[5,6],t:[6,7]}, 'Cauliflower': {i:[5,6],t:[7,8]},
+  'Radishes': {d:[3,4,8,9]}, 'Red beets': {d:[4,5,7,8]}, 'Dill': {d:[4,5,6]}, 'Chamomile': {i:[3],d:[4,5],t:[5]},
+  'Pickling cucumbers': {i:[5],d:[5,6],t:[5,6]},
+  'Garlic': {t:[10,11]}, 'Jersey asparagus': {t:[3,4]}, 'Strawberries': {i:[1,2],t:[4,5]}, 'Blueberries': {t:[3,4,10,11]}, 'Comfrey': {t:[4,5]}
+};
+function renderSeedCalendar() {
+  const months = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+  const codes = [['i', 'I', 'start indoors'], ['d', 'D', 'sow outdoors'], ['t', 'T', 'transplant or set out']];
+  $('seedCalendarBody').innerHTML = [['in', 'Start indoors'], ['out', 'Sow straight into the garden'], ['no', 'Better from plants, crowns or cloves']].map(([how, label]) =>
+    `<tr class="garden-chart-group"><th scope="rowgroup" colspan="13">${label}</th></tr>` +
+    Object.entries(seedGuide).filter(([, s]) => s.how === how).sort((a, b) => a[1].o - b[1].o).map(([name]) =>
+      `<tr><th scope="row">${esc(name)}</th>${months.map((month, i) => {
+        const on = codes.filter(([key]) => (seedMonths[name][key] || []).includes(i + 1));
+        return `<td aria-label="${month}: ${on.map(c => c[2]).join(', ') || 'nothing to do'}">${on.map(([key, letter]) => `<b class="seed-${key}">${letter}</b>`).join('')}</td>`;
+      }).join('')}</tr>`).join('')).join('');
+}
 function renderSeedChart() {
   const groups = [['in', 'Start indoors, in sowing order'], ['out', 'Sow straight into the garden'], ['no', 'Better from plants, crowns or cloves']];
   $('seedChartBody').innerHTML = groups.map(([how, label]) => `<tr class="garden-chart-group"><th scope="rowgroup" colspan="7">${label}</th></tr>` +
@@ -173,10 +195,15 @@ $('printChartBtn').addEventListener('click', () => {
   document.body.classList.add('print-chart');
   window.print();
 });
+$('printSeedCalBtn').addEventListener('click', () => {
+  document.body.classList.add('print-seedcal');
+  window.print();
+});
 $('printSeedBtn').addEventListener('click', () => {
   document.body.classList.add('print-seed');
   window.print();
 });
-window.addEventListener('afterprint', () => document.body.classList.remove('print-chart', 'print-seed'));
+window.addEventListener('afterprint', () => document.body.classList.remove('print-chart', 'print-seed', 'print-seedcal'));
+renderSeedCalendar();
 renderSeedChart();
 render();

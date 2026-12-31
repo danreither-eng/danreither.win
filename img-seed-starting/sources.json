@@ -1,0 +1,56 @@
+[
+  {
+    "title": "setup",
+    "source": "https://www.pexels.com/photo/a-person-holding-a-seedling-tray-7728636/",
+    "photographer": "Greta Hoffman",
+    "file": "setup.jpg"
+  },
+  {
+    "title": "sow",
+    "source": "https://www.pexels.com/photo/gardener-planting-seeds-on-a-tray-of-soil-6508835/",
+    "photographer": "Pexels",
+    "file": "sow.jpg"
+  },
+  {
+    "title": "sprouts",
+    "source": "https://www.pexels.com/photo/green-seedlings-in-ground-in-pot-13533598/",
+    "photographer": "Mateusz Feliksik",
+    "file": "sprouts.jpg"
+  },
+  {
+    "title": "light",
+    "source": "https://www.pexels.com/photo/potted-green-leaf-plants-1105018/",
+    "photographer": "Pexels",
+    "file": "light.jpg"
+  },
+  {
+    "title": "pot-up",
+    "source": "https://www.pexels.com/photo/crop-faceless-gardener-demonstrating-plant-sprout-4258044/",
+    "photographer": "Pexels",
+    "file": "pot-up.jpg"
+  },
+  {
+    "title": "harden-off",
+    "source": "https://www.pexels.com/photo/green-plants-on-a-seedling-tray-5029765/",
+    "photographer": "Anna Shvets",
+    "file": "harden-off.jpg"
+  },
+  {
+    "title": "calendar",
+    "source": "https://www.pexels.com/photo/close-up-of-seedling-trays-in-a-greenhouse-40150783/",
+    "photographer": "Ali Davoudizade",
+    "file": "calendar.jpg"
+  },
+  {
+    "title": "chart",
+    "source": "https://www.pexels.com/photo/close-up-shot-of-a-person-putting-a-mark-on-growing-plants-in-a-soil-7728978/",
+    "photographer": "Greta Hoffman",
+    "file": "chart.jpg"
+  },
+  {
+    "title": "fixes",
+    "source": "https://www.pexels.com/photo/bright-green-plant-in-pot-in-home-garden-4395374/",
+    "photographer": "Pexels",
+    "file": "fixes.jpg"
+  }
+]
