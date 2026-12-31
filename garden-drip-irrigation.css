@@ -11,12 +11,14 @@
 .drip-calc input{width:100%;padding:.6rem .7rem;border:1px solid var(--border-light);border-radius:var(--radius-sm);background:var(--bg-alt);color:var(--text);font:inherit;font-size:1rem}
 .drip-calc input:focus-visible{outline:2px solid var(--accent-bright);outline-offset:2px}
 .drip-result{grid-column:1/-1;margin:0;padding:.8rem 1rem;border-left:3px solid var(--accent);background:var(--bg-alt);color:var(--text);font-weight:600;line-height:1.5}
+.pathway-grid+.pepper-chart-scroll,.pepper-chart-scroll+.guide-note{margin-top:1.4rem}
+#timers~.pepper-chart-scroll a,#parts .card p a{color:var(--accent-bright);text-decoration:underline}
 .drip-pots{margin-top:1.4rem;grid-template-columns:minmax(0,26rem)}
 #problems .guide-warning{margin:1.4rem 0 0}
 #lists .prep-content{margin-top:1.4rem}
 .drip-list .prep-heading h3{margin:0;color:var(--text);font-size:1.25rem}
 .drip-list h4{margin:1.3rem 0 .2rem;color:var(--text)}
-.drip-list[id],#calculator{scroll-margin-top:7rem}
+.drip-list[id],#calculator,#timers{scroll-margin-top:7rem}
 .drip-write-table{width:100%;border-collapse:collapse;font-size:.8rem}
 .drip-write-table th,.drip-write-table td{border:1px solid var(--border-light);padding:.5rem .3rem;text-align:left;color:var(--text)}
 .drip-sources{padding-left:1.3rem;line-height:1.8}
