@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-31T11:35:41.097Z",
+  "generatedAt": "2026-12-31T11:51:20.926Z",
   "updates": [
     {
       "title": "My Garden | Personal Growing Guide",
       "url": "garden.html",
-      "date": "2026-12-31T06:35:23-05:00",
-      "description": "Add how-to links to theft checklists and a seed starting guide to My Garden",
-      "image": "img-cyberpathways-careers/022.jpg"
+      "date": "2026-12-31T06:51:02-05:00",
+      "description": "Add section photos and a printable seed starting calendar",
+      "image": "img-seed-starting/setup.jpg"
     },
     {
       "title": "Theft Checklists: Wallet, Phone, Car & Home | Beyond the Screen",
       "url": "theft-checklists.html",
-      "date": "2026-12-31T06:35:23-05:00",
-      "description": "Add how-to links to theft checklists and a seed starting guide to My Garden",
+      "date": "2026-12-31T06:51:02-05:00",
+      "description": "Add section photos and a printable seed starting calendar",
       "image": "img-theft-checklists/wallet.jpg"
     },
     {
@@ -69,14 +69,14 @@
       "url": "garden-to-table.html",
       "date": "2026-12-29T22:22:19-05:00",
       "description": "Add zone 6 guide to growing large garlic",
-      "image": "img-cyberpathways-careers/038.jpg"
+      "image": "img-cyberpathways-careers/022.jpg"
     },
     {
       "title": "Growing Large Garlic in Zone 6 | My Garden",
       "url": "garden-garlic.html",
       "date": "2026-12-29T22:22:19-05:00",
       "description": "Add zone 6 guide to growing large garlic",
-      "image": "img-cyberpathways-expansion/040.jpg"
+      "image": "img-cyberpathways-careers/038.jpg"
     },
     {
       "title": "Home Canning | My Garden",
@@ -97,7 +97,7 @@
       "url": "security-deadlines-2027.html",
       "date": "2026-12-29T14:20:43-05:00",
       "description": "Add 2027 security deadlines guide, fix garbled icons, refresh CISA and HIPAA content (#6)",
-      "image": "img-cyberpathways-expansion/119.jpg"
+      "image": "img-cyberpathways-expansion/040.jpg"
     },
     {
       "title": "CISO Mind Map 2025 & 2026",
@@ -146,7 +146,7 @@
       "url": "exercise-sheets.html",
       "date": "2026-12-28T20:46:51-05:00",
       "description": "Add Atholl Brose guide and remove yoga content",
-      "image": "img-cyberpathways-expansion/188.jpg"
+      "image": "img-cyberpathways-expansion/119.jpg"
     },
     {
       "title": "Identity & Access Management Career Path",
@@ -222,7 +222,8 @@
       "title": "Dan Reither: Leadership & Writing",
       "url": "about-dan.html",
       "date": "2026-12-28T18:42:53-05:00",
-      "description": "Remove location from About page"
+      "description": "Remove location from About page",
+      "image": "img-cyberpathways-expansion/188.jpg"
     },
     {
       "title": "AI Resources",
