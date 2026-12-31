@@ -41,11 +41,53 @@ baseCrops.push(
   ['Comfrey','comfrey-leaves.jpg','https://commons.wikimedia.org/wiki/File:Starr-140518-0543-Symphytum_officinale-leaves-Hamana_Pl_Haiku-Maui_%2825149468781%29.jpg','CC BY 3.0 US','Forest & Kim Starr','https://creativecommons.org/licenses/by/3.0/us/'],
   ['Chamomile','chamomile-flowers.jpg','https://commons.wikimedia.org/wiki/File:Matricaria_recutita_0.1_R.jpg','Public domain','Rob Hille','']
 ].forEach(([name, img, page, lic, author, licenseUrl]) => Object.assign(baseCrops.find(c => c.n === name), {img: 'img-garden/' + img, page, lic, author, licenseUrl}));
+// Seed-starting details per crop. Dates assume a May 5 last frost; keep them in step with each crop's `plant` text.
+// how: 'in' start indoors, 'out' sow in the garden, 'no' better from plants, crowns or cloves. o: sort order (month.day).
+const seedGuide = {
+  'Onions': {how:'in',o:2.10,sow:'Feb 10–24 (10–12 weeks before last frost)',depth:'¼ in',temp:'65–75°F',days:'7–14',out:'Late March–April',tip:'Pick long-day varieties for Pennsylvania. Trim tops to 4–5 in if they flop. Buy fresh seed every year.'},
+  'Rosemary': {how:'in',o:2.11,sow:'Feb 10–24 (10–12 weeks)',depth:'Surface; barely cover, needs light',temp:'65–70°F',days:'14–21 or more',out:'Mid–late May',tip:'Slow, with low germination, so sow extra. A nursery plant or cutting is much easier.'},
+  'Eggplant': {how:'in',o:2.24,sow:'Feb 24–Mar 10 (8–10 weeks)',depth:'¼ in',temp:'80–85°F',days:'7–14',out:'Late May–early June',tip:'Use a heat mat. Pot up once so growth never stalls.'},
+  'Parsley': {how:'in',o:2.25,sow:'Feb 24–Mar 10 (8–10 weeks)',depth:'¼ in',temp:'about 70°F',days:'14–28',out:'April, once hardened off',tip:'Soak seed overnight and be patient. You can also sow outdoors in March–April.'},
+  'Thyme': {how:'in',o:2.26,sow:'Feb 24–Mar 10 (8–10 weeks)',depth:'Surface; needs light',temp:'about 70°F',days:'14–21',out:'Mid-May',tip:'Seed is tiny. Sow a pinch per cell and water from below.'},
+  'Oregano': {how:'in',o:2.27,sow:'Feb 24–Mar 10 (8–10 weeks)',depth:'Surface; needs light',temp:'60–70°F',days:'7–14',out:'Mid-May',tip:'Flavor varies from seed. Buy or divide a plant you have tasted if flavor matters most.'},
+  'Chives': {how:'in',o:2.28,sow:'Feb 24–Mar 10 (8–10 weeks)',depth:'¼ in; cover, prefers dark',temp:'about 70°F',days:'7–14',out:'April',tip:'Sow 10–15 seeds per cell and plant the clump whole.'},
+  'Sage': {how:'in',o:3.01,sow:'Late Feb–Mar 24 (6–10 weeks)',depth:'¼ in',temp:'about 70°F',days:'7–21',out:'Mid-May',tip:'Use fresh seed and let the surface dry slightly between waterings.'},
+  'San Marzano tomatoes': {how:'in',o:3.10,sow:'Mar 10–24 (6–8 weeks)',depth:'¼ in',temp:'70–80°F',days:'5–10',out:'Mid–late May',tip:'Pot up when true leaves appear and bury the stem deeper each time. Starting earlier gives leggy plants.'},
+  'Grape tomatoes': {how:'in',o:3.11,sow:'Mar 10–24 (6–8 weeks)',depth:'¼ in',temp:'70–80°F',days:'5–10',out:'Mid–late May',tip:'Very productive, so 2–3 plants are plenty for most homes. Pot up deep.'},
+  'Slicing tomatoes (Big Boy and others)': {how:'in',o:3.12,sow:'Mar 10–24 (6–8 weeks)',depth:'¼ in',temp:'70–80°F',days:'5–10',out:'Mid–late May',tip:'Label every cell. Big Boy is a hybrid, so buy seed rather than saving it; Brandywine can be saved.'},
+  'Broccoli': {how:'in',o:3.13,sow:'Spring: Mar 10–24. Fall: June–July',depth:'¼–½ in',temp:'65–75°F',days:'4–10',out:'Spring: April. Fall: July–August',tip:'Grow seedlings cool and bright. Set them out while young, at 4–6 weeks.'},
+  'Basil': {how:'in',o:3.24,sow:'Mar 24–Apr 7 (4–6 weeks)',depth:'⅛–¼ in',temp:'70–75°F',days:'5–10',out:'Mid–late May',tip:'Pinch above the second set of leaves. Hates cold, so do not rush it outside.'},
+  'Hot peppers': {how:'in',o:3.20,sow:'Mid–late March (about 8 weeks before planting out)',depth:'¼ in',temp:'80–85°F',days:'7–21; superhots can take longer',out:'Mid–late May, nights above 50°F',tip:'Use a heat mat. Start superhots 2–4 weeks sooner.',guide:'garden-hot-peppers.html'},
+  'Cauliflower': {how:'in',o:5.25,sow:'Fall crop: late May–June',depth:'¼–½ in',temp:'65–75°F',days:'4–10',out:'Late July–early August',tip:'Keep seedlings growing without a check; stress causes tiny heads.'},
+  'Brussels sprouts': {how:'in',o:5.20,sow:'Fall crop: May–June',depth:'¼–½ in',temp:'65–75°F',days:'4–10',out:'Mid-June–early July',tip:'Start in a shaded, airy spot outdoors if the house is too warm. Cover against cabbage moths.'},
+  'Radishes': {how:'out',o:3.15,sow:'March–April; again late August–September',depth:'¼–½ in',temp:'Soil 45°F or warmer',days:'3–10',out:'Stays put',tip:'Sow a short row every 1–2 weeks. Thin to 1–2 in.'},
+  'Red beets': {how:'out',o:4.10,sow:'April–May; again July–August',depth:'½ in',temp:'Soil 50°F or warmer',days:'5–14',out:'Stays put',tip:'Soak seed for a few hours. Each cluster makes several seedlings, so thin to 2–3 in.'},
+  'Dill': {how:'out',o:4.12,sow:'From April, every 2–3 weeks',depth:'Surface to ⅛ in; light helps',temp:'60–70°F',days:'10–21',out:'Stays put',tip:'Dislikes transplanting. Let a few plants drop seed for next year.'},
+  'Chamomile': {how:'out',o:4.14,sow:'April–May, or indoors in late March',depth:'Surface; needs light',temp:'60–70°F',days:'7–14',out:'Early–mid May if started indoors',tip:'Press seed into damp soil and mist. It self-seeds freely.'},
+  'Pickling cucumbers': {how:'out',o:5.25,sow:'Late May–June, or indoors about 3 weeks before planting',depth:'½–1 in',temp:'Soil 65°F or warmer',days:'3–10',out:'Late May–June',tip:'If you start indoors, use paper or peat pots so the roots are not disturbed.'},
+  'Garlic': {how:'no',o:1,sow:'Plant cloves late October–early November',depth:'2–3 in, point up',temp:'—',days:'Roots in fall, shoots in spring',out:'—',tip:'Garlic is grown from cloves, not seed. Save your biggest bulbs to replant.',guide:'garden-garlic.html'},
+  'Jersey asparagus': {how:'no',o:2,sow:'Plant crowns March–April',depth:'See crop card',temp:'Seed: 70–80°F',days:'Seed: 7–21',out:'Seedlings need about a year before they go in the bed',tip:'Crowns save a year. Jersey types are hybrids, so saved seed will not match the parent.'},
+  'Strawberries': {how:'no',o:3,sow:'Plant crowns April–early May. Alpine seed: chill 3–4 weeks, then sow mid-January–early February',depth:'Seed: surface; needs light',temp:'Seed: 65–75°F',days:'Seed: 14–28 or more',out:'After last frost',tip:'Garden varieties do not come true from saved seed. Alpine types are the good ones to start from seed.'},
+  'Blueberries': {how:'no',o:4,sow:'Plant shrubs in early spring or fall',depth:'—',temp:'—',days:'Seed needs weeks of cold first',out:'—',tip:'Seedlings do not match the parent and take years to fruit. Buy two or more named varieties.'},
+  'Comfrey': {how:'no',o:5,sow:'Plant root cuttings in April–May',depth:'2–4 in',temp:'—',days:'—',out:'—',tip:'Choose a sterile type from root cuttings. Seed-grown comfrey spreads and is hard to remove.'}
+};
 const $ = id => document.getElementById(id);
 const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
 const store = { get: k => { try { return localStorage.getItem(k); } catch (e) { return null; } }, set: (k, v) => { try { localStorage.setItem(k, v); } catch (e) {} }, del: k => { try { localStorage.removeItem(k); } catch (e) {} } };
 const loadCustom = () => { try { return JSON.parse(store.get('garden-custom-crops') || '[]'); } catch (e) { return []; } };
 let view = 'all', sel = null;
+const seedText = c => {
+  const s = seedGuide[c.n];
+  if (!s) return '';
+  if (s.how === 'no') return `Better from plants, crowns or cloves. ${s.tip}`;
+  return `${s.how === 'in' ? 'Start indoors' : 'Sow outdoors'}: ${s.sow}. Depth: ${s.depth}. Sprouts in ${s.days} days at ${s.temp.replace(/^Soil/, 'soil')}. ${s.tip}`;
+};
+function renderSeedChart() {
+  const groups = [['in', 'Start indoors, in sowing order'], ['out', 'Sow straight into the garden'], ['no', 'Better from plants, crowns or cloves']];
+  $('seedChartBody').innerHTML = groups.map(([how, label]) => `<tr class="garden-chart-group"><th scope="rowgroup" colspan="7">${label}</th></tr>` +
+    Object.entries(seedGuide).filter(([, s]) => s.how === how).sort((a, b) => a[1].o - b[1].o).map(([name, s]) =>
+      `<tr><th scope="row">${s.guide ? `<a href="${esc(s.guide)}">${esc(name)}</a>` : esc(name)}</th>${[s.sow, s.depth, s.temp, s.days, s.out, s.tip].map(v => `<td>${esc(v)}</td>`).join('')}</tr>`).join('')).join('');
+}
 const typeLabel = c => c.cat === 'perennial' ? 'Permanent planting' : c.cat === 'herb' ? 'Herb' : 'Annual vegetable';
 const seasonLabel = c => c.season === 'spring' ? 'Spring planting' : c.season === 'fall' ? 'Fall planting' : 'Warm-season planting';
 const MN = ['J','F','M','A','M','J','J','A','S','O','N','D'];
@@ -60,7 +102,7 @@ function card(c) {
 <div class="stats"><div><b>Matures</b><span>${esc(c.mature || '-')}</span></div><div><b>Spacing</b><span>${esc(c.space || '-')}</span></div><div><b>Season</b><span>${seasonLabel(c).replace(' planting', '')}</span></div></div>
 ${cal(c)}
 <table class="spec"><tbody>
-${row('&#x1F331;', 'When to plant', c.plant)}${row('&#x1F9FA;', 'When to harvest', c.harvest)}${row('&#x1F9EA;', 'Best fertilizer', c.feed)}${row('&#x2600;&#xFE0F;', 'Site and soil', c.sun)}${row('&#x1F91D;', 'Good partners', c.with)}${row('&#x26D4;', 'Keep away / avoid', c.avoid)}${row('&#x1F527;', 'Ongoing care', c.care)}${row('&#x1F9EC;', 'Plant family', c.family)}
+${row('&#x1F331;', 'When to plant', c.plant)}${row('&#x1FAB4;', 'From seed', seedText(c))}${row('&#x1F9FA;', 'When to harvest', c.harvest)}${row('&#x1F9EA;', 'Best fertilizer', c.feed)}${row('&#x2600;&#xFE0F;', 'Site and soil', c.sun)}${row('&#x1F91D;', 'Good partners', c.with)}${row('&#x26D4;', 'Keep away / avoid', c.avoid)}${row('&#x1F527;', 'Ongoing care', c.care)}${row('&#x1F9EC;', 'Plant family', c.family)}
 </tbody></table>
 ${c.guide ? `<p><a class="btn btn-secondary" href="${esc(c.guide)}">${esc(c.guideText)}</a></p>` : ''}
 <details><summary>My notes for this crop</summary><textarea class="crop-note" data-key="${esc(c.n)}" placeholder="Variety, bed location, planting date, fertilizer used, yield, pests, what to change next year"></textarea></details>${credit}</div></article>`;
@@ -131,5 +173,10 @@ $('printChartBtn').addEventListener('click', () => {
   document.body.classList.add('print-chart');
   window.print();
 });
-window.addEventListener('afterprint', () => document.body.classList.remove('print-chart'));
+$('printSeedBtn').addEventListener('click', () => {
+  document.body.classList.add('print-seed');
+  window.print();
+});
+window.addEventListener('afterprint', () => document.body.classList.remove('print-chart', 'print-seed'));
+renderSeedChart();
 render();

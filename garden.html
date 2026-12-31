@@ -9,7 +9,7 @@
 <meta property="og:url" content="https://danreither.win/garden.html">
 <meta property="og:image" content="https://danreither.win/dan-reither-cyberpro.png">
 <meta name="twitter:card" content="summary"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"><link rel="stylesheet" href="styles.css?v=guide-20261230"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="garden.css?v=10">
+<link rel="stylesheet" href="garden.css?v=11">
 </head>
 <body>
 <div class="grid-bg"></div>
@@ -24,7 +24,7 @@
 <div class="hero-badge">A personal growing journal</div>
 <h1>My <span class="gradient-text">Garden.</span></h1>
 <p class="hero-sub">A practical home reference for what to plant, when to plant and harvest, how long each crop takes, how to feed it, and what to grow beside it. Built around the Lehigh Valley season, with room for your own notes and your own crops.</p>
-<div class="pathway-footer-links"><a class="btn btn-primary" href="#guide">Open the growing guide &darr;</a><a class="btn btn-secondary" href="#planting-chart">Planting chart</a><a class="btn btn-secondary" href="garden-garlic.html">Grow large garlic</a><a class="btn btn-secondary" href="#preserving-and-peppers">Canning &amp; hot peppers</a><a class="btn btn-secondary" href="#add-crop">Add your own crop</a></div>
+<div class="pathway-footer-links"><a class="btn btn-primary" href="#guide">Open the growing guide &darr;</a><a class="btn btn-secondary" href="#seed-starting">Seed starting</a><a class="btn btn-secondary" href="#planting-chart">Planting chart</a><a class="btn btn-secondary" href="garden-garlic.html">Grow large garlic</a><a class="btn btn-secondary" href="#preserving-and-peppers">Canning &amp; hot peppers</a><a class="btn btn-secondary" href="#add-crop">Add your own crop</a></div>
 </div>
 </section>
 
@@ -58,7 +58,36 @@
 </div>
 </section>
 
-<section class="section section-alt">
+<section class="section section-alt" id="seed-starting">
+<div class="container">
+<div class="section-header"><span class="section-tag">From seed</span><h2>Seed starting guide</h2>
+<p>When and how to start every crop in this garden, plus hot peppers. Dates count back from a May 5 last frost near Easton. Shift them if your spot runs warmer or colder, and let the seed packet win if it disagrees.</p></div>
+<div class="card-grid seed-steps">
+<article class="card"><h3>1. Set up</h3><p>Use clean trays with drainage and fresh, damp seed-starting mix, not garden soil. Label every cell with the variety and date.</p></article>
+<article class="card"><h3>2. Sow</h3><p>Plant 2&ndash;3 seeds per cell, about twice as deep as the seed is wide. Press tiny seeds and light-loving seeds onto the surface.</p></article>
+<article class="card"><h3>3. Keep warm and damp</h3><p>Cover the tray and keep the mix evenly moist, never soggy. A heat mat helps eggplant and peppers. Take the cover off as soon as seeds sprout.</p></article>
+<article class="card"><h3>4. Give bright light</h3><p>Run a light 14&ndash;16 hours a day, a few inches above the plants, and raise it as they grow. A windowsill alone usually gives weak, leggy seedlings.</p></article>
+<article class="card"><h3>5. Feed, thin and pot up</h3><p>Snip to one plant per cell. When true leaves appear, move plants to bigger pots if crowded and feed with a weak liquid fertilizer.</p></article>
+<article class="card"><h3>6. Harden off</h3><p>Over 7&ndash;10 days, move plants from shade to sun a few hours longer each day. Transplant on a cloudy day or late afternoon, then water well.</p></article>
+</div>
+<h3 class="seed-heading">Seed starting chart</h3>
+<button class="btn btn-secondary garden-chart-print" type="button" id="printSeedBtn">Print seed starting chart</button>
+<p class="garden-note garden-chart-screen-tip">Scroll the chart sideways on smaller screens. Each crop card above also has a From seed row.</p>
+<div class="garden-chart-scroll" role="region" aria-label="Seed starting chart, scroll horizontally" tabindex="0">
+<table class="garden-chart seed-chart"><caption>Seed starting by crop, for a May 5 last frost</caption><thead><tr><th scope="col">Crop</th><th scope="col">When to sow</th><th scope="col">Depth</th><th scope="col">Temperature</th><th scope="col">Days to sprout</th><th scope="col">Move outside</th><th scope="col">Tips</th></tr></thead><tbody id="seedChartBody"></tbody></table>
+</div>
+<h3 class="seed-heading">Quick fixes</h3>
+<ul class="seed-fixes">
+<li><strong>Tall, floppy seedlings:</strong> move the light closer and keep the room a little cooler.</li>
+<li><strong>Seedlings collapse at the soil line:</strong> this is damping off. Remove them, water less, add airflow and start again with clean trays and fresh mix.</li>
+<li><strong>Nothing sprouts:</strong> check temperature, depth and seed age. To test old seed, fold 10 seeds in a damp paper towel somewhere warm and count how many sprout.</li>
+<li><strong>Pale or purple leaves:</strong> feed lightly, and check that the mix is not cold or soggy.</li>
+</ul>
+<p class="garden-note">Sources: <a href="https://extension.psu.edu/starting-your-summer-vegetable-garden-seeds-or-transplants" target="_blank" rel="noopener noreferrer">Penn State Extension</a> &middot; <a href="https://extension.umd.edu/resource/started-seed-indoors" target="_blank" rel="noopener noreferrer">University of Maryland Extension</a> &middot; <a href="https://yardandgarden.extension.iastate.edu/how-to/how-successfully-start-seed-indoors" target="_blank" rel="noopener noreferrer">Iowa State Extension</a> &middot; <a href="https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors" target="_blank" rel="noopener noreferrer">University of Minnesota Extension</a> &middot; <a href="https://extension.illinois.edu/news-releases/start-herb-seeds-indoors" target="_blank" rel="noopener noreferrer">Illinois Extension: herbs</a> &middot; <a href="https://www.johnnyseeds.com/growers-library/herbs/library-herbs-direct-market.html" target="_blank" rel="noopener noreferrer">Johnny&rsquo;s: herb germination</a></p>
+</div>
+</section>
+
+<section class="section">
 <div class="container">
 <div class="section-header"><span class="section-tag">Season at a glance</span><h2>A planning rhythm for the Lehigh Valley</h2></div>
 <div class="card-grid months">
@@ -144,6 +173,6 @@
 </div>
 </footer>
 <script src="script.js?v=guide-20261230b"></script>
-<script src="garden.js?v=11"></script>
+<script src="garden.js?v=12"></script>
 </body>
 </html>

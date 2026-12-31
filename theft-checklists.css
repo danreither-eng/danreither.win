@@ -7,7 +7,10 @@
 .theft-urgent a { border-color: #e26464; }
 .theft-unit .prep-illustration { height: auto; }
 .pathway-hero .theft-urgent { margin-bottom: 1.25rem; }
+.theft-unit .howto { text-decoration: underline; text-underline-offset: .15em; }
 @media print {
+  .theft-unit .prep-checklist a.howto { text-decoration: none; }
+  .theft-unit .prep-checklist a.howto::after { content: none; }
   .theft-unit .prep-checklist li { margin: .2rem 0; line-height: 1.25; }
   .theft-unit .prep-checklist label { line-height: 1.25; }
   .theft-unit > p { margin: .2rem 0 .4rem; }
