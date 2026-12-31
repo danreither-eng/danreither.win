@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-31T15:30:14.828Z",
+  "generatedAt": "2026-12-31T15:31:35.112Z",
   "updates": [
+    {
+      "title": "Drip Irrigation for the Home Garden | My Garden",
+      "url": "garden-drip-irrigation.html",
+      "date": "2026-12-31T10:30:59-05:00",
+      "description": "Add Bluetooth and Wi-Fi smart timers to drip guide",
+      "image": "img-drip-irrigation/why.jpg"
+    },
     {
       "title": "My Garden | Personal Growing Guide",
       "url": "garden.html",
       "date": "2026-12-31T07:28:16-05:00",
       "description": "Add ground cherry and cape gooseberry cards and health benefits to garden",
       "image": "img-seed-starting/setup.jpg"
-    },
-    {
-      "title": "Drip Irrigation for the Home Garden | My Garden",
-      "url": "garden-drip-irrigation.html",
-      "date": "2026-12-31T07:06:05-05:00",
-      "description": "Add drip irrigation guide with calculator and printable lists",
-      "image": "img-drip-irrigation/why.jpg"
     },
     {
       "title": "Growing Large Garlic in Zone 6 | My Garden",
