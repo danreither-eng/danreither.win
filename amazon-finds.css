@@ -1,0 +1,70 @@
+.finds-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 1rem; }
+.finds-page .section { scroll-margin-top: 70px; }
+.finds-item { position: relative; display: flex; align-items: center; gap: 1rem; padding: .8rem; border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); }
+.finds-item:hover { border-color: var(--accent); }
+.finds-picture { display: grid; flex: 0 0 112px; place-items: center; width: 112px; height: 112px; padding: 6px; border-radius: 8px; background: #fff; }
+.finds-sheet { width: 100%; height: 100%; background: url("img-guide-cards/amazon-finds.jpg") 0 0 / 900% 600% no-repeat; }
+.finds-nopic { color: #334155; font-weight: 700; }
+.finds-body { min-width: 0; }
+.finds-body h3 { margin: 0 0 .35rem; font-size: 1rem; line-height: 1.35; }
+.finds-body h3 a { color: var(--accent-bright); }
+.finds-body p { margin: 0; color: var(--text-muted); font-size: .87rem; line-height: 1.45; }
+.finds-body p a, .finds-page .section-header a { color: var(--accent-bright); text-decoration: underline; }
+.finds-item a:focus-visible { outline: 2px solid var(--accent-bright); outline-offset: 3px; }
+[data-theme="light"] .finds-body a, [data-theme="light"] .finds-page .section-header a { color: #1d4ed8; }
+.finds-note h2 { margin-bottom: .6rem; font-size: 1.25rem; }
+.finds-note p { max-width: 760px; margin-bottom: .7rem; color: var(--text-muted); font-size: .92rem; }
+.finds-p1 { background-position: 0% 0%; }
+.finds-p2 { background-position: 12.5% 0%; }
+.finds-p3 { background-position: 25% 0%; }
+.finds-p4 { background-position: 37.5% 0%; }
+.finds-p5 { background-position: 50% 0%; }
+.finds-p6 { background-position: 62.5% 0%; }
+.finds-p7 { background-position: 75% 0%; }
+.finds-p8 { background-position: 87.5% 0%; }
+.finds-p9 { background-position: 100% 0%; }
+.finds-p10 { background-position: 0% 20%; }
+.finds-p11 { background-position: 12.5% 20%; }
+.finds-p12 { background-position: 25% 20%; }
+.finds-p13 { background-position: 37.5% 20%; }
+.finds-p14 { background-position: 50% 20%; }
+.finds-p15 { background-position: 62.5% 20%; }
+.finds-p16 { background-position: 75% 20%; }
+.finds-p17 { background-position: 87.5% 20%; }
+.finds-p18 { background-position: 100% 20%; }
+.finds-p19 { background-position: 0% 40%; }
+.finds-p20 { background-position: 12.5% 40%; }
+.finds-p21 { background-position: 25% 40%; }
+.finds-p22 { background-position: 37.5% 40%; }
+.finds-p23 { background-position: 50% 40%; }
+.finds-p24 { background-position: 62.5% 40%; }
+.finds-p25 { background-position: 75% 40%; }
+.finds-p26 { background-position: 87.5% 40%; }
+.finds-p27 { background-position: 100% 40%; }
+.finds-p28 { background-position: 0% 60%; }
+.finds-p29 { background-position: 12.5% 60%; }
+.finds-p30 { background-position: 25% 60%; }
+.finds-p31 { background-position: 37.5% 60%; }
+.finds-p32 { background-position: 50% 60%; }
+.finds-p33 { background-position: 62.5% 60%; }
+.finds-p34 { background-position: 75% 60%; }
+.finds-p35 { background-position: 87.5% 60%; }
+.finds-p36 { background-position: 100% 60%; }
+.finds-p37 { background-position: 0% 80%; }
+.finds-p38 { background-position: 12.5% 80%; }
+.finds-p39 { background-position: 25% 80%; }
+.finds-p40 { background-position: 37.5% 80%; }
+.finds-p41 { background-position: 50% 80%; }
+.finds-p42 { background-position: 62.5% 80%; }
+.finds-p43 { background-position: 75% 80%; }
+.finds-p44 { background-position: 87.5% 80%; }
+.finds-p45 { background-position: 100% 80%; }
+.finds-p46 { background-position: 0% 100%; }
+.finds-p47 { background-position: 12.5% 100%; }
+.finds-p48 { background-position: 25% 100%; }
+.finds-p49 { background-position: 37.5% 100%; }
+.finds-p50 { background-position: 50% 100%; }
+.finds-p51 { background-position: 62.5% 100%; }
+.finds-p52 { background-position: 75% 100%; }
+.finds-p53 { background-position: 87.5% 100%; }
+.finds-p54 { background-position: 100% 100%; }
