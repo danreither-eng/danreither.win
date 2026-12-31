@@ -205,7 +205,8 @@
     ['Emergency Prep', 'emergency-preparedness.html'],
     ['Events', 'cyber-events.html'],
     ['Red Team Guide', 'red-team-field-guide.html'],
-    ['Blue Team Guide', 'blue-team-field-guide.html']
+    ['Blue Team Guide', 'blue-team-field-guide.html'],
+    ['Worth Bringing Home', 'amazon-finds.html']
   ].forEach(([label, href]) => {
     const link = document.createElement('a');
     link.href = href;

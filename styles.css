@@ -2000,7 +2000,7 @@ section[id] {
 .site-nav-ready .logo-text { position: static; width: auto; height: auto; overflow: visible; clip-path: none; white-space: nowrap; }
 .site-nav-ready .site-nav-menu > summary, .site-nav-ready .site-search > summary { font-size: .875rem; gap: .4rem; padding: .45rem .7rem; }
 .site-nav-local { display: block; margin-bottom: .6rem; }
-.site-quick-links { display: flex; align-items: center; justify-content: center; gap: .35rem; overflow-x: auto; padding: .35rem 0 0; border-top: 1px solid var(--border); scrollbar-width: thin; scrollbar-color: var(--border-light) transparent; }
+.site-quick-links { display: flex; align-items: center; justify-content: safe center; gap: .35rem; overflow-x: auto; padding: .35rem 0 0; border-top: 1px solid var(--border); scrollbar-width: thin; scrollbar-color: var(--border-light) transparent; }
 .site-quick-links::-webkit-scrollbar { height: 3px; }
 .site-quick-links::-webkit-scrollbar-thumb { border-radius: 3px; background: var(--border-light); }
 .site-quick-links a { flex: 0 0 auto; padding: .3rem .6rem; border-radius: .45rem; color: var(--text-muted); font-size: .8rem; font-weight: 600; text-decoration: none; white-space: nowrap; }
