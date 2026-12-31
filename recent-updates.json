@@ -1,6 +1,13 @@
 {
-  "generatedAt": "2026-12-31T21:52:45.100Z",
+  "generatedAt": "2026-12-31T22:03:28.865Z",
   "updates": [
+    {
+      "title": "Site navigation and search",
+      "url": "index.html#update-radar",
+      "date": "2026-12-31T17:03:03-05:00",
+      "description": "Add Worth Bringing Home to the top bar",
+      "image": "img-cyberpathways-expansion/011.jpg"
+    },
     {
       "title": "Worth Bringing Home | Beyond the Screen",
       "url": "amazon-finds.html",
@@ -21,13 +28,6 @@
       "date": "2026-12-31T16:27:27-05:00",
       "description": "Refresh Worth Bringing Home card",
       "image": "img-beyond/garden.jpg"
-    },
-    {
-      "title": "Site navigation and search",
-      "url": "index.html#update-radar",
-      "date": "2026-12-31T16:15:07-05:00",
-      "description": "Introduce Worth Bringing Home",
-      "image": "img-cyberpathways-expansion/011.jpg"
     },
     {
       "title": "Life Hacks: Home, Work, Money & Every Age | Beyond the Screen",
