@@ -1,6 +1,13 @@
 {
-  "generatedAt": "2026-12-31T12:06:24.798Z",
+  "generatedAt": "2026-12-31T12:28:35.841Z",
   "updates": [
+    {
+      "title": "My Garden | Personal Growing Guide",
+      "url": "garden.html",
+      "date": "2026-12-31T07:28:16-05:00",
+      "description": "Add ground cherry and cape gooseberry cards and health benefits to garden",
+      "image": "img-seed-starting/setup.jpg"
+    },
     {
       "title": "Drip Irrigation for the Home Garden | My Garden",
       "url": "garden-drip-irrigation.html",
@@ -28,13 +35,6 @@
       "date": "2026-12-31T07:06:05-05:00",
       "description": "Add drip irrigation guide with calculator and printable lists",
       "image": "img-peppers/guide-heat-scale.jpg"
-    },
-    {
-      "title": "My Garden | Personal Growing Guide",
-      "url": "garden.html",
-      "date": "2026-12-31T07:06:05-05:00",
-      "description": "Add drip irrigation guide with calculator and printable lists",
-      "image": "img-seed-starting/setup.jpg"
     },
     {
       "title": "Site navigation and search",
