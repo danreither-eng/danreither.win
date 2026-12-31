@@ -8,3 +8,15 @@
 .personal-photo-credits a{color:var(--accent-bright);text-decoration:underline}
 #western-road-trip p a{color:var(--accent-bright)}
 [data-theme="light"] #western-road-trip p a{color:#1d4ed8}
+.picks-disclosure{margin-bottom:1.25rem;border-left:4px solid var(--accent-bright)}
+.picks-disclosure p{margin:0}
+.picks-preview-banner{margin-bottom:1rem;border-left:4px solid #edb65e}
+.picks-preview-banner p{margin:0}
+.picks-reviewed{color:var(--text-muted);font-size:.9rem;margin:0 0 1rem}
+.picks-card{display:flex;flex-direction:column}
+.picks-card .card-link{margin-top:auto}
+.picks-badge{align-self:flex-start;font-size:.75rem;font-weight:700;padding:.2rem .55rem;border-radius:999px;background:rgba(237,182,94,.18);color:#edb65e;margin-bottom:.6rem}
+.picks-note{color:var(--text-muted);font-size:.85rem;font-style:italic}
+.picks-pending{color:var(--text-muted)}
+.picks-back{margin-top:1.5rem}
+.picks-back a{color:var(--accent-bright)}

@@ -47,6 +47,7 @@ The root `favicon.ico` supplies the shield for pages without an explicit icon. I
 - `career-grc.html`, `career-iam.html` and `career-network-security.html` are career path guides. The IAM guide includes a passkeys deep dive; recheck its NIST, CISA and Microsoft links when guidance changes. Every card has its own photo, recorded in `img-career-paths/sources.json`. Review the BLS pay and outlook figures each year.
 - `theft-checklists.html` covers a stolen wallet or purse, a stolen phone (with iPhone, Galaxy, Pixel and other Android steps), a stolen car and a home break-in. Links to official how-to pages use the `howto` class, which hides their addresses in print. It reuses the emergency preparedness styles and print script; photo sources are in `img-theft-checklists/sources.json`. Recheck the FTC, NHTSA and PennDOT details yearly, and the phone menus after major iOS and Android releases.
 - Motorcycle card photo attributions are listed in the expandable photo credits on `motorcycles.html`; update the credits when replacing an image.
+- `amazon-picks.html` (My Amazon Picks, linked from Beyond the Screen) is generated from `amazon-picks.json` by `node build-amazon-picks.js`; edit the JSON, never the page. Set `trackingId` to the Amazon Associates tracking ID, give each pick its 10-character ASIN, and mark it `live` once confirmed. Suggested and retired picks stay off the public page; `node build-amazon-picks.js --preview <file>` writes a review copy outside the repository that shows them. Keep the Associates disclosure, the "(paid link)" labels and `rel="sponsored noopener"`, link with plain `amazon.com/dp/` addresses (no shorteners), and don't add prices or Amazon product images. Review the picks monthly and update `lastReviewed` and each pick's `lastChecked`. `node --test test-amazon-picks.js` checks the page matches the data.
 - Edit `index.html` to add/remove links or change copy.
 - Update the homepage footer's revision date in `index.html` when publishing a new revision. This static site has no build-time version stamping.
 - Review the weekly picks, social profile links, and `security.txt` expiration when publishing. Update `Expires` in `security.txt` annually.
@@ -59,7 +60,7 @@ The root `favicon.ico` supplies the shield for pages without an explicit icon. I
 - Adjust colors and spacing in `styles.css` (CSS variables at the top).
 - Theme toggle (dark/light) is built-in and remembers preference.
 
-Built as a static resource hub and threat guide — no trackers or backend. SPF, DKIM, and DMARC are DNS records and are not configured by this website; add them only if sending email from `danreither.win`.
+Built as a static resource hub and threat guide — no trackers or backend. My Amazon Picks links carry an Amazon Associates tag; Amazon, not this site, may set cookies after a visitor follows one. SPF, DKIM, and DMARC are DNS records and are not configured by this website; add them only if sending email from `danreither.win`.
 
 ## Daily Intel Board Worker
 

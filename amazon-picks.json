@@ -1,0 +1,129 @@
+{
+  "_howTo": "Edit this file, then run: node build-amazon-picks.js. Only items with status \"live\" and an ASIN appear on the page, and only once trackingId is set. Use \"suggested\" for ideas you haven't confirmed and \"retired\" for picks you've dropped. lastChecked is the date you last confirmed the link works and the item is still one you'd recommend.",
+  "trackingId": "",
+  "lastReviewed": "",
+  "categories": [
+    {
+      "id": "security-at-home",
+      "title": "Security at home",
+      "blurb": "Simple upgrades that make everyday accounts much harder to take over.",
+      "items": [
+        {
+          "name": "Yubico YubiKey 5 NFC",
+          "asin": "",
+          "why": "A physical security key is the most reliable defense I know against phishing. It works over USB or a tap on your phone, and registering a spare means you are never locked out.",
+          "note": "",
+          "status": "suggested",
+          "lastChecked": ""
+        }
+      ]
+    },
+    {
+      "id": "study-and-career",
+      "title": "Certification study",
+      "blurb": "The references I reach for when preparing for an exam or helping others prepare.",
+      "items": [
+        {
+          "name": "ISC2 CISSP Official Study Guide (Sybex)",
+          "asin": "",
+          "why": "The most complete single reference for all eight CISSP domains. It anchors the study sessions I lead with our ISC2 chapter, and it rewards a steady chapter-by-chapter pace.",
+          "note": "",
+          "status": "suggested",
+          "lastChecked": ""
+        },
+        {
+          "name": "ISC2 CISSP Official Practice Tests (Sybex)",
+          "asin": "",
+          "why": "Domain-by-domain question sets that reveal exactly where to focus next. Pairing them with the study guide turns reading into real exam readiness.",
+          "note": "",
+          "status": "suggested",
+          "lastChecked": ""
+        }
+      ]
+    },
+    {
+      "id": "power-and-resilience",
+      "title": "Power & resilience",
+      "blurb": "Keeping the essentials running when the grid does not.",
+      "items": [
+        {
+          "name": "BLUETTI Apex 300 home battery",
+          "asin": "",
+          "why": "A serious home battery that can carry the boiler, refrigerator and freezer through an outage. Have a licensed electrician plan and install any connection to your home's wiring.",
+          "note": "Confirm you bought it and that it's sold on Amazon.",
+          "status": "suggested",
+          "lastChecked": ""
+        }
+      ]
+    },
+    {
+      "id": "garden-and-yard",
+      "title": "Garden & yard",
+      "blurb": "Gear that has earned its place in my garden.",
+      "items": [
+        {
+          "name": "Rain Bird Easy Fit drip faucet connection kit (FCKIT-1PK)",
+          "asin": "",
+          "why": "The easiest way to start drip irrigation. The built-in pressure regulator and filter take the guesswork out of the first connection, and the beds stay evenly watered all summer.",
+          "note": "",
+          "status": "suggested",
+          "lastChecked": ""
+        },
+        {
+          "name": "Rain Bird 6-port free-flow manifold (MANIFRE6S)",
+          "asin": "",
+          "why": "One spigot becomes six separate drip lines, so each bed gets exactly the water it needs.",
+          "note": "",
+          "status": "suggested",
+          "lastChecked": ""
+        },
+        {
+          "name": "Maygrove 53-gallon dual-chamber compost tumbler",
+          "asin": "",
+          "why": "Two chambers let one batch finish while the next one fills, and turning it takes seconds. It is a satisfying way to turn kitchen scraps into garden gold.",
+          "note": "",
+          "status": "suggested",
+          "lastChecked": ""
+        }
+      ]
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "blurb": "Small things that keep our cats happy and healthy.",
+      "items": [
+        {
+          "name": "Stainless steel cat water fountain (108 oz)",
+          "asin": "",
+          "why": "Stainless steel is easy to clean, the large reservoir means fewer refills, and it runs quietly. Our cats drink noticeably more from moving water.",
+          "note": "",
+          "status": "suggested",
+          "lastChecked": ""
+        }
+      ]
+    },
+    {
+      "id": "kitchen-and-grill",
+      "title": "Coffee & grill",
+      "blurb": "Dependable tools behind a great morning cup and a well-cooked dinner.",
+      "items": [
+        {
+          "name": "AeroPress coffee maker",
+          "asin": "",
+          "why": "Forgiving, fast and nearly unbreakable. It brews a rich, clean cup at home or on the road and cleans up in seconds.",
+          "note": "",
+          "status": "suggested",
+          "lastChecked": ""
+        },
+        {
+          "name": "ThermoWorks instant-read thermometer",
+          "asin": "",
+          "why": "Fast, accurate readings are the single biggest step toward consistently great barbecue, and this is the thermometer I trust.",
+          "note": "Confirm which ThermoWorks model you use before adding the ASIN.",
+          "status": "suggested",
+          "lastChecked": ""
+        }
+      ]
+    }
+  ]
+}
