@@ -1,12 +1,19 @@
 {
-  "generatedAt": "2026-12-31T11:18:31.242Z",
+  "generatedAt": "2026-12-31T11:27:22.679Z",
   "updates": [
     {
       "title": "Beyond the Screen",
       "url": "beyond-the-screen.html",
-      "date": "2026-12-31T06:18:11-05:00",
-      "description": "Add theft checklists for wallet, car and home",
+      "date": "2026-12-31T06:27:02-05:00",
+      "description": "Add stolen phone checklists by brand",
       "image": "img-beyond/garden.jpg"
+    },
+    {
+      "title": "Theft Checklists: Wallet, Phone, Car & Home | Beyond the Screen",
+      "url": "theft-checklists.html",
+      "date": "2026-12-31T06:27:02-05:00",
+      "description": "Add stolen phone checklists by brand",
+      "image": "img-theft-checklists/wallet.jpg"
     },
     {
       "title": "Site navigation and search",
@@ -14,13 +21,6 @@
       "date": "2026-12-31T06:18:11-05:00",
       "description": "Add theft checklists for wallet, car and home",
       "image": "img-cyberpathways-expansion/011.jpg"
-    },
-    {
-      "title": "Theft Checklists: Wallet, Car & Home | Beyond the Screen",
-      "url": "theft-checklists.html",
-      "date": "2026-12-31T06:18:11-05:00",
-      "description": "Add theft checklists for wallet, car and home",
-      "image": "img-theft-checklists/wallet.jpg"
     },
     {
       "title": "Best Lehigh Valley Restaurants | Beyond the Screen",
