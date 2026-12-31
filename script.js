@@ -86,6 +86,7 @@
       ['Fitness, gear & preparedness', [
         ['Exercise & Movement', 'exercise.html'],
         ['Printable Exercise Sheets', 'exercise-sheets.html'],
+        ['Life Hacks', 'life-hacks.html'],
         ['Emergency Preparedness', 'emergency-preparedness.html'],
         ['Theft Checklists', 'theft-checklists.html'],
         ['Everyday Carry', 'edc.html'],
