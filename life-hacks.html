@@ -18,7 +18,7 @@
 <link rel="stylesheet" href="styles.css?v=guide-20261230">
 <link rel="stylesheet" href="beyond-the-screen.css"><link rel="stylesheet" href="field-guides.css">
 <link rel="stylesheet" href="emergency-preparedness.css?v=item-photos-1">
-<link rel="stylesheet" href="life-hacks.css">
+<link rel="stylesheet" href="life-hacks.css?v=2">
 </head>
 <body>
 <div class="grid-bg"></div>
@@ -33,8 +33,9 @@
 <h1>Life <span class="gradient-text">hacks.</span></h1>
 <p class="hero-sub">264 small moves that save time, money and stress. Find them by how often you do them, by part of life, or by age and stage. Each one says how or why it works.</p>
 <div class="hack-find"><label for="hack-search">Find a hack</label><input type="search" id="hack-search" placeholder="Try sleep, laundry, interview or passport" autocomplete="off"><p id="hack-status" role="status"></p></div>
-<nav class="pathway-index" aria-label="Life hack groups"><a href="#rhythm">By how often</a><a href="#life">For everyday life</a><a href="#work">For work</a><a href="#ages">By age and stage</a><a href="#women-men">For women and for men</a><a href="#planners">Printable planners</a><a href="#sources">Sources</a></nav>
-<p>Do not try them all. Pick two or three, keep them for a month, then add more. Check items on screen or on paper. Checks are not saved when you leave the page.</p>
+<nav class="pathway-index" aria-label="Life hack groups"><a href="#rhythm">By how often</a><a href="#life">For everyday life</a><a href="#work">For work</a><a href="#ages">By age and stage</a><a href="#women-men">For women and for men</a><a href="#planners">Printable planners</a><a href="#websites">Life hack websites</a><a href="#sources">Sources</a></nav>
+<p>Do not try them all. Pick two or three, keep them for a month, then add more. Check items on screen or on paper. Your checks are saved in this browser on this device only.</p>
+<p class="hack-saved"><span id="hack-saved" role="status"></span> <button type="button" class="prep-print" id="hack-clear" hidden>Clear my checks</button></p>
 <button type="button" class="prep-print" id="hack-print-all">Print everything (30 sheets)</button>
 </div></section>
 
@@ -435,7 +436,33 @@
 <div class="hack-scroll" role="region" aria-label="Due date record; scroll horizontally if needed" tabindex="0"><table class="hack-table"><thead><tr><th scope="col">Item</th><th scope="col">Last done</th><th scope="col">Next due</th><th scope="col">Who or where</th></tr></thead><tbody><tr><th scope="row">Smoke alarms (10 years)</th><td></td><td></td><td></td></tr><tr><th scope="row">Carbon monoxide alarm</th><td></td><td></td><td></td></tr><tr><th scope="row">Furnace or AC filter</th><td></td><td></td><td></td></tr><tr><th scope="row">Water heater service</th><td></td><td></td><td></td></tr><tr><th scope="row">Passport</th><td></td><td></td><td></td></tr><tr><th scope="row">Driver license</th><td></td><td></td><td></td></tr><tr><th scope="row">Will and powers of attorney</th><td></td><td></td><td></td></tr><tr><th scope="row">Tetanus booster (10 years)</th><td></td><td></td><td></td></tr><tr><th scope="row">Dentist</th><td></td><td></td><td></td></tr><tr><th scope="row">Eye exam</th><td></td><td></td><td></td></tr><tr><th scope="row">Car inspection</th><td></td><td></td><td></td></tr><tr><th scope="row">Tire rotation</th><td></td><td></td><td></td></tr><tr><th scope="row">Car seat or helmet</th><td></td><td></td><td></td></tr><tr><th scope="row">Insurance review</th><td></td><td></td><td></td></tr><tr><th scope="row">&nbsp;</th><td></td><td></td><td></td></tr><tr><th scope="row">&nbsp;</th><td></td><td></td><td></td></tr><tr><th scope="row">&nbsp;</th><td></td><td></td><td></td></tr></tbody></table></div></section>
 </div></div></section>
 
-<section class="section section-alt" id="sources"><div class="container"><div class="section-header"><span class="section-tag">References</span><h2>Sources and notes</h2><p>Health and money tips here are general information, not personal medical, legal or financial advice. Ages and dates are for people at average risk in the United States. Last reviewed December 31, 2026.</p></div>
+<section class="section section-alt" id="websites"><div class="container">
+<div class="section-header"><span class="section-tag">Explore more</span><h2>Life hack websites worth your time</h2><p>Twelve places to learn from other people&rsquo;s experience, chosen for practical advice you can use. Each one is free to browse, though some run ads or earn from product links. Double-check any health, money, electrical or chemical tip before you try it.</p></div>
+<h3 class="hack-sites-title">Start here</h3>
+<div class="pathway-grid">
+<a class="card pathway-card hack-site" href="https://lifehacker.com/" target="_blank" rel="noopener noreferrer"><h4>Lifehacker</h4><p>The site that made the term popular, running since 2005. Practical tips on tech, home, money and health.</p><p class="hack-best">Best for: browsing for a new idea</p><span class="card-link">Visit site &rarr;</span></a>
+<a class="card pathway-card hack-site" href="https://www.wikihow.com/" target="_blank" rel="noopener noreferrer"><h4>wikiHow</h4><p>Illustrated step-by-step guides for almost any everyday task, from tying a tie to fixing a leak.</p><p class="hack-best">Best for: a clear how-to, right now</p><span class="card-link">Visit site &rarr;</span></a>
+<a class="card pathway-card hack-site" href="https://www.reddit.com/r/LifeProTips/" target="_blank" rel="noopener noreferrer"><h4>r/LifeProTips</h4><p>Millions of people trading short tips on Reddit. The comments often add a better way, or explain why a tip fails.</p><p class="hack-best">Best for: other people&rsquo;s experience</p><span class="card-link">Visit site &rarr;</span></a>
+<a class="card pathway-card hack-site" href="https://kk.org/cooltools/" target="_blank" rel="noopener noreferrer"><h4>Cool Tools</h4><p>Short reader recommendations of tools, gadgets and books that have proved useful over time.</p><p class="hack-best">Best for: finding the right tool</p><span class="card-link">Visit site &rarr;</span></a>
+</div>
+<h3 class="hack-sites-title">Home, food and fixing things</h3>
+<div class="pathway-grid">
+<a class="card pathway-card hack-site" href="https://www.apartmenttherapy.com/" target="_blank" rel="noopener noreferrer"><h4>Apartment Therapy</h4><p>Cleaning, organizing and small-space ideas, with real homes and reader tips.</p><p class="hack-best">Best for: cleaning and decluttering</p><span class="card-link">Visit site &rarr;</span></a>
+<a class="card pathway-card hack-site" href="https://www.familyhandyman.com/" target="_blank" rel="noopener noreferrer"><h4>Family Handyman</h4><p>Home repair and improvement projects explained for people who are not professionals.</p><p class="hack-best">Best for: house repairs and upkeep</p><span class="card-link">Visit site &rarr;</span></a>
+<a class="card pathway-card hack-site" href="https://www.ifixit.com/" target="_blank" rel="noopener noreferrer"><h4>iFixit</h4><p>Free, photo-by-photo repair guides for phones, laptops, appliances and more, written and improved by users.</p><p class="hack-best">Best for: fixing it instead of replacing it</p><span class="card-link">Visit site &rarr;</span></a>
+<a class="card pathway-card hack-site" href="https://www.instructables.com/" target="_blank" rel="noopener noreferrer"><h4>Instructables</h4><p>Do-it-yourself projects posted by the people who built them, with photos and comments.</p><p class="hack-best">Best for: weekend projects</p><span class="card-link">Visit site &rarr;</span></a>
+<a class="card pathway-card hack-site" href="https://www.budgetbytes.com/" target="_blank" rel="noopener noreferrer"><h4>Budget Bytes</h4><p>More than 1,700 recipes, with a cost for the whole recipe and for each serving.</p><p class="hack-best">Best for: cheaper dinners</p><span class="card-link">Visit site &rarr;</span></a>
+</div>
+<h3 class="hack-sites-title">Money, work and travel</h3>
+<div class="pathway-grid">
+<a class="card pathway-card hack-site" href="https://clark.com/" target="_blank" rel="noopener noreferrer"><h4>Clark Howard</h4><p>Plain advice on spending less, avoiding rip-offs and protecting your credit, from the longtime consumer advocate.</p><p class="hack-best">Best for: saving money</p><span class="card-link">Visit site &rarr;</span></a>
+<a class="card pathway-card hack-site" href="https://www.askamanager.org/" target="_blank" rel="noopener noreferrer"><h4>Ask a Manager</h4><p>Alison Green answers real workplace questions, with useful wording for awkward conversations.</p><p class="hack-best">Best for: job and office problems</p><span class="card-link">Visit site &rarr;</span></a>
+<a class="card pathway-card hack-site" href="https://www.ricksteves.com/travel-tips" target="_blank" rel="noopener noreferrer"><h4>Rick Steves: Travel Tips</h4><p>Free advice on packing light, money, scams, transport and trip planning. Europe is the focus, but much of it works anywhere.</p><p class="hack-best">Best for: smoother trips</p><span class="card-link">Visit site &rarr;</span></a>
+</div>
+<p class="guide-note">Independent picks, not paid placements. Links open in a new tab. List checked December 31, 2026.</p>
+</div></section>
+
+<section class="section" id="sources"><div class="container"><div class="section-header"><span class="section-tag">References</span><h2>Sources and notes</h2><p>Health and money tips here are general information, not personal medical, legal or financial advice. Ages and dates are for people at average risk in the United States. Last reviewed December 31, 2026.</p></div>
 <ul class="hack-sources">
 <li><a href="https://www.uspreventiveservicestaskforce.org/uspstf/recommendation-topics/uspstf-and-b-recommendations" target="_blank" rel="noopener noreferrer">U.S. Preventive Services Task Force: screening recommendations</a></li>
 <li><a href="https://www.cdc.gov/vaccines/imz-schedules/adult-easyread.html" target="_blank" rel="noopener noreferrer">CDC: recommended vaccines for adults</a></li>
@@ -457,6 +484,6 @@
 </main>
 <footer class="site-footer"><div class="container footer-inner"><div class="footer-brand"><span class="logo-icon">&#x1F6E1;</span><span>CyberPro Hub</span></div><a href="beyond-the-screen.html">Beyond the Screen</a><a href="index.html">Home</a></div></footer>
 <script src="script.js?v=guide-20261230b"></script>
-<script src="life-hacks.js"></script>
+<script src="life-hacks.js?v=2"></script>
 </body>
 </html>

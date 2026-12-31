@@ -42,6 +42,33 @@
     filter();
   }));
 
+  // Checks are kept in this browser only. Each key is the list id plus the tip's bold title, so reordering tips is safe.
+  const storeKey = 'life-hacks-checked';
+  const boxes = [...document.querySelectorAll('.hack-unit .prep-checklist input[type="checkbox"]')];
+  const keyFor = box => `${box.closest('.hack-unit').id}|${box.closest('label').querySelector('strong').textContent.trim()}`;
+  const saved = document.getElementById('hack-saved');
+  const clear = document.getElementById('hack-clear');
+  const showCount = () => {
+    const count = boxes.filter(box => box.checked).length;
+    saved.textContent = count ? `${count} of ${boxes.length} checked.` : '';
+    clear.hidden = !count;
+  };
+  const saveChecks = () => {
+    try { localStorage.setItem(storeKey, JSON.stringify(boxes.filter(box => box.checked).map(keyFor))); } catch (error) { /* Storage is off; checks last until the page closes. */ }
+    showCount();
+  };
+  try {
+    const stored = JSON.parse(localStorage.getItem(storeKey) || '[]');
+    if (Array.isArray(stored)) boxes.forEach(box => { box.checked = stored.includes(keyFor(box)); });
+  } catch (error) { /* Start with nothing checked. */ }
+  boxes.forEach(box => box.addEventListener('change', saveChecks));
+  clear.addEventListener('click', () => {
+    if (!confirm('Clear all of your checks on this page?')) return;
+    boxes.forEach(box => { box.checked = false; });
+    saveChecks();
+  });
+  showCount();
+
   document.querySelectorAll('.hack-unit .prep-print').forEach(button => button.addEventListener('click', () => printUnits([button.closest('.hack-unit')])));
   document.querySelectorAll('[data-print-group]').forEach(button => button.addEventListener('click', () =>
     printUnits([...document.getElementById(button.dataset.printGroup).querySelectorAll('.hack-unit')])));

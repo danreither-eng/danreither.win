@@ -23,8 +23,12 @@
 .hack-habits td { height: 2.3rem; }
 .hack-sources { padding-left: 1.3rem; line-height: 1.8; }
 .hack-sources a { color: var(--accent-bright); text-decoration: underline; }
+.hack-saved { display: flex; flex-wrap: wrap; gap: .75rem; align-items: center; justify-content: center; margin: .8rem 0; color: var(--text-muted); }
+.hack-sites-title { margin: 1.8rem 0 .9rem; color: var(--text); font-size: 1.2rem; }
+.hack-site h4 { margin: 0 0 .5rem; color: var(--text); font-size: 1.1rem; }
+.hack-site .hack-best { color: var(--text); font-size: .9rem; font-weight: 600; }
 @media print {
-  .hack-find, .hack-group-tools, .hack-how, .section-header, #sources { display: none !important; }
+  .hack-find, .hack-group-tools, .hack-how, .section-header, .hack-saved, #websites, #sources { display: none !important; }
   body:not(.prep-print-selected) .hack-unit + .hack-unit, body:not(.prep-print-selected) .hack-group + .hack-group, .hack-unit.hack-break { break-before: page; }
   .hack-unit .prep-heading { margin-bottom: .2rem; }
   .hack-unit .prep-heading h3 { color: black !important; font-size: 15pt; }
