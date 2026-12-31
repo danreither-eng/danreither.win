@@ -1,12 +1,47 @@
 {
-  "generatedAt": "2026-12-31T11:51:20.926Z",
+  "generatedAt": "2026-12-31T12:06:24.798Z",
   "updates": [
+    {
+      "title": "Drip Irrigation for the Home Garden | My Garden",
+      "url": "garden-drip-irrigation.html",
+      "date": "2026-12-31T07:06:05-05:00",
+      "description": "Add drip irrigation guide with calculator and printable lists",
+      "image": "img-drip-irrigation/why.jpg"
+    },
+    {
+      "title": "Growing Large Garlic in Zone 6 | My Garden",
+      "url": "garden-garlic.html",
+      "date": "2026-12-31T07:06:05-05:00",
+      "description": "Add drip irrigation guide with calculator and printable lists",
+      "image": "img-cyberpathways-careers/022.jpg"
+    },
+    {
+      "title": "Home Canning | My Garden",
+      "url": "garden-canning.html",
+      "date": "2026-12-31T07:06:05-05:00",
+      "description": "Add drip irrigation guide with calculator and printable lists",
+      "image": "img-garden/canning/canning-safety-jars.png"
+    },
+    {
+      "title": "Hot Peppers | My Garden",
+      "url": "garden-hot-peppers.html",
+      "date": "2026-12-31T07:06:05-05:00",
+      "description": "Add drip irrigation guide with calculator and printable lists",
+      "image": "img-peppers/guide-heat-scale.jpg"
+    },
     {
       "title": "My Garden | Personal Growing Guide",
       "url": "garden.html",
-      "date": "2026-12-31T06:51:02-05:00",
-      "description": "Add section photos and a printable seed starting calendar",
+      "date": "2026-12-31T07:06:05-05:00",
+      "description": "Add drip irrigation guide with calculator and printable lists",
       "image": "img-seed-starting/setup.jpg"
+    },
+    {
+      "title": "Site navigation and search",
+      "url": "index.html#update-radar",
+      "date": "2026-12-31T07:06:05-05:00",
+      "description": "Add drip irrigation guide with calculator and printable lists",
+      "image": "img-cyberpathways-expansion/011.jpg"
     },
     {
       "title": "Theft Checklists: Wallet, Phone, Car & Home | Beyond the Screen",
@@ -21,13 +56,6 @@
       "date": "2026-12-31T06:27:02-05:00",
       "description": "Add stolen phone checklists by brand",
       "image": "img-beyond/garden.jpg"
-    },
-    {
-      "title": "Site navigation and search",
-      "url": "index.html#update-radar",
-      "date": "2026-12-31T06:18:11-05:00",
-      "description": "Add theft checklists for wallet, car and home",
-      "image": "img-cyberpathways-expansion/011.jpg"
     },
     {
       "title": "Best Lehigh Valley Restaurants | Beyond the Screen",
@@ -69,28 +97,7 @@
       "url": "garden-to-table.html",
       "date": "2026-12-29T22:22:19-05:00",
       "description": "Add zone 6 guide to growing large garlic",
-      "image": "img-cyberpathways-careers/022.jpg"
-    },
-    {
-      "title": "Growing Large Garlic in Zone 6 | My Garden",
-      "url": "garden-garlic.html",
-      "date": "2026-12-29T22:22:19-05:00",
-      "description": "Add zone 6 guide to growing large garlic",
       "image": "img-cyberpathways-careers/038.jpg"
-    },
-    {
-      "title": "Home Canning | My Garden",
-      "url": "garden-canning.html",
-      "date": "2026-12-29T22:22:19-05:00",
-      "description": "Add zone 6 guide to growing large garlic",
-      "image": "img-garden/canning/canning-safety-jars.png"
-    },
-    {
-      "title": "Hot Peppers | My Garden",
-      "url": "garden-hot-peppers.html",
-      "date": "2026-12-29T22:22:19-05:00",
-      "description": "Add zone 6 guide to growing large garlic",
-      "image": "img-peppers/guide-heat-scale.jpg"
     },
     {
       "title": "2027 Security Deadlines",
