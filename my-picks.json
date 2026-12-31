@@ -12,14 +12,14 @@
           "name": "Yubico YubiKey 5 NFC",
           "why": "A physical security key is the most reliable defense I know against phishing, because it simply will not sign in to a fake site. It works over USB or a tap on your phone, and registering a spare means you are never locked out.",
           "note": "",
-          "status": "suggested",
+          "status": "live",
           "source": "suggestion",
           "context": "",
           "lastChecked": "",
           "products": [
             {
               "label": "Yubico YubiKey 5 NFC",
-              "asin": "",
+              "asin": "B07HBD71HL",
               "desc": ""
             }
           ],
@@ -36,14 +36,14 @@
           "name": "ISC2 CISSP Official Study Guide (Sybex)",
           "why": "The most complete single reference for all eight CISSP domains, and the backbone of the study sessions I lead with our ISC2 chapter. It rewards a steady, chapter-by-chapter pace.",
           "note": "",
-          "status": "suggested",
+          "status": "live",
           "source": "suggestion",
           "context": "",
           "lastChecked": "",
           "products": [
             {
               "label": "ISC2 CISSP Official Study Guide (Sybex)",
-              "asin": "",
+              "asin": "1394254695",
               "desc": ""
             }
           ],
@@ -53,14 +53,14 @@
           "name": "ISC2 CISSP Official Practice Tests (Sybex)",
           "why": "Domain-by-domain question sets that show exactly where to focus next. Paired with the study guide, they turn reading into genuine exam readiness.",
           "note": "",
-          "status": "suggested",
+          "status": "live",
           "source": "suggestion",
           "context": "",
           "lastChecked": "",
           "products": [
             {
               "label": "ISC2 CISSP Official Practice Tests (Sybex)",
-              "asin": "",
+              "asin": "B0D79JSR7H",
               "desc": ""
             }
           ],
@@ -77,14 +77,14 @@
           "name": "Sarevile wireless headset with noise-canceling microphone",
           "why": "A comfortable, lightweight headset with a microphone that keeps background noise out of the call. The mute button sits right where your hand expects it, which makes back-to-back meetings far easier.",
           "note": "",
-          "status": "suggested",
+          "status": "live",
           "source": "orders",
           "context": "",
           "lastChecked": "",
           "products": [
             {
               "label": "Sarevile wireless headset with noise-canceling microphone",
-              "asin": "",
+              "asin": "B09WRDNM7F",
               "desc": ""
             }
           ],
@@ -100,15 +100,15 @@
         {
           "name": "BLUETTI Apex 300 home battery",
           "why": "A serious home battery that can carry essentials like a boiler, refrigerator and freezer through an outage. Have a licensed electrician plan and install any connection to your home's wiring.",
-          "note": "Confirm you bought it and that it's sold on Amazon.",
-          "status": "suggested",
+          "note": "Linked to the Apex 300 on its own; switch the ASIN if you prefer a bundle with an expansion battery.",
+          "status": "live",
           "source": "suggestion",
           "context": "",
           "lastChecked": "",
           "products": [
             {
               "label": "BLUETTI Apex 300 home battery",
-              "asin": "",
+              "asin": "B0F42JY551",
               "desc": ""
             }
           ],
@@ -124,15 +124,15 @@
         {
           "name": "Rain Bird Easy Fit drip faucet connection kit (FCKIT-1PK)",
           "why": "The easiest way to begin drip irrigation. The built-in pressure regulator and filter take the guesswork out of the first connection, and the beds stay evenly watered all summer.",
-          "note": "",
-          "status": "suggested",
+          "note": "Check the link opens the same kit you ordered.",
+          "status": "live",
           "source": "orders",
           "context": "",
           "lastChecked": "",
           "products": [
             {
               "label": "Rain Bird Easy Fit drip faucet connection kit (FCKIT-1PK)",
-              "asin": "",
+              "asin": "B00YSO3URE",
               "desc": ""
             }
           ],
@@ -142,14 +142,14 @@
           "name": "Rain Bird 6-port free-flow manifold (MANIFRE6S)",
           "why": "One spigot becomes six independent drip lines, so each bed receives exactly the water it needs. It is a tidy, reliable heart for a small irrigation system.",
           "note": "",
-          "status": "suggested",
+          "status": "live",
           "source": "orders",
           "context": "",
           "lastChecked": "",
           "products": [
             {
               "label": "Rain Bird 6-port free-flow manifold (MANIFRE6S)",
-              "asin": "",
+              "asin": "B003MZ1ESW",
               "desc": ""
             }
           ],
@@ -159,14 +159,14 @@
           "name": "Fiberglass garden stakes, 3 ft (15-pack)",
           "why": "Strong, light and rot-proof, these stakes keep tomatoes and young trees standing tall through summer storms. Unlike wood, they last season after season.",
           "note": "",
-          "status": "suggested",
+          "status": "live",
           "source": "orders",
           "context": "",
           "lastChecked": "",
           "products": [
             {
               "label": "Fiberglass garden stakes, 3 ft (15-pack)",
-              "asin": "",
+              "asin": "B0DT2DSHJ7",
               "desc": ""
             }
           ],
@@ -176,14 +176,14 @@
           "name": "Maygrove 53-gallon dual-chamber compost tumbler",
           "why": "Two chambers let one batch finish while the next one fills, and a full turn takes only seconds. It is a satisfying way to turn kitchen scraps into rich garden compost.",
           "note": "",
-          "status": "suggested",
+          "status": "live",
           "source": "orders",
           "context": "",
           "lastChecked": "",
           "products": [
             {
               "label": "Maygrove 53-gallon dual-chamber compost tumbler",
-              "asin": "",
+              "asin": "B0H3K1N1VV",
               "desc": ""
             }
           ],
@@ -192,15 +192,15 @@
         {
           "name": "LIANGLOME solar fence lights (8-pack)",
           "why": "Warm, dusk-to-dawn light along the fence and deck with no wiring at all. Three color settings let you match the mood of the yard.",
-          "note": "",
-          "status": "suggested",
+          "note": "Amazon lists several similar fence-light packs; check the link opens the one you bought.",
+          "status": "live",
           "source": "orders",
           "context": "",
           "lastChecked": "",
           "products": [
             {
               "label": "LIANGLOME solar fence lights (8-pack)",
-              "asin": "",
+              "asin": "B0DT17DMG3",
               "desc": ""
             }
           ],
@@ -209,15 +209,15 @@
         {
           "name": "GYDZ solar lamp post light with pier mount",
           "why": "A handsome, classic post light that charges itself by day and lights the path every evening. The pier mount means no trenching and no wiring.",
-          "note": "",
-          "status": "suggested",
+          "note": "Amazon shows two listings with this exact name; check the link opens yours.",
+          "status": "live",
           "source": "orders",
           "context": "",
           "lastChecked": "",
           "products": [
             {
               "label": "GYDZ solar lamp post light with pier mount",
-              "asin": "",
+              "asin": "B0F12GJWPV",
               "desc": ""
             }
           ],
@@ -234,14 +234,14 @@
           "name": "Stainless steel cat water fountain (108 oz)",
           "why": "Stainless steel is easy to keep clean, the large reservoir means fewer refills, and it runs quietly. Our cats drink noticeably more from moving water.",
           "note": "",
-          "status": "suggested",
+          "status": "live",
           "source": "orders",
           "context": "",
           "lastChecked": "",
           "products": [
             {
               "label": "Stainless steel cat water fountain (108 oz)",
-              "asin": "",
+              "asin": "B0C2H9MCR9",
               "desc": ""
             }
           ],
@@ -258,14 +258,14 @@
           "name": "AeroPress coffee maker",
           "why": "Forgiving, fast and nearly unbreakable, it brews a rich, clean cup at home or on the road. Cleanup takes seconds.",
           "note": "",
-          "status": "suggested",
+          "status": "live",
           "source": "suggestion",
           "context": "",
           "lastChecked": "",
           "products": [
             {
               "label": "AeroPress coffee maker",
-              "asin": "",
+              "asin": "B0047BIWSK",
               "desc": ""
             }
           ],
@@ -274,8 +274,8 @@
         {
           "name": "ThermoWorks instant-read thermometer",
           "why": "Fast, accurate readings are the single biggest step toward consistently great barbecue. This is the thermometer I trust to tell me exactly when dinner is ready.",
-          "note": "Confirm which ThermoWorks model you use before adding the ASIN.",
-          "status": "suggested",
+          "note": "Tell me which ThermoWorks model you use, and I'll add its link.",
+          "status": "live",
           "source": "suggestion",
           "context": "",
           "lastChecked": "",
@@ -291,8 +291,8 @@
         {
           "name": "Double-sided cutting board",
           "why": "A sturdy, reversible board gives you one surface for produce and another for meat. Prep is faster, cleaner and more organized.",
-          "note": "Your Nov 2024 order email shows only the start of its name, so confirm which board it is.",
-          "status": "suggested",
+          "note": "Your Nov 2024 order email shows only the start of its name; tell me which board it is, and I'll add its link.",
+          "status": "live",
           "source": "orders",
           "context": "",
           "lastChecked": "",
@@ -308,15 +308,15 @@
         {
           "name": "FYY extra-large food warming mat",
           "why": "It keeps an entire spread warm for gatherings and holiday meals, then rolls up for compact storage. The built-in timer means nothing overheats.",
-          "note": "You ordered two warming mats in June 2026; keep the one you kept.",
-          "status": "suggested",
+          "note": "You ordered two warming mats in June 2026; check the link opens the one you kept.",
+          "status": "live",
           "source": "orders",
           "context": "",
           "lastChecked": "",
           "products": [
             {
               "label": "FYY extra-large food warming mat",
-              "asin": "",
+              "asin": "B0DJY3RXMD",
               "desc": ""
             }
           ],

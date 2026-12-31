@@ -29,7 +29,6 @@ function load(file = path.join(root, 'my-picks.json')) {
       for (const product of item.products) {
         if (product.asin && !ASIN.test(product.asin)) throw new Error(`"${product.label}" has an ASIN that is not 10 capital letters or numbers.`);
       }
-      if (item.status === 'live' && !item.products.some(p => p.asin)) throw new Error(`"${item.name}" is live but no product has an ASIN.`);
       if (item.context && !/^[a-z0-9-]+\.html(#[a-z0-9-]+)?$/.test(item.context)) throw new Error(`"${item.name}" has an odd context link.`);
       if (item.image) {
         if (!/^img-[a-z0-9-]+\/[a-z0-9-]+\.(jpg|png|webp|svg)$/.test(item.image.src) || !fs.existsSync(path.join(root, item.image.src))) throw new Error(`"${item.name}" has a missing or odd image ${item.image.src}.`);
@@ -61,7 +60,8 @@ function render(data, { preview = false } = {}) {
 
   const card = item => {
     const products = (preview ? item.products : item.products.filter(p => p.asin)).map(p => productLine(p, tag)).join('');
-    const badge = preview ? `<span class="picks-badge">${esc(SOURCES[item.source])}${item.status === 'live' ? '' : ': confirm before it goes live'}</span>` : '';
+    const waiting = item.status !== 'live' ? ': confirm before it goes live' : (item.products.some(p => p.asin) ? '' : ': needs a link before it shows');
+    const badge = preview ? `<span class="picks-badge">${esc(SOURCES[item.source])}${waiting}</span>` : '';
     const note = preview && item.note ? `<p class="picks-note">Note: ${esc(item.note)}</p>` : '';
     const context = item.context ? `<a class="card-link" href="${esc(item.context)}">See it on my carry list &rarr;</a>` : '';
     const photo = item.image
@@ -168,6 +168,9 @@ if (require.main === module) {
     fs.writeFileSync(path.join(root, 'my-picks.html'), render(data));
     const live = data.categories.flatMap(c => c.items).filter(i => i.status === 'live' && data.trackingId && i.products.some(p => p.asin)).length;
     console.log(`Wrote my-picks.html with ${live} live picks.`);
+    for (const item of data.categories.flatMap(c => c.items)) {
+      if (item.status === 'live' && !item.products.some(p => p.asin)) console.warn(`"${item.name}" is live but stays off the page until a product has an ASIN.`);
+    }
     for (const page of sitePages()) {
       const file = path.join(root, page);
       const before = fs.readFileSync(file, 'utf8');

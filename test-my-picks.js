@@ -50,7 +50,7 @@ test('with a tracking ID, the disclosure comes before any product link', () => {
   assert.match(html, /href="https:\/\/www\.amazon\.com\/dp\/[A-Z0-9]{10}\/\?tag=example-20" target="_blank" rel="sponsored noopener">[^<]+ \(paid link\)<\/a>/);
   assert.doesNotMatch(html, /\$\d/, 'The page must not show prices');
   assert.doesNotMatch(html, /Suggested pick|From your Amazon orders|Preview only|Note:/);
-  for (const item of allItems) assert.equal(html.includes(`<h3>${item.name.replace(/&/g, '&amp;')}</h3>`), item.status === 'live', item.name);
+  for (const item of allItems) assert.equal(html.includes(`<h3>${item.name.replace(/&/g, '&amp;')}</h3>`), item.status === 'live' && item.products.some(p => p.asin), item.name);
 });
 
 test('tagging another page adds the tag, label and disclosure once', () => {
