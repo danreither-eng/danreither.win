@@ -1,0 +1,20 @@
+[
+  {
+    "title": "wallet",
+    "source": "https://www.pexels.com/photo/brown-leather-wallet-and-us-dollar-banknote-915915/",
+    "photographer": "Lukas Blazek",
+    "file": "wallet.jpg"
+  },
+  {
+    "title": "car",
+    "source": "https://www.pexels.com/photo/black-hatchback-car-on-the-street-12579276/",
+    "photographer": "Erik Mclean",
+    "file": "car.jpg"
+  },
+  {
+    "title": "house",
+    "source": "https://www.pexels.com/photo/black-handled-key-on-key-hole-101808/",
+    "photographer": "AS Photography",
+    "file": "house.jpg"
+  }
+]

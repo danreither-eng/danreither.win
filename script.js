@@ -86,6 +86,7 @@
         ['Exercise & Movement', 'exercise.html'],
         ['Printable Exercise Sheets', 'exercise-sheets.html'],
         ['Emergency Preparedness', 'emergency-preparedness.html'],
+        ['Theft Checklists', 'theft-checklists.html'],
         ['Everyday Carry', 'edc.html'],
         ['Heritage Goods', 'heritage.html'],
         ['Heritage Goods Care & Repair', 'heritage-care.html']

@@ -1,0 +1,18 @@
+.theft-unit h3 { margin: 1.5rem 0 .25rem; color: var(--text); font-size: 1.05rem; }
+.theft-unit h3.theft-now { padding-left: .65rem; border-left: 3px solid #e26464; }
+.theft-unit h3[id], .theft-unit[id] { scroll-margin-top: 6rem; }
+.theft-unit .prep-checklist { margin-top: .6rem; }
+.theft-urgent { align-items: center; }
+.theft-urgent a { border-color: #e26464; }
+.theft-unit .prep-illustration { height: auto; }
+.pathway-hero .theft-urgent { margin-bottom: 1.25rem; }
+@media print {
+  .theft-unit .prep-checklist li { margin: .2rem 0; line-height: 1.25; }
+  .theft-unit .prep-checklist label { line-height: 1.25; }
+  .theft-unit > p { margin: .2rem 0 .4rem; }
+  .theft-unit h3 { margin: .5rem 0 .15rem; color: black !important; font-size: 11pt; break-after: avoid; }
+  .theft-unit h3.theft-now { padding-left: 0; border-left: 0; }
+  .theft-unit .prep-checklist { margin-top: 0; }
+  .theft-unit + .theft-unit { break-before: page; }
+  body.prep-print-selected .theft-unit { break-before: auto; }
+}
