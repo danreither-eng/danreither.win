@@ -1,10 +1,7 @@
 {
-  "_howTo": "Edit this file, then run: node build-my-picks.js. A pick appears on the public page only when its status is \"live\", trackingId is set, and at least one of its products has an ASIN. Use \"suggested\" for picks you have not confirmed and \"retired\" for picks you have dropped. source records where a pick came from: motorcycle-carry-list (already on that page), orders (found in your Amazon order mail) or suggestion. Your expected tracking ID is danreither-20; enter it once Amazon confirms it. taggedPages lists other pages whose Amazon links get your tracking ID, a (paid link) label and the disclosure when you build.",
+  "_howTo": "Edit this file, then run: node build-my-picks.js. A pick appears on the public page only when its status is \"live\", trackingId is set, and at least one of its products has an ASIN. Use \"suggested\" for picks you have not confirmed and \"retired\" for picks you have dropped. source records where a pick came from: motorcycle-carry-list (already on that page), orders (found in your Amazon order mail) or suggestion. Your expected tracking ID is danreither-20; enter it once Amazon confirms it. Once trackingId is set, every amazon.com link on every page of the site gets your tracking ID, a (paid link) label and the Associates disclosure each time the build runs, including links added later.",
   "trackingId": "",
   "lastReviewed": "",
-  "taggedPages": [
-    "motorcycle-carry-list.html"
-  ],
   "categories": [
     {
       "id": "security-at-home",

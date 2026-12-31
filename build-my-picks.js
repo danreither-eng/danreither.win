@@ -1,5 +1,5 @@
-// Builds my-picks.html from my-picks.json, and tags the Amazon links on the pages in taggedPages.
-//   node build-my-picks.js                      writes the public page (and tags other pages once trackingId is set)
+// Builds my-picks.html from my-picks.json, and tags every Amazon link on every page of the site.
+//   node build-my-picks.js                      writes the public page and, once trackingId is set, tags Amazon links site-wide
 //   node build-my-picks.js --preview out.html   writes a review copy that also shows suggested picks
 // A pick appears on the public page only when its status is "live", trackingId is set and a product has an ASIN.
 const fs = require('fs');
@@ -88,23 +88,57 @@ function render(data, { preview = false } = {}) {
 `;
 }
 
-// Adds the tracking ID, a "(paid link)" label and rel="sponsored" to every amazon.com/dp link on a page,
-// and places the Associates disclosure after the page's hero text. Running it again changes nothing.
+// Amazon links on any page get the tracking ID, a "(paid link)" label and rel="sponsored",
+// and the page gets the Associates disclosure after its hero text. Running it again changes nothing.
+// Product links become plain amazon.com/dp/ASIN links; other amazon.com links keep their path and gain the tag.
 const MARK = '<!-- associates-disclosure -->';
+const AMAZON_HOST = /^(?:www\.|smile\.)?amazon\.com$/i;
+const SHORT_HOST = /^(?:amzn\.to|amzn\.com|a\.co)$/i;
+
+function amazonHref(href, tag) {
+  let url;
+  try { url = new URL(href.replace(/&amp;/g, '&')); } catch { return null; }
+  if (!AMAZON_HOST.test(url.hostname)) return null;
+  const asin = url.pathname.match(/\/(?:dp|gp\/product|gp\/aw\/d|exec\/obidos\/ASIN)\/([A-Z0-9]{10})(?:[/?]|$)/i);
+  if (asin) return amazonUrl(asin[1].toUpperCase(), tag);
+  url.hostname = 'www.amazon.com';
+  url.searchParams.set('tag', tag);
+  return url.toString();
+}
+
+function shortLinks(html) {
+  return [...html.matchAll(/href="(https?:\/\/([^/"]+)[^"]*)"/g)].filter(m => SHORT_HOST.test(m[2])).map(m => m[1]);
+}
+
 function tagPage(html, tag) {
   if (!tag) return html;
-  let out = html.replace(/<a href="https:\/\/www\.amazon\.com\/dp\/([A-Z0-9]{10})[^"]*"[^>]*>([\s\S]*?)<\/a>/g, (match, asin, label) => {
-    const text = label.replace(/\s*\(paid link\)$/, '');
-    return `<a href="${amazonUrl(asin, tag)}" target="_blank" rel="sponsored noopener">${text} (paid link)</a>`;
+  let changed = false;
+  let out = html.replace(/<a\b([^>]*?)href="(https?:\/\/[^"]+)"([^>]*)>([\s\S]*?)<\/a>/g, (match, before, href, after, label) => {
+    const tagged = amazonHref(href, tag);
+    if (!tagged) return match;
+    changed = true;
+    const text = label.replace(/\s*\(paid link\)\s*$/, '');
+    const attrs = `${before} ${after}`.replace(/\s(?:target|rel)="[^"]*"/g, ' ').replace(/\s+/g, ' ').trim();
+    return `<a${attrs ? ' ' + attrs : ''} href="${tagged.replace(/&/g, '&amp;')}" target="_blank" rel="sponsored noopener">${text} (paid link)</a>`;
   });
-  if (!out.includes(MARK)) {
+  if (changed && !out.includes(MARK) && !out.includes(DISCLOSURE)) {
     const note = `${MARK}<p class="hero-sub associates-note">${DISCLOSURE} Links marked “paid link” go to Amazon; see <a href="my-picks.html#disclosure">My Picks</a> for details.</p>`;
-    const at = out.search(/<p class="hero-sub">[\s\S]*?<\/p>/);
-    if (at === -1) throw new Error('No hero text found for the disclosure.');
-    const end = out.indexOf('</p>', at) + 4;
-    out = out.slice(0, end) + '\n' + note + out.slice(end);
+    const hero = out.search(/<p class="hero-sub">[\s\S]*?<\/p>/);
+    if (hero !== -1) {
+      const end = out.indexOf('</p>', hero) + 4;
+      out = out.slice(0, end) + '\n' + note + out.slice(end);
+    } else {
+      const main = out.search(/<main\b[^>]*>/);
+      if (main === -1) throw new Error('No place found for the Associates disclosure.');
+      const end = out.indexOf('>', main) + 1;
+      out = out.slice(0, end) + `<div class="container">${note}</div>` + out.slice(end);
+    }
   }
   return out;
+}
+
+function sitePages() {
+  return fs.readdirSync(root).filter(name => name.endsWith('.html') && name !== 'my-picks.html');
 }
 
 if (require.main === module) {
@@ -120,13 +154,14 @@ if (require.main === module) {
     fs.writeFileSync(path.join(root, 'my-picks.html'), render(data));
     const live = data.categories.flatMap(c => c.items).filter(i => i.status === 'live' && data.trackingId && i.products.some(p => p.asin)).length;
     console.log(`Wrote my-picks.html with ${live} live picks.`);
-    for (const page of data.taggedPages || []) {
+    for (const page of sitePages()) {
       const file = path.join(root, page);
       const before = fs.readFileSync(file, 'utf8');
       const after = tagPage(before, data.trackingId);
       if (after !== before) { fs.writeFileSync(file, after); console.log(`Tagged Amazon links on ${page}.`); }
+      for (const link of shortLinks(after)) console.warn(`${page}: replace the short link ${link} with its full amazon.com address so it can carry your tag.`);
     }
   }
 }
 
-module.exports = { load, render, tagPage, amazonUrl, DISCLOSURE };
+module.exports = { load, render, tagPage, amazonHref, shortLinks, sitePages, amazonUrl, DISCLOSURE };
