@@ -1,5 +1,5 @@
-// Swaps stand-in photos for Amazon's own product photos as cards scroll into view.
-// Any failure leaves the stand-ins in place.
+// Adds Amazon's own product photos as cards scroll into view.
+// Any failure leaves the cards text-only.
 (() => {
   const cards = new Map();
   for (const card of document.querySelectorAll('.finds-item')) {
@@ -21,8 +21,7 @@
     const note = document.querySelector('.affiliate-note');
     if (!note || note.dataset.amazonPhotos) return;
     note.dataset.amazonPhotos = 'true';
-    note.textContent = note.textContent.replace('Photos show the type of item, not the exact product.',
-      'Product photos come from Amazon where available; other photos show the type of item. Certain content on this page comes from Amazon, is provided "as is" and may change or be removed at any time.');
+    note.textContent += ' Product photos come from Amazon where available. Certain content on this page comes from Amazon, is provided "as is" and may change or be removed at any time.';
   };
 
   const swap = (asin, image) => {
