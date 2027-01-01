@@ -1,6 +1,27 @@
 {
-  "generatedAt": "2027-01-01T00:30:04.196Z",
+  "generatedAt": "2027-01-01T14:33:30.699Z",
   "updates": [
+    {
+      "title": "Beyond the Screen",
+      "url": "beyond-the-screen.html",
+      "date": "2027-01-01T09:33:16-05:00",
+      "description": "Use a real delivery-box photo on the Worth Bringing Home card",
+      "image": "img-beyond/garden.jpg"
+    },
+    {
+      "title": "CyberPro Hub | Seasoned Practitioner Resources",
+      "url": "index.html",
+      "date": "2027-01-01T09:33:16-05:00",
+      "description": "Use a real delivery-box photo on the Worth Bringing Home card",
+      "image": "img-home-refresh/around-the-hub.jpg"
+    },
+    {
+      "title": "Photo credits: Worth Bringing Home | Beyond the Screen",
+      "url": "amazon-finds-image-credits.html",
+      "date": "2027-01-01T09:33:16-05:00",
+      "description": "Use a real delivery-box photo on the Worth Bringing Home card",
+      "image": "img-cyberpathways-careers/022.jpg"
+    },
     {
       "title": "Best Lehigh Valley Restaurants | Beyond the Screen",
       "url": "lehigh-valley-restaurants.html",
@@ -30,13 +51,6 @@
       "image": "img-restaurants-philadelphia/provenance.jpg"
     },
     {
-      "title": "Photo credits: Worth Bringing Home | Beyond the Screen",
-      "url": "amazon-finds-image-credits.html",
-      "date": "2026-12-31T19:12:08-05:00",
-      "description": "Add photos to every Worth Bringing Home find",
-      "image": "img-cyberpathways-careers/022.jpg"
-    },
-    {
       "title": "Worth Bringing Home | Beyond the Screen",
       "url": "amazon-finds.html",
       "date": "2026-12-31T19:12:08-05:00",
@@ -56,13 +70,6 @@
       "date": "2026-12-31T16:34:23-05:00",
       "description": "Refresh Amazon product links",
       "image": "img-motorcycle-carry/tool-kit.jpg"
-    },
-    {
-      "title": "Beyond the Screen",
-      "url": "beyond-the-screen.html",
-      "date": "2026-12-31T16:27:27-05:00",
-      "description": "Refresh Worth Bringing Home card",
-      "image": "img-beyond/garden.jpg"
     },
     {
       "title": "Life Hacks: Home, Work, Money & Every Age | Beyond the Screen",
@@ -119,13 +126,6 @@
       "date": "2026-12-31T06:51:02-05:00",
       "description": "Add section photos and a printable seed starting calendar",
       "image": "img-theft-checklists/wallet.jpg"
-    },
-    {
-      "title": "CyberPro Hub | Seasoned Practitioner Resources",
-      "url": "index.html",
-      "date": "2026-12-30T06:50:15-05:00",
-      "description": "Keep Cyber Update Radar on cybersecurity; list personal pages in a separate note",
-      "image": "img-home-refresh/around-the-hub.jpg"
     },
     {
       "title": "Garden-to-Table Recipes",
