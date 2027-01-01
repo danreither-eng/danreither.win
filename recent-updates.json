@@ -1,11 +1,18 @@
 {
-  "generatedAt": "2027-01-01T18:19:02.489Z",
+  "generatedAt": "2027-01-01T18:40:45.689Z",
   "updates": [
+    {
+      "title": "Photo credits: Worth Bringing Home | Beyond the Screen",
+      "url": "amazon-finds-image-credits.html",
+      "date": "2027-01-01T13:40:08-05:00",
+      "description": "Add 271 credited stock photos to Worth Bringing Home",
+      "image": "img-cyberpathways-careers/022.jpg"
+    },
     {
       "title": "Worth Bringing Home | Beyond the Screen",
       "url": "amazon-finds.html",
-      "date": "2027-01-01T11:37:39-05:00",
-      "description": "Show one credited stock photo per product on Worth Bringing Home",
+      "date": "2027-01-01T13:40:08-05:00",
+      "description": "Add 271 credited stock photos to Worth Bringing Home",
       "image": "img-finds/groundcherry.webp"
     },
     {
@@ -21,13 +28,6 @@
       "date": "2027-01-01T09:33:16-05:00",
       "description": "Use a real delivery-box photo on the Worth Bringing Home card",
       "image": "img-home-refresh/around-the-hub.jpg"
-    },
-    {
-      "title": "Photo credits: Worth Bringing Home | Beyond the Screen",
-      "url": "amazon-finds-image-credits.html",
-      "date": "2027-01-01T09:33:16-05:00",
-      "description": "Use a real delivery-box photo on the Worth Bringing Home card",
-      "image": "img-cyberpathways-careers/022.jpg"
     },
     {
       "title": "Best Lehigh Valley Restaurants | Beyond the Screen",
