@@ -1,6 +1,13 @@
 {
-  "generatedAt": "2027-01-01T14:33:30.699Z",
+  "generatedAt": "2027-01-01T14:44:34.307Z",
   "updates": [
+    {
+      "title": "Worth Bringing Home | Beyond the Screen",
+      "url": "amazon-finds.html",
+      "date": "2027-01-01T09:44:22-05:00",
+      "description": "Load Amazon product photos through the Creators API when configured",
+      "image": "img-finds/groundcherry.webp"
+    },
     {
       "title": "Beyond the Screen",
       "url": "beyond-the-screen.html",
@@ -49,13 +56,6 @@
       "date": "2026-12-31T19:29:50-05:00",
       "description": "Show real photos for 14 restaurants",
       "image": "img-restaurants-philadelphia/provenance.jpg"
-    },
-    {
-      "title": "Worth Bringing Home | Beyond the Screen",
-      "url": "amazon-finds.html",
-      "date": "2026-12-31T19:12:08-05:00",
-      "description": "Add photos to every Worth Bringing Home find",
-      "image": "img-finds/groundcherry.webp"
     },
     {
       "title": "Site navigation and search",
