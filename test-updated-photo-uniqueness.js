@@ -7,7 +7,7 @@ const hash = file => crypto.createHash('sha256').update(fs.readFileSync(file)).d
 const imageSources = html => [...html.matchAll(/<img\b[^>]*\bsrc=["']([^"']+)["']/gi)].map(match => match[1]);
 
 test('updated pages do not repeat photo content', () => {
-  for (const page of ['beyond-the-screen.html', 'household-cyber-handbook.html', 'garden-canning.html', 'single-malt-scotch.html']) {
+  for (const page of ['beyond-the-screen.html', 'household-cyber-handbook.html', 'garden-canning.html', 'single-malt-scotch.html', 'amazon-finds.html']) {
     const sources = imageSources(fs.readFileSync(page, 'utf8'));
     const hashes = sources.map(source => {
       assert.ok(fs.existsSync(source), `${page}: ${source}`);

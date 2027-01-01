@@ -21,7 +21,7 @@
     const note = document.querySelector('.affiliate-note');
     if (!note || note.dataset.amazonPhotos) return;
     note.dataset.amazonPhotos = 'true';
-    note.textContent += ' Product photos come from Amazon where available. Certain content on this page comes from Amazon, is provided "as is" and may change or be removed at any time.';
+    note.append(' Product photos come from Amazon where available. Certain content on this page comes from Amazon, is provided "as is" and may change or be removed at any time.');
   };
 
   const swap = (asin, image) => {
