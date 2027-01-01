@@ -1,15 +1,19 @@
 [
  {
   "file": "zahav.jpg",
-  "source": "https://www.pexels.com/photo/1618898/",
-  "license": "Pexels License",
-  "caption": "Hummus with flatbread"
+  "source": "https://commons.wikimedia.org/wiki/File:Zahav_hummus.jpg",
+  "creator": "Stu Spivack",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "caption": "Bowl of hummus with paprika served at Zahav"
  },
  {
   "file": "friday-saturday-sunday.jpg",
-  "source": "https://www.pexels.com/photo/1267320/",
-  "license": "Pexels License",
-  "caption": "Chefs plating a tasting menu"
+  "source": "https://commons.wikimedia.org/wiki/File:Friday_Saturday_Sunday,_Philadelphia,_full_building.jpg",
+  "creator": "A.Classical-Futurist",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "caption": "Brick corner rowhouse of Friday Saturday Sunday"
  },
  {
   "file": "vetri-cucina.jpg",
@@ -37,9 +41,11 @@
  },
  {
   "file": "her-place-supper-club.jpg",
-  "source": "https://www.pexels.com/photo/696218/",
-  "license": "Pexels License",
-  "caption": "Friends sharing a dinner party"
+  "source": "https://commons.wikimedia.org/wiki/File:Her_Place_Supper_Club_2.jpg",
+  "creator": "A.Classical-Futurist",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "caption": "Sansom Street building of Her Place Supper Club"
  },
  {
   "file": "provenance.jpg",
@@ -55,9 +61,11 @@
  },
  {
   "file": "mcgillins-olde-ale-house.jpg",
-  "source": "https://www.pexels.com/photo/1089930/",
-  "license": "Pexels License",
-  "caption": "Two beer glasses raised in a toast"
+  "source": "https://commons.wikimedia.org/wiki/File:Food_%26_beer_at_McGillin%27s_Olde_Ale_House.jpg",
+  "creator": "IBLB",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "caption": "Basket of food and a glass of beer at McGillin’s Olde Ale House"
  },
  {
   "file": "dante-luigis.jpg",
@@ -91,9 +99,11 @@
  },
  {
   "file": "famous-4th-street-delicatessen.jpg",
-  "source": "https://www.pexels.com/photo/6605208/",
-  "license": "Pexels License",
-  "caption": "Sliced bakery bread"
+  "source": "https://commons.wikimedia.org/wiki/File:Famous_4th_Street_Delicasessen.jpg",
+  "creator": "Alliejgamble",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "caption": "Corner brick building of Famous 4th Street Delicatessen"
  },
  {
   "file": "sang-kee-peking-duck-house.jpg",
@@ -151,15 +161,19 @@
  },
  {
   "file": "johns-roast-pork.jpg",
-  "source": "https://www.pexels.com/photo/5920742/",
-  "license": "Pexels License",
-  "caption": "Food handed over a service counter"
+  "source": "https://commons.wikimedia.org/wiki/File:John%27s_Roast_Pork_sign.jpg",
+  "creator": "Eric Kilby",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "caption": "Pig-topped sign at John’s Roast Pork"
  },
  {
   "file": "dalessandros-steaks.jpg",
-  "source": "https://www.pexels.com/photo/1603898/",
-  "license": "Pexels License",
-  "caption": "Hot sandwich on a long roll"
+  "source": "https://commons.wikimedia.org/wiki/File:Dalessandro%27s_Steaks_store_front.jpg",
+  "creator": "thisisbossi",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "caption": "Corner storefront and sign at Dalessandro’s Steaks"
  },
  {
   "file": "angelos-pizzeria.jpg",
@@ -169,15 +183,19 @@
  },
  {
   "file": "pats-king-of-steaks.jpg",
-  "source": "https://www.pexels.com/photo/1583884/",
-  "license": "Pexels License",
-  "caption": "A pile of french fries"
+  "source": "https://commons.wikimedia.org/wiki/File:Pat%27s_King_of_Steaks.jpg",
+  "creator": "Ben Franske",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "caption": "Corner stand and outdoor tables at Pat’s King of Steaks"
  },
  {
   "file": "genos-steaks.jpg",
-  "source": "https://www.pexels.com/photo/1893555/",
-  "license": "Pexels License",
-  "caption": "Seasoned fries with dipping sauce"
+  "source": "https://commons.wikimedia.org/wiki/File:Geno%27s_Steaks_October_2025.jpg",
+  "creator": "Wobbanight",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "caption": "Orange and white signs at Geno’s Steaks"
  },
  {
   "file": "the-original-tacconellis-pizzeria.jpg",

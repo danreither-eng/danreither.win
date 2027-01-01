@@ -109,9 +109,11 @@
  },
  {
   "file": "dallas-bbq-times-square.jpg",
-  "source": "https://www.pexels.com/photo/410648/",
-  "license": "Pexels License",
-  "caption": "Rack of barbecued ribs"
+  "source": "https://commons.wikimedia.org/wiki/File:Dallas_BBQ_-_BBQ_Ribs_%26_Chicken_Combo_(43645663714).jpg",
+  "creator": "Prayitno / Thank you for (12 millions +) view from Los Angeles, USA",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "caption": "Ribs, chicken, fries and cornbread at Dallas BBQ Times Square"
  },
  {
   "file": "the-highlawn.jpg",
