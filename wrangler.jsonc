@@ -5,8 +5,11 @@
   "workers_dev": false,
   "preview_urls": false,
   "previews": {},
+  "main": "workers/amazon-images/index.mjs",
   "assets": {
     "directory": ".",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/amazon-images"],
     "not_found_handling": "404-page"
   }
 }
