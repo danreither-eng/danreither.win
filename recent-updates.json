@@ -1,6 +1,34 @@
 {
-  "generatedAt": "2027-01-01T00:12:22.998Z",
+  "generatedAt": "2027-01-01T00:30:04.196Z",
   "updates": [
+    {
+      "title": "Best Lehigh Valley Restaurants | Beyond the Screen",
+      "url": "lehigh-valley-restaurants.html",
+      "date": "2026-12-31T19:29:50-05:00",
+      "description": "Show real photos for 14 restaurants",
+      "image": "img-restaurants-lehigh-valley/henrys-salt-of-the-sea.jpg"
+    },
+    {
+      "title": "Best Philadelphia Restaurants | Beyond the Screen",
+      "url": "philadelphia-restaurants.html",
+      "date": "2026-12-31T19:29:50-05:00",
+      "description": "Show real photos for 14 restaurants",
+      "image": "img-restaurants-philadelphia/vetri-cucina.jpg"
+    },
+    {
+      "title": "Out-of-the-Area Restaurants | Beyond the Screen",
+      "url": "out-of-area-restaurants.html",
+      "date": "2026-12-31T19:29:50-05:00",
+      "description": "Show real photos for 14 restaurants",
+      "image": "img-restaurants-away/the-whip-tavern.jpg"
+    },
+    {
+      "title": "Special Event-Worthy Restaurants | Beyond the Screen",
+      "url": "anniversary-restaurants.html",
+      "date": "2026-12-31T19:29:50-05:00",
+      "description": "Show real photos for 14 restaurants",
+      "image": "img-restaurants-philadelphia/provenance.jpg"
+    },
     {
       "title": "Photo credits: Worth Bringing Home | Beyond the Screen",
       "url": "amazon-finds-image-credits.html",
@@ -91,34 +119,6 @@
       "date": "2026-12-31T06:51:02-05:00",
       "description": "Add section photos and a printable seed starting calendar",
       "image": "img-theft-checklists/wallet.jpg"
-    },
-    {
-      "title": "Best Lehigh Valley Restaurants | Beyond the Screen",
-      "url": "lehigh-valley-restaurants.html",
-      "date": "2026-12-30T18:27:42-05:00",
-      "description": "Add Limon (Hellertown) to Lehigh Valley restaurants",
-      "image": "img-restaurants-lehigh-valley/1741-on-the-terrace-the-tap-room.jpg"
-    },
-    {
-      "title": "Special Event-Worthy Restaurants | Beyond the Screen",
-      "url": "anniversary-restaurants.html",
-      "date": "2026-12-30T17:08:38-05:00",
-      "description": "Use owner-supplied photo for Kingfish restaurant card",
-      "image": "img-restaurants-philadelphia/vetri-cucina.jpg"
-    },
-    {
-      "title": "Best Philadelphia Restaurants | Beyond the Screen",
-      "url": "philadelphia-restaurants.html",
-      "date": "2026-12-30T14:46:56-05:00",
-      "description": "Add 22 restaurants to the Lehigh Valley and out-of-area pages",
-      "image": "img-restaurants-philadelphia/zahav.jpg"
-    },
-    {
-      "title": "Out-of-the-Area Restaurants | Beyond the Screen",
-      "url": "out-of-area-restaurants.html",
-      "date": "2026-12-30T14:46:56-05:00",
-      "description": "Add 22 restaurants to the Lehigh Valley and out-of-area pages",
-      "image": "img-restaurants-away/the-whip-tavern.jpg"
     },
     {
       "title": "CyberPro Hub | Seasoned Practitioner Resources",
